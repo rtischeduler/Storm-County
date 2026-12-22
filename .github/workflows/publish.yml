@@ -15,7 +15,7 @@ on:
       universe_id:
         description: "Roblox Universe ID"
         required: false
-        default: "10785376080"
+        default: "10793000650"
         type: string
       place_id:
         description: "Optional place ID; skips the universe lookup"
