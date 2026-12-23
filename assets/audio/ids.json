@@ -1,1 +1,150 @@
-{}
+{
+ "music/chase": {
+  "hash": "6afc610e645f70457180a563ec81d172208a139e1612361aa78477d88b6fd657",
+  "id": 127153931963646
+ },
+ "music/menu": {
+  "hash": "49e2f653413f6a9587a07ec39c7d4c46d9b5adc4eeb7e940535bb6a47e0de349",
+  "id": 124732642587390
+ },
+ "sfx/brick-1": {
+  "hash": "87ed9035542621abc75648e31060cc81f540265a862acf0241a8b31159338348",
+  "id": 77443906554623
+ },
+ "sfx/collapse-1": {
+  "hash": "b123b7acc43a724d7df986b90c7b3141213c482b3da20cbe5fbec50587918c92",
+  "id": 128482738005046
+ },
+ "sfx/collapse-2": {
+  "hash": "055e5606ba2b370da308a19c4c966460e300de8fc583e429829950e75844a2f0",
+  "id": 75566513746504
+ },
+ "sfx/collapse-huge": {
+  "hash": "3ece8cede6f521dfb8e122528c1ca996743d83494e0ad0da70517cb848b11682",
+  "id": 108581384700302
+ },
+ "sfx/debris-swirl": {
+  "hash": "8410ea58646731c73bb25b5dcecef039aff80fb91b68a6c9102cc68f66ca7373",
+  "id": 71099581790420
+ },
+ "sfx/end": {
+  "hash": "be042fc1dc1a293bb8e192ff966019060bab39f31504aecdc189e7b7a7d1b311",
+  "id": 118224267879169
+ },
+ "sfx/glass-1": {
+  "hash": "cde7e33607dfaecc39c81d75f6f6188268b161bbff04f072acdb5ac14cc16aad",
+  "id": 137524930180399
+ },
+ "sfx/glass-2": {
+  "hash": "e0c5643d2ef5782722747a31395b395ef9bfcc7304077cc53d7a3073dd41b465",
+  "id": 73107408984616
+ },
+ "sfx/grow": {
+  "hash": "9fbf89d2f9509973862f96525ed1c8b45e6dc0c89270939576fe29630dc02b69",
+  "id": 78357451230871
+ },
+ "sfx/metal-1": {
+  "hash": "eb2a7d231bc2211e3abf6791a38da4828ca5323b487dc2d49853e374ad8f5116",
+  "id": 103120741264066
+ },
+ "sfx/metal-2": {
+  "hash": "b40fd4031efb0758080d88b25d623ec209bf549fa4d530bd76f18a75a7f465ee",
+  "id": 135711784726724
+ },
+ "sfx/metal-3": {
+  "hash": "2a35afcefca79a4a9d8db323f6c855b5ed0b83c3547c6362dab4d0b1de0d1c41",
+  "id": 140461841624993
+ },
+ "sfx/metal-4": {
+  "hash": "3ca6256b8f1db543a41b8a4dd5328a54a3084cfb3252f8aff22fb588bfa271f7",
+  "id": 116208939046675
+ },
+ "sfx/rain": {
+  "hash": "60f764e5da6e8d504717e0434ec35a8430b74ca68756fe587177df621ae392c0",
+  "id": 130745962906392
+ },
+ "sfx/siren": {
+  "hash": "cfe3d3756fe2906eb752e31b9fd1e86005e2a6168deaa5f1d20123fb84feeb84",
+  "id": 139232117605411
+ },
+ "sfx/star": {
+  "hash": "f6cdda4eb9674611bb8446669d1bf943dd20b2855b876d077096a812e0aeacc0",
+  "id": 89578308645707
+ },
+ "sfx/surge": {
+  "hash": "f55d495d0ed2c10ce45ef95f6203a0005c78fe6abc8348b78de9fc27adeb89fa",
+  "id": 80108173994262
+ },
+ "sfx/surge-ready": {
+  "hash": "c48c15c12a9a14826593762cab5c3e871a1a4d9e7ed64aea643267f9abbb3cb4",
+  "id": 73400677461857
+ },
+ "sfx/thud-1": {
+  "hash": "9f7ceeae84e6d64aa6dc7f19a936f6933b1697dd398b5762da47d6a38995c0ea",
+  "id": 135171166920744
+ },
+ "sfx/thud-2": {
+  "hash": "3518dc54e06b6da204b542d75c7c893b1d6540bcde9682932dd39822981777aa",
+  "id": 73399795636520
+ },
+ "sfx/thud-3": {
+  "hash": "4299bfaa01132afbe14ca6e5cc9ed9b96cc1d7a8d24774fc4e7d271f07520fff",
+  "id": 132333461368532
+ },
+ "sfx/thunder-1": {
+  "hash": "3fe11b88c8a57ff5fb3163ce310beed459bbb60da590f78cb8dfccd2053bf942",
+  "id": 78208174714052
+ },
+ "sfx/thunder-2": {
+  "hash": "fe599e835edc82713375645377ed61d8f55db915ee1c8833ae0f50cd628d15e1",
+  "id": 117648624461982
+ },
+ "sfx/thunder-3": {
+  "hash": "99e5b4e223c66b70e7d4c2637b03cc00dfed865bd78a6b5ddaa2151b711e0dd1",
+  "id": 139417445464014
+ },
+ "sfx/ui-tap": {
+  "hash": "9ab95c76b637cd4a587b716ef5aee9847206cdd63ef441468544463563a7d3c1",
+  "id": 88375666544959
+ },
+ "sfx/whoosh-1": {
+  "hash": "8f67a0c33f31345dce0a56e21896e8b731fea40fc20dcc2fccb24c43cbb8fa61",
+  "id": 139638552342545
+ },
+ "sfx/whoosh-2": {
+  "hash": "9c83924d90b3f8b10e5c85c3cd74a72b23e161f1bb5515496c5b24ac3bd6947e",
+  "id": 121930443897798
+ },
+ "sfx/wind-huge": {
+  "hash": "ec690390665bf998300beb2f5722fc90dc966a6adafb22f27cd266ab6d0360a1",
+  "id": 100607395663610
+ },
+ "sfx/wind-medium": {
+  "hash": "a5159d28f93dee2c5fe100d95508ac2006425502158c990cc8f37a989294a521",
+  "id": 130953837273356
+ },
+ "sfx/wind-small": {
+  "hash": "3b971f2f694c8cd5ceae10bdf6d0354c64ff26e1e176dbe288ba7f278fdaa299",
+  "id": 84935894986190
+ },
+ "sfx/wood-1": {
+  "hash": "14fd7df543407b4e63deb77791c43b8e72c6293ecc42c612e2653ecd97420ae8",
+  "id": 94656090670679
+ },
+ "sfx/wood-2": {
+  "hash": "1a0cb1ccd035238163d3b2c48746a364d82284b9e54bd9526e5bf1e9165b4fb3",
+  "id": 103879366007068
+ },
+ "sfx/wood-3": {
+  "hash": "cce4a8279717f2e4442c4fc3696522d4793e55c043bf4ba70c3b189574a17f66",
+  "id": 86382782904872
+ },
+ "sfx/wood-4": {
+  "hash": "ee031bd118413e1c86c9bac40e3f9082ddea8c1a5ed7cb87dbdd66cf6945a551",
+  "id": 124085723696316
+ },
+ "sfx/zap": {
+  "hash": "3e420858b0c3a01d64276a0d68459649f4f1d493f15c6eb1396243239b0407d9",
+  "id": 70759196672195
+ }
+}
