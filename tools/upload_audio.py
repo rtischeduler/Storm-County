@@ -16,15 +16,33 @@ def call(url, data=None, headers=None):
 
 
 def creator():
-    if os.environ.get("CREATOR_GROUP_ID"):
-        return {"groupId": os.environ["CREATOR_GROUP_ID"]}
-    if os.environ.get("CREATOR_USER_ID"):
-        return {"userId": os.environ["CREATOR_USER_ID"]}
-    # The experience's owner, so the experience is allowed to play the sounds.
-    url = f"https://games.roblox.com/v1/games?universeIds={os.environ['UNIVERSE_ID']}"
-    with urllib.request.urlopen(url, timeout=60) as res:
-        owner = json.load(res)["data"][0]["creator"]
-    return {"groupId" if owner["type"] == "Group" else "userId": str(owner["id"])}
+    """The experience's owner, so the experience is allowed to play the sounds."""
+    for kind, var in (("groupId", "CREATOR_GROUP_ID"), ("userId", "CREATOR_USER_ID")):
+        value = os.environ.get(var, "").strip()
+        if value:
+            if not value.isdigit() or int(value) == 0:
+                sys.exit(f"::error::ROBLOX_{var} must be a numeric id, got {value!r}")
+            return {kind: value}
+    universe = os.environ["UNIVERSE_ID"]
+    try:  # Open Cloud also sees private experiences: {"user": "users/1"} or {"group": "groups/1"}
+        info = call(f"https://apis.roblox.com/cloud/v2/universes/{universe}")
+        for kind in ("group", "user"):
+            value = str(info.get(kind, "")).rsplit("/", 1)[-1]
+            if value.isdigit() and int(value):
+                return {kind + "Id": value}
+        print(f"::warning::Universe lookup had no owner: {sorted(info)}")
+    except Exception as e:
+        print(f"::warning::Universe lookup failed: {e}")
+    try:
+        with urllib.request.urlopen(f"https://games.roblox.com/v1/games?universeIds={universe}", timeout=60) as res:
+            owner = json.load(res)["data"][0]["creator"]
+        if owner.get("id") and owner.get("type") in ("User", "Group"):
+            return {"groupId" if owner["type"] == "Group" else "userId": str(owner["id"])}
+        print(f"::warning::Public lookup gave no usable owner: {owner}")
+    except Exception as e:
+        print(f"::warning::Public lookup failed: {e}")
+    sys.exit("::error::Could not find the experience owner. Add the repo variable ROBLOX_CREATOR_USER_ID "
+             "(or ROBLOX_CREATOR_GROUP_ID for a group game) under Settings > Secrets and variables > Actions > Variables.")
 
 
 def upload(path, name, owner):
@@ -56,13 +74,17 @@ def main():
         h = digest[path]
         if h not in known and not stopped and os.environ.get("DRY_RUN") != "true":
             try:
-                owner = owner or creator()
+                if not owner:
+                    owner = creator()
+                    print(f"uploading as {owner}", flush=True)
                 known[h] = upload(path, name, owner)
                 print(f"uploaded {name} -> {known[h]}", flush=True)
                 time.sleep(1)
             except urllib.error.HTTPError as e:
                 detail = e.read().decode(errors="replace")
                 print(f"::warning::{name}: HTTP {e.code} {detail}")
+                if "CreatorType" in detail:  # every file would fail the same way
+                    sys.exit(f"::error::Roblox rejected the owner {owner}. Set ROBLOX_CREATOR_USER_ID or ROBLOX_CREATOR_GROUP_ID.")
                 if e.code in (401, 403):
                     sys.exit("::error::The API key needs asset:read and asset:write for the experience's owner")
                 stopped = e.code == 429 or "quota" in detail.lower()
