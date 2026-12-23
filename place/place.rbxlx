@@ -79,7 +79,6 @@
       <Ref name="PrimaryPart">null</Ref>
       <token name="RejectCharacterDeletions">0</token>
       <token name="RenderingCacheOptimizations">0</token>
-      <token name="ReplicateInstanceDestroySetting">0</token>
       <token name="ReplicationFrequency">0</token>
       <token name="ReplicationThroughput">0</token>
       <token name="Retargeting">0</token>
@@ -91,6 +90,7 @@
       <token name="SignalBehavior2">2</token>
       <float name="SimulationRate">1</float>
       <SharedString name="SlimHash">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+      <SharedString name="SlimNormalizationData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
       <int64 name="SourceAssetId">-1</int64>
       <token name="StreamOutBehavior">2</token>
       <bool name="StreamingAdaptiveRadius">false</bool>
@@ -182,177 +182,7 @@
         <float name="ViewStretch">1</float>
       </Properties>
     </Item>
-    <Item class="Part" referent="2">
-      <Properties>
-        <string name="Name">Baseplate</string>
-        <bool name="Anchored">true</bool>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <bool name="AudioCanCollide">true</bool>
-        <float name="BackParamA">-0.5</float>
-        <float name="BackParamB">0.5</float>
-        <token name="BackSurface">0</token>
-        <token name="BackSurfaceInput">0</token>
-        <float name="BottomParamA">-0.5</float>
-        <float name="BottomParamB">0.5</float>
-        <token name="BottomSurface">0</token>
-        <token name="BottomSurfaceInput">0</token>
-        <CoordinateFrame name="CFrame">
-          <X>0</X>
-          <Y>-8</Y>
-          <Z>0</Z>
-          <R00>1</R00>
-          <R01>0</R01>
-          <R02>0</R02>
-          <R10>0</R10>
-          <R11>1</R11>
-          <R12>0</R12>
-          <R20>0</R20>
-          <R21>0</R21>
-          <R22>1</R22>
-        </CoordinateFrame>
-        <bool name="CanCollide">true</bool>
-        <bool name="CanQuery">true</bool>
-        <bool name="CanTouch">true</bool>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="CastShadow">true</bool>
-        <string name="CollisionGroup">Default</string>
-        <int name="CollisionGroupId">0</int>
-        <Color3uint8 name="Color3uint8">5987163</Color3uint8>
-        <PhysicalProperties name="CustomPhysicalProperties">
-          <CustomPhysics>false</CustomPhysics>
-        </PhysicalProperties>
-        <bool name="EnableFluidForces">true</bool>
-        <token name="formFactorRaw">0</token>
-        <float name="FrontParamA">-0.5</float>
-        <float name="FrontParamB">0.5</float>
-        <token name="FrontSurface">0</token>
-        <token name="FrontSurfaceInput">0</token>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="LeftParamA">-0.5</float>
-        <float name="LeftParamB">0.5</float>
-        <token name="LeftSurface">0</token>
-        <token name="LeftSurfaceInput">0</token>
-        <bool name="Locked">true</bool>
-        <bool name="Massless">false</bool>
-        <token name="Material">256</token>
-        <string name="MaterialVariantSerialized"></string>
-        <CoordinateFrame name="PivotOffset">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-          <R00>1</R00>
-          <R01>0</R01>
-          <R02>0</R02>
-          <R10>0</R10>
-          <R11>1</R11>
-          <R12>0</R12>
-          <R20>0</R20>
-          <R21>0</R21>
-          <R22>1</R22>
-        </CoordinateFrame>
-        <float name="Reflectance">0</float>
-        <float name="RightParamA">-0.5</float>
-        <float name="RightParamB">0.5</float>
-        <token name="RightSurface">0</token>
-        <token name="RightSurfaceInput">0</token>
-        <int name="RootPriority">0</int>
-        <Vector3 name="RotVelocity">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-        </Vector3>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <token name="shape">1</token>
-        <Vector3 name="size">
-          <X>2048</X>
-          <Y>16</Y>
-          <Z>2048</Z>
-        </Vector3>
-        <int64 name="SourceAssetId">-1</int64>
-        <BinaryString name="Tags"></BinaryString>
-        <float name="TopParamA">-0.5</float>
-        <float name="TopParamB">0.5</float>
-        <token name="TopSurface">0</token>
-        <token name="TopSurfaceInput">0</token>
-        <float name="Transparency">0</float>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c6</UniqueId>
-        <Vector3 name="Velocity">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-        </Vector3>
-      </Properties>
-      <Item class="Texture" referent="3">
-        <Properties>
-          <string name="Name">Texture</string>
-          <BinaryString name="AttributesSerialize"></BinaryString>
-          <bool name="AutoLocalize">true</bool>
-          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <Color3 name="Color3">
-            <R>0</R>
-            <G>0</G>
-            <B>0</B>
-          </Color3>
-          <Content name="EmissiveMaskContent">
-            <null>
-            </null>
-          </Content>
-          <float name="EmissiveStrength">1</float>
-          <Color3 name="EmissiveTint">
-            <R>1</R>
-            <G>1</G>
-            <B>1</B>
-          </Color3>
-          <token name="Face">1</token>
-          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <Content name="MetalnessMapContent">
-            <null>
-            </null>
-          </Content>
-          <Content name="NormalMapContent">
-            <null>
-            </null>
-          </Content>
-          <float name="OffsetStudsU">0</float>
-          <float name="OffsetStudsV">0</float>
-          <token name="ResampleMode">0</token>
-          <float name="Rotation">0</float>
-          <Content name="RoughnessMapContent">
-            <null>
-            </null>
-          </Content>
-          <bool name="DefinesCapabilities">false</bool>
-          <BinaryString name="SerializedOverrides">
-          </BinaryString>
-          <int64 name="SourceAssetId">-1</int64>
-          <float name="StudsPerTileU">8</float>
-          <float name="StudsPerTileV">8</float>
-          <BinaryString name="Tags"></BinaryString>
-          <Content name="TextureContent">
-            <uri>rbxassetid://6372755229</uri>
-          </Content>
-          <ContentId name="TexturePack">
-            <null>
-            </null>
-          </ContentId>
-          <string name="TexturePackMetadata"></string>
-          <float name="Transparency">0.8</float>
-          <Vector2 name="UVOffset">
-            <X>0</X>
-            <Y>0</Y>
-          </Vector2>
-          <Vector2 name="UVScale">
-            <X>1</X>
-            <Y>1</Y>
-          </Vector2>
-          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c7</UniqueId>
-          <int name="ZIndex">1</int>
-        </Properties>
-      </Item>
-    </Item>
-    <Item class="Terrain" referent="4">
+    <Item class="Terrain" referent="2">
       <Properties>
         <string name="Name">Terrain</string>
         <token name="AcquisitionMethod">0</token>
@@ -470,174 +300,284 @@
         <float name="WaterWaveSpeed">10</float>
       </Properties>
     </Item>
-    <Item class="SpawnLocation" referent="5">
+    <Item class="Folder" referent="3">
       <Properties>
-        <string name="Name">SpawnLocation</string>
-        <bool name="AllowTeamChangeOnTouch">false</bool>
-        <bool name="Anchored">true</bool>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <bool name="AudioCanCollide">true</bool>
-        <float name="BackParamA">-0.5</float>
-        <float name="BackParamB">0.5</float>
-        <token name="BackSurface">0</token>
-        <token name="BackSurfaceInput">0</token>
-        <float name="BottomParamA">-0.5</float>
-        <float name="BottomParamB">0.5</float>
-        <token name="BottomSurface">0</token>
-        <token name="BottomSurfaceInput">0</token>
-        <CoordinateFrame name="CFrame">
-          <X>0</X>
-          <Y>0.5</Y>
-          <Z>0</Z>
-          <R00>1</R00>
-          <R01>0</R01>
-          <R02>0</R02>
-          <R10>0</R10>
-          <R11>1</R11>
-          <R12>0</R12>
-          <R20>0</R20>
-          <R21>0</R21>
-          <R22>1</R22>
-        </CoordinateFrame>
-        <bool name="CanCollide">true</bool>
-        <bool name="CanQuery">true</bool>
-        <bool name="CanTouch">true</bool>
+        <string name="Name">BuildWorld</string>
+        <BinaryString name="AttributesSerialize">AQAAABcAAABTY2VuZUdlbmVyYXRpb25XYXJuaW5ncwIAAAAA</BinaryString>
         <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="CastShadow">true</bool>
-        <string name="CollisionGroup">Default</string>
-        <int name="CollisionGroupId">0</int>
-        <Color3uint8 name="Color3uint8">10724005</Color3uint8>
-        <PhysicalProperties name="CustomPhysicalProperties">
-          <CustomPhysics>false</CustomPhysics>
-        </PhysicalProperties>
-        <int name="Duration">0</int>
-        <bool name="EnableFluidForces">true</bool>
-        <bool name="Enabled">true</bool>
-        <token name="formFactorRaw">1</token>
-        <float name="FrontParamA">-0.5</float>
-        <float name="FrontParamB">0.5</float>
-        <token name="FrontSurface">0</token>
-        <token name="FrontSurfaceInput">0</token>
+        <Content name="ExplorerIconContent">
+          <null>
+          </null>
+        </Content>
         <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="LeftParamA">-0.5</float>
-        <float name="LeftParamB">0.5</float>
-        <token name="LeftSurface">0</token>
-        <token name="LeftSurfaceInput">0</token>
-        <bool name="Locked">false</bool>
-        <bool name="Massless">false</bool>
-        <token name="Material">256</token>
-        <string name="MaterialVariantSerialized"></string>
-        <bool name="Neutral">true</bool>
-        <CoordinateFrame name="PivotOffset">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-          <R00>1</R00>
-          <R01>0</R01>
-          <R02>0</R02>
-          <R10>0</R10>
-          <R11>1</R11>
-          <R12>0</R12>
-          <R20>0</R20>
-          <R21>0</R21>
-          <R22>1</R22>
-        </CoordinateFrame>
-        <float name="Reflectance">0</float>
-        <float name="RightParamA">-0.5</float>
-        <float name="RightParamB">0.5</float>
-        <token name="RightSurface">0</token>
-        <token name="RightSurfaceInput">0</token>
-        <int name="RootPriority">0</int>
-        <Vector3 name="RotVelocity">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-        </Vector3>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
         <bool name="DefinesCapabilities">false</bool>
         <BinaryString name="SerializedOverrides">
         </BinaryString>
-        <token name="shape">1</token>
-        <Vector3 name="size">
-          <X>12</X>
-          <Y>1</Y>
-          <Z>12</Z>
-        </Vector3>
         <int64 name="SourceAssetId">-1</int64>
         <BinaryString name="Tags"></BinaryString>
-        <int name="TeamColor">194</int>
-        <float name="TopParamA">-0.5</float>
-        <float name="TopParamB">0.5</float>
-        <token name="TopSurface">0</token>
-        <token name="TopSurfaceInput">0</token>
-        <float name="Transparency">0</float>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c9</UniqueId>
-        <Vector3 name="Velocity">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-        </Vector3>
+        <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef7</UniqueId>
       </Properties>
-      <Item class="Decal" referent="6">
+      <Item class="Model" referent="4">
         <Properties>
-          <string name="Name">Decal</string>
-          <BinaryString name="AttributesSerialize"></BinaryString>
-          <bool name="AutoLocalize">true</bool>
+          <string name="Name">Baseplate</string>
+          <BinaryString name="AttributesSerialize">AQAAAAQAAABSb2xlAgwAAABCdWlsZFN1cmZhY2U=</BinaryString>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <Color3 name="Color3">
-            <R>1</R>
-            <G>1</G>
-            <B>1</B>
-          </Color3>
-          <Content name="EmissiveMaskContent">
+          <Content name="ExplorerIconContent">
             <null>
             </null>
           </Content>
-          <float name="EmissiveStrength">1</float>
-          <Color3 name="EmissiveTint">
-            <R>1</R>
-            <G>1</G>
-            <B>1</B>
-          </Color3>
-          <token name="Face">1</token>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <Content name="MetalnessMapContent">
-            <null>
-            </null>
-          </Content>
-          <Content name="NormalMapContent">
-            <null>
-            </null>
-          </Content>
-          <token name="ResampleMode">0</token>
-          <float name="Rotation">0</float>
-          <Content name="RoughnessMapContent">
-            <null>
-            </null>
-          </Content>
+          <token name="LevelOfDetail">0</token>
+          <CoordinateFrame name="ModelMeshCFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <SharedString name="ModelMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+          <Vector3 name="ModelMeshSize">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
+          <token name="ModelStreamingMode">0</token>
+          <bool name="NeedsPivotMigration">false</bool>
+          <Ref name="PrimaryPart">null</Ref>
+          <bool name="DefinesCapabilities">false</bool>
+          <float name="ScaleFactor">1</float>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <SharedString name="SlimHash">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+          <SharedString name="SlimNormalizationData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef9</UniqueId>
+          <OptionalCoordinateFrame name="WorldPivotData">
+          </OptionalCoordinateFrame>
+        </Properties>
+        <Item class="Part" referent="5">
+          <Properties>
+            <string name="Name">Box_001</string>
+            <bool name="Anchored">true</bool>
+            <BinaryString name="AttributesSerialize">AgAAABYAAABTY2VuZUdlbmVyYXRpb25aRkluZGV4BgAAAAAAAPA/FgAAAFNjZW5lR2VuZXJhdGlvblpGU2NvcGUCBAAAAGJvZHk=</BinaryString>
+            <bool name="AudioCanCollide">true</bool>
+            <float name="BackParamA">-0.5</float>
+            <float name="BackParamB">0.5</float>
+            <token name="BackSurface">0</token>
+            <token name="BackSurfaceInput">0</token>
+            <float name="BottomParamA">-0.5</float>
+            <float name="BottomParamB">0.5</float>
+            <token name="BottomSurface">4</token>
+            <token name="BottomSurfaceInput">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>-10</Y>
+              <Z>0</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">true</bool>
+            <bool name="CanQuery">true</bool>
+            <bool name="CanTouch">true</bool>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="CastShadow">true</bool>
+            <string name="CollisionGroup">Default</string>
+            <int name="CollisionGroupId">0</int>
+            <Color3uint8 name="Color3uint8">10724005</Color3uint8>
+            <PhysicalProperties name="CustomPhysicalProperties">
+              <CustomPhysics>false</CustomPhysics>
+            </PhysicalProperties>
+            <bool name="EnableFluidForces">true</bool>
+            <token name="formFactorRaw">1</token>
+            <float name="FrontParamA">-0.5</float>
+            <float name="FrontParamB">0.5</float>
+            <token name="FrontSurface">0</token>
+            <token name="FrontSurfaceInput">0</token>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <float name="LeftParamA">-0.5</float>
+            <float name="LeftParamB">0.5</float>
+            <token name="LeftSurface">0</token>
+            <token name="LeftSurfaceInput">0</token>
+            <bool name="Locked">false</bool>
+            <bool name="Massless">false</bool>
+            <token name="Material">272</token>
+            <string name="MaterialVariantSerialized"></string>
+            <CoordinateFrame name="PivotOffset">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <float name="Reflectance">0</float>
+            <float name="RightParamA">-0.5</float>
+            <float name="RightParamB">0.5</float>
+            <token name="RightSurface">0</token>
+            <token name="RightSurfaceInput">0</token>
+            <int name="RootPriority">0</int>
+            <Vector3 name="RotVelocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <bool name="DefinesCapabilities">false</bool>
+            <BinaryString name="SerializedOverrides">
+            </BinaryString>
+            <token name="shape">1</token>
+            <Vector3 name="size">
+              <X>512</X>
+              <Y>20</Y>
+              <Z>512</Z>
+            </Vector3>
+            <int64 name="SourceAssetId">-1</int64>
+            <BinaryString name="Tags"></BinaryString>
+            <float name="TopParamA">-0.5</float>
+            <float name="TopParamB">0.5</float>
+            <token name="TopSurface">3</token>
+            <token name="TopSurfaceInput">0</token>
+            <float name="Transparency">0</float>
+            <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000efa</UniqueId>
+            <Vector3 name="Velocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="SpawnLocation" referent="6">
+        <Properties>
+          <string name="Name">PlayerSpawn</string>
+          <bool name="AllowTeamChangeOnTouch">false</bool>
+          <bool name="Anchored">true</bool>
+          <BinaryString name="AttributesSerialize">AQAAAAQAAABSb2xlAgsAAABQbGF5ZXJTcGF3bg==</BinaryString>
+          <bool name="AudioCanCollide">true</bool>
+          <float name="BackParamA">-0.5</float>
+          <float name="BackParamB">0.5</float>
+          <token name="BackSurface">0</token>
+          <token name="BackSurfaceInput">0</token>
+          <float name="BottomParamA">-0.5</float>
+          <float name="BottomParamB">0.5</float>
+          <token name="BottomSurface">4</token>
+          <token name="BottomSurfaceInput">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <bool name="CanCollide">true</bool>
+          <bool name="CanQuery">true</bool>
+          <bool name="CanTouch">true</bool>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="CastShadow">true</bool>
+          <string name="CollisionGroup">Default</string>
+          <int name="CollisionGroupId">0</int>
+          <Color3uint8 name="Color3uint8">12895428</Color3uint8>
+          <PhysicalProperties name="CustomPhysicalProperties">
+            <CustomPhysics>false</CustomPhysics>
+          </PhysicalProperties>
+          <int name="Duration">0</int>
+          <bool name="EnableFluidForces">true</bool>
+          <bool name="Enabled">true</bool>
+          <token name="formFactorRaw">1</token>
+          <float name="FrontParamA">-0.5</float>
+          <float name="FrontParamB">0.5</float>
+          <token name="FrontSurface">0</token>
+          <token name="FrontSurfaceInput">0</token>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <float name="LeftParamA">-0.5</float>
+          <float name="LeftParamB">0.5</float>
+          <token name="LeftSurface">0</token>
+          <token name="LeftSurfaceInput">0</token>
+          <bool name="Locked">false</bool>
+          <bool name="Massless">false</bool>
+          <token name="Material">272</token>
+          <string name="MaterialVariantSerialized"></string>
+          <bool name="Neutral">true</bool>
+          <CoordinateFrame name="PivotOffset">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <float name="Reflectance">0</float>
+          <float name="RightParamA">-0.5</float>
+          <float name="RightParamB">0.5</float>
+          <token name="RightSurface">0</token>
+          <token name="RightSurfaceInput">0</token>
+          <int name="RootPriority">0</int>
+          <Vector3 name="RotVelocity">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+          </Vector3>
           <bool name="DefinesCapabilities">false</bool>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
+          <token name="shape">1</token>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>1</Y>
+            <Z>6</Z>
+          </Vector3>
           <int64 name="SourceAssetId">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <Content name="TextureContent">
-            <uri>rbxasset://textures/SpawnLocation.png</uri>
-          </Content>
-          <ContentId name="TexturePack">
-            <null>
-            </null>
-          </ContentId>
-          <string name="TexturePackMetadata"></string>
+          <int name="TeamColor">194</int>
+          <float name="TopParamA">-0.5</float>
+          <float name="TopParamB">0.5</float>
+          <token name="TopSurface">3</token>
+          <token name="TopSurfaceInput">0</token>
           <float name="Transparency">0</float>
-          <Vector2 name="UVOffset">
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000efb</UniqueId>
+          <Vector3 name="Velocity">
             <X>0</X>
             <Y>0</Y>
-          </Vector2>
-          <Vector2 name="UVScale">
-            <X>1</X>
-            <Y>1</Y>
-          </Vector2>
-          <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003ca</UniqueId>
-          <int name="ZIndex">1</int>
+            <Z>0</Z>
+          </Vector3>
         </Properties>
       </Item>
     </Item>
@@ -1287,6 +1227,7 @@
       <string name="EmulatedGameLocale"></string>
       <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
       <bool name="PlayerEmulationEnabled">false</bool>
+      <bool name="PrerollAdEnabled">false</bool>
       <bool name="PseudolocalizationEnabled">false</bool>
       <bool name="DefinesCapabilities">false</bool>
       <BinaryString name="SerializedEmulatedPolicyInfo">
@@ -1372,8 +1313,32 @@
         <BinaryString name="Tags"></BinaryString>
         <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cc</UniqueId>
       </Properties>
+      <Item class="LocalScript" referent="30">
+        <Properties>
+          <string name="Name">GameAudioClient</string>
+          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{ac346b22-44ac-4cf6-b4a1-0113014d21d0}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source"><![CDATA[-- Installed by Build: builds this player's audio mixer.
+require(game:GetService("ReplicatedStorage"):WaitForChild("GameAudio", 10))
+]]></string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef6</UniqueId>
+        </Properties>
+      </Item>
     </Item>
-    <Item class="StarterCharacterScripts" referent="30">
+    <Item class="StarterCharacterScripts" referent="31">
       <Properties>
         <string name="Name">StarterCharacterScripts</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1388,7 +1353,7 @@
       </Properties>
     </Item>
   </Item>
-  <Item class="StarterPack" referent="31">
+  <Item class="StarterPack" referent="32">
     <Properties>
       <string name="Name">StarterPack</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1402,13 +1367,14 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000036d</UniqueId>
     </Properties>
   </Item>
-  <Item class="StarterGui" referent="32">
+  <Item class="StarterGui" referent="33">
     <Properties>
       <string name="Name">StarterGui</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
       <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
       <token name="ClipsDescendantsSupportsRotation">0</token>
       <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="InteractionMode">0</token>
       <bool name="ResetPlayerGuiOnSpawn">true</bool>
       <token name="RtlTextSupport">0</token>
       <bool name="DefinesCapabilities">false</bool>
@@ -1424,7 +1390,7 @@
       <token name="VirtualCursorMode">0</token>
     </Properties>
   </Item>
-  <Item class="LocalizationService" referent="33">
+  <Item class="LocalizationService" referent="34">
     <Properties>
       <string name="Name">LocalizationService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1438,7 +1404,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000370</UniqueId>
     </Properties>
   </Item>
-  <Item class="TeleportService" referent="34">
+  <Item class="TeleportService" referent="35">
     <Properties>
       <string name="Name">Teleport Service</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1452,7 +1418,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000374</UniqueId>
     </Properties>
   </Item>
-  <Item class="CollectionService" referent="35">
+  <Item class="CollectionService" referent="36">
     <Properties>
       <string name="Name">CollectionService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1466,7 +1432,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000346</UniqueId>
     </Properties>
   </Item>
-  <Item class="PhysicsService" referent="36">
+  <Item class="PhysicsService" referent="37">
     <Properties>
       <string name="Name">PhysicsService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1480,7 +1446,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000376</UniqueId>
     </Properties>
   </Item>
-  <Item class="InsertService" referent="37">
+  <Item class="InsertService" referent="38">
     <Properties>
       <string name="Name">InsertService</string>
       <bool name="AllowInsertFreeModels">false</bool>
@@ -1494,7 +1460,7 @@
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000379</UniqueId>
     </Properties>
-    <Item class="StringValue" referent="38">
+    <Item class="StringValue" referent="39">
       <Properties>
         <string name="Name">InsertionHash</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1510,7 +1476,7 @@
       </Properties>
     </Item>
   </Item>
-  <Item class="GamePassService" referent="39">
+  <Item class="GamePassService" referent="40">
     <Properties>
       <string name="Name">GamePassService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1524,7 +1490,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037a</UniqueId>
     </Properties>
   </Item>
-  <Item class="Debris" referent="40">
+  <Item class="Debris" referent="41">
     <Properties>
       <string name="Name">Debris</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1539,7 +1505,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037b</UniqueId>
     </Properties>
   </Item>
-  <Item class="CookiesService" referent="41">
+  <Item class="CookiesService" referent="42">
     <Properties>
       <string name="Name">CookiesService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1553,7 +1519,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037c</UniqueId>
     </Properties>
   </Item>
-  <Item class="Selection" referent="42">
+  <Item class="Selection" referent="43">
     <Properties>
       <string name="Name">Selection</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1567,7 +1533,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000037d</UniqueId>
     </Properties>
   </Item>
-  <Item class="VRService" referent="43">
+  <Item class="VRService" referent="44">
     <Properties>
       <string name="Name">VRService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1586,7 +1552,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000381</UniqueId>
     </Properties>
   </Item>
-  <Item class="ContextActionService" referent="44">
+  <Item class="ContextActionService" referent="45">
     <Properties>
       <string name="Name">ContextActionService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1600,7 +1566,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000382</UniqueId>
     </Properties>
   </Item>
-  <Item class="ScriptService" referent="45">
+  <Item class="ScriptService" referent="46">
     <Properties>
       <string name="Name">Instance</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1614,7 +1580,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000383</UniqueId>
     </Properties>
   </Item>
-  <Item class="AssetService" referent="46">
+  <Item class="AssetService" referent="47">
     <Properties>
       <string name="Name">AssetService</string>
       <bool name="AllowInsertFreeAssets">true</bool>
@@ -1629,7 +1595,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000384</UniqueId>
     </Properties>
   </Item>
-  <Item class="TouchInputService" referent="47">
+  <Item class="TouchInputService" referent="48">
     <Properties>
       <string name="Name">TouchInputService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1643,13 +1609,13 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000386</UniqueId>
     </Properties>
   </Item>
-  <Item class="AvatarSettings" referent="48">
+  <Item class="AvatarSettings" referent="49">
     <Properties>
       <string name="Name">AvatarSettings</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
       <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
       <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-      <int name="RulesSchemaVersion">0</int>
+      <int name="RulesSchemaVersion">3</int>
       <bool name="DefinesCapabilities">false</bool>
       <BinaryString name="SerializedOverrides">
       </BinaryString>
@@ -1657,7 +1623,7 @@
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000038c</UniqueId>
     </Properties>
-    <Item class="AvatarRules" referent="49">
+    <Item class="AvatarRules" referent="50">
       <Properties>
         <string name="Name">DefaultAvatarRules</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1669,9 +1635,9 @@
         </BinaryString>
         <int64 name="SourceAssetId">-1</int64>
         <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">0c837593221eecc20b0510b800000ea9</UniqueId>
+        <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee3</UniqueId>
       </Properties>
-      <Item class="AvatarBodyRules" referent="50">
+      <Item class="AvatarBodyRules" referent="51">
         <Properties>
           <string name="Name">AvatarBodyRules</string>
           <token name="AppearanceMode">0</token>
@@ -1713,24 +1679,24 @@
           <int64 name="CustomTorsoId">0</int64>
           <NumberRange name="CustomWidthScale">0.7 1 </NumberRange>
           <NumberRange name="CustomWorldHeight">5.5 5.5 </NumberRange>
-          <int64 name="HeadOverride">-1</int64>
+          <int64 name="HeadOverrideStorage">-1</int64>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
           <bool name="KeepPlayerHead">true</bool>
-          <int64 name="LeftArmOverride">-1</int64>
-          <int64 name="LeftLegOverride">-1</int64>
-          <int64 name="RightArmOverride">-1</int64>
-          <int64 name="RightLegOverride">-1</int64>
+          <int64 name="LeftArmOverrideStorage">-1</int64>
+          <int64 name="LeftLegOverrideStorage">-1</int64>
+          <int64 name="RightArmOverrideStorage">-1</int64>
+          <int64 name="RightLegOverrideStorage">-1</int64>
           <bool name="DefinesCapabilities">false</bool>
           <token name="ScaleMode">0</token>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
           <int64 name="SourceAssetId">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <int64 name="TorsoOverride">-1</int64>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eaa</UniqueId>
+          <int64 name="TorsoOverrideStorage">-1</int64>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee4</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarCollisionRules" referent="51">
+      <Item class="AvatarCollisionRules" referent="52">
         <Properties>
           <string name="Name">AvatarCollisionRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1755,10 +1721,10 @@
           <int64 name="SourceAssetId">-1</int64>
           <BinaryString name="Tags"></BinaryString>
           <token name="TouchAndQueryDetectionMode">0</token>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eab</UniqueId>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee5</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarAbilityRules" referent="52">
+      <Item class="AvatarAbilityRules" referent="53">
         <Properties>
           <string name="Name">AvatarAbilityRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1776,23 +1742,25 @@
           <bool name="EnableSprinting">true</bool>
           <bool name="EnableSwimming">true</bool>
           <bool name="EnableTurning">true</bool>
+          <bool name="HighFidelityMotionEnabled">false</bool>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
           <bool name="DefinesCapabilities">false</bool>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
           <int64 name="SourceAssetId">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eac</UniqueId>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee6</UniqueId>
         </Properties>
       </Item>
-      <Item class="AvatarAnimationRules" referent="53">
+      <Item class="AvatarAnimationRules" referent="54">
         <Properties>
           <string name="Name">AvatarAnimationRules</string>
           <token name="AnimationClipsMode">0</token>
           <token name="AnimationPacksMode">0</token>
           <BinaryString name="AttributesSerialize"></BinaryString>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <int64 name="ClimbAnimationOverride">-1</int64>
+          <int64 name="CheerEmoteOverride">-1</int64>
+          <int64 name="ClimbAnimationOverrideStorage">-1</int64>
           <bool name="CustomClimbAnimationEnabled">false</bool>
           <int64 name="CustomClimbAnimationId">0</int64>
           <bool name="CustomFallAnimationEnabled">false</bool>
@@ -1813,30 +1781,36 @@
           <int64 name="CustomSwimIdleAnimationId">0</int64>
           <bool name="CustomWalkAnimationEnabled">false</bool>
           <int64 name="CustomWalkAnimationId">0</int64>
-          <int64 name="FallAnimationOverride">-1</int64>
+          <int64 name="Dance2EmoteOverride">-1</int64>
+          <int64 name="Dance3EmoteOverride">-1</int64>
+          <int64 name="DanceEmoteOverride">-1</int64>
+          <int64 name="FallAnimationOverrideStorage">-1</int64>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <int64 name="IdleAltAnimationOverride">-1</int64>
-          <int64 name="IdleAnimationOverride">-1</int64>
-          <int64 name="JumpAnimationOverride">-1</int64>
-          <int64 name="MoodAnimationOverride">-1</int64>
-          <int64 name="RunAnimationOverride">-1</int64>
+          <int64 name="IdleAltAnimationOverrideStorage">-1</int64>
+          <int64 name="IdleAnimationOverrideStorage">-1</int64>
+          <int64 name="JumpAnimationOverrideStorage">-1</int64>
+          <int64 name="LaughEmoteOverride">-1</int64>
+          <int64 name="MoodAnimationOverrideStorage">-1</int64>
+          <int64 name="PointEmoteOverride">-1</int64>
+          <int64 name="RunAnimationOverrideStorage">-1</int64>
           <bool name="DefinesCapabilities">false</bool>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
           <int64 name="SourceAssetId">-1</int64>
-          <int64 name="SwimAnimationOverride">-1</int64>
-          <int64 name="SwimIdleAnimationOverride">-1</int64>
+          <int64 name="SwimAnimationOverrideStorage">-1</int64>
+          <int64 name="SwimIdleAnimationOverrideStorage">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000ead</UniqueId>
-          <int64 name="WalkAnimationOverride">-1</int64>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee7</UniqueId>
+          <int64 name="WalkAnimationOverrideStorage">-1</int64>
+          <int64 name="WaveEmoteOverride">-1</int64>
         </Properties>
       </Item>
-      <Item class="AvatarAccessoryRules" referent="54">
+      <Item class="AvatarAccessoryRules" referent="55">
         <Properties>
           <string name="Name">AvatarAccessoryRules</string>
           <token name="AccessoryMode">0</token>
           <BinaryString name="AttributesSerialize"></BinaryString>
-          <int64 name="BackAccessoryOverride">-1</int64>
+          <int64 name="BackAccessoryOverrideStorage">-1</int64>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
           <token name="CustomAccessoryMode">0</token>
           <bool name="CustomBackAccessoryEnabled">false</bool>
@@ -1859,10 +1833,10 @@
           <bool name="EnableSound">true</bool>
           <bool name="EnableSpawnEffects">true</bool>
           <bool name="EnableVFX">true</bool>
-          <int64 name="FaceAccessoryOverride">-1</int64>
-          <int64 name="FrontAccessoryOverride">-1</int64>
-          <int64 name="HairAccessoryOverride">-1</int64>
-          <int64 name="HeadAccessoryOverride">-1</int64>
+          <int64 name="FaceAccessoryOverrideStorage">-1</int64>
+          <int64 name="FrontAccessoryOverrideStorage">-1</int64>
+          <int64 name="HairAccessoryOverrideStorage">-1</int64>
+          <int64 name="HeadAccessoryOverrideStorage">-1</int64>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
           <Vector3 name="LimitBounds">
             <X>0</X>
@@ -1870,25 +1844,25 @@
             <Z>0</Z>
           </Vector3>
           <token name="LimitMethod">1</token>
-          <int64 name="NeckAccessoryOverride">-1</int64>
+          <int64 name="NeckAccessoryOverrideStorage">-1</int64>
           <bool name="DefinesCapabilities">false</bool>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
-          <int64 name="ShoulderAccessoryOverride">-1</int64>
+          <int64 name="ShoulderAccessoryOverrideStorage">-1</int64>
           <int64 name="SourceAssetId">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eae</UniqueId>
-          <int64 name="WaistAccessoryOverride">-1</int64>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee8</UniqueId>
+          <int64 name="WaistAccessoryOverrideStorage">-1</int64>
         </Properties>
       </Item>
-      <Item class="AvatarClothingRules" referent="55">
+      <Item class="AvatarClothingRules" referent="56">
         <Properties>
           <string name="Name">AvatarClothingRules</string>
           <BinaryString name="AttributesSerialize"></BinaryString>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-          <int64 name="ClassicPantsOverride">-1</int64>
-          <int64 name="ClassicShirtOverride">-1</int64>
-          <int64 name="ClassicTShirtOverride">-1</int64>
+          <int64 name="ClassicPantsOverrideStorage">-1</int64>
+          <int64 name="ClassicShirtOverrideStorage">-1</int64>
+          <int64 name="ClassicTShirtOverrideStorage">-1</int64>
           <token name="ClothingMode">0</token>
           <bool name="CustomClassicPantsAccessoryEnabled">false</bool>
           <int64 name="CustomClassicPantsAccessoryId">0</int64>
@@ -1915,32 +1889,32 @@
           <int64 name="CustomSweaterAccessoryId">0</int64>
           <bool name="CustomTShirtAccessoryEnabled">false</bool>
           <int64 name="CustomTShirtAccessoryId">0</int64>
-          <int64 name="DressSkirtAccessoryOverride">-1</int64>
+          <int64 name="DressSkirtAccessoryOverrideStorage">-1</int64>
           <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-          <int64 name="JacketAccessoryOverride">-1</int64>
-          <int64 name="LeftShoeAccessoryOverride">-1</int64>
+          <int64 name="JacketAccessoryOverrideStorage">-1</int64>
+          <int64 name="LeftShoeAccessoryOverrideStorage">-1</int64>
           <Vector3 name="LimitBounds">
             <X>0</X>
             <Y>0</Y>
             <Z>0</Z>
           </Vector3>
-          <int64 name="PantsAccessoryOverride">-1</int64>
-          <int64 name="RightShoeAccessoryOverride">-1</int64>
+          <int64 name="PantsAccessoryOverrideStorage">-1</int64>
+          <int64 name="RightShoeAccessoryOverrideStorage">-1</int64>
           <bool name="DefinesCapabilities">false</bool>
           <BinaryString name="SerializedOverrides">
           </BinaryString>
-          <int64 name="ShirtAccessoryOverride">-1</int64>
-          <int64 name="ShortsAccessoryOverride">-1</int64>
+          <int64 name="ShirtAccessoryOverrideStorage">-1</int64>
+          <int64 name="ShortsAccessoryOverrideStorage">-1</int64>
           <int64 name="SourceAssetId">-1</int64>
-          <int64 name="SweaterAccessoryOverride">-1</int64>
-          <int64 name="TShirtAccessoryOverride">-1</int64>
+          <int64 name="SweaterAccessoryOverrideStorage">-1</int64>
+          <int64 name="TShirtAccessoryOverrideStorage">-1</int64>
           <BinaryString name="Tags"></BinaryString>
-          <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eaf</UniqueId>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ee9</UniqueId>
         </Properties>
       </Item>
     </Item>
   </Item>
-  <Item class="LodDataService" referent="56">
+  <Item class="LodDataService" referent="57">
     <Properties>
       <string name="Name">Instance</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1954,7 +1928,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003be</UniqueId>
     </Properties>
   </Item>
-  <Item class="Packages" referent="57">
+  <Item class="Packages" referent="58">
     <Properties>
       <string name="Name">Packages</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1972,7 +1946,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000390</UniqueId>
     </Properties>
   </Item>
-  <Item class="GuidRegistryService" referent="58">
+  <Item class="GuidRegistryService" referent="59">
     <Properties>
       <string name="Name">GuidRegistryService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -1986,7 +1960,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e2500000391</UniqueId>
     </Properties>
   </Item>
-  <Item class="ConfigureServerService" referent="59">
+  <Item class="ConfigureServerService" referent="60">
     <Properties>
       <string name="Name">ConfigureServerService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2000,7 +1974,7 @@
       <UniqueId name="UniqueId">5c146097571060f00a7981d000000398</UniqueId>
     </Properties>
   </Item>
-  <Item class="DataStoreService" referent="60">
+  <Item class="DataStoreService" referent="61">
     <Properties>
       <string name="Name">DataStoreService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2016,7 +1990,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bc</UniqueId>
     </Properties>
   </Item>
-  <Item class="HttpService" referent="61">
+  <Item class="HttpService" referent="62">
     <Properties>
       <string name="Name">HttpService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2031,16 +2005,17 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003b0</UniqueId>
     </Properties>
   </Item>
-  <Item class="Lighting" referent="62">
+  <Item class="Lighting" referent="63">
     <Properties>
       <string name="Name">Lighting</string>
       <Color3 name="Ambient">
-        <R>0.27450982</R>
-        <G>0.27450982</G>
-        <B>0.27450982</B>
+        <R>0.5019608</R>
+        <G>0.5019608</G>
+        <B>0.5019608</B>
       </Color3>
-      <BinaryString name="AttributesSerialize">AgAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMBIAAAAFJCWF9PcmlnaW5hbFRlY2hub2xvZ3lPbkZpbGVMb2FkBAMAAAA=</BinaryString>
-      <float name="Brightness">3</float>
+      <float name="AmbientOcclusionIntensity">1</float>
+      <BinaryString name="AttributesSerialize">AQAAACYAAABSQlhfTGlnaHRpbmdUZWNobm9sb2d5VW5pZmllZE1pZ3JhdGlvbgMB</BinaryString>
+      <float name="Brightness">2</float>
       <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
       <Color3 name="ColorShift_Bottom">
         <R>0</R>
@@ -2066,11 +2041,12 @@
       <float name="GeographicLatitude">0</float>
       <bool name="GlobalShadows">true</bool>
       <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <token name="LightAttenuationMode">0</token>
       <token name="LightingStyle">1</token>
       <Color3 name="OutdoorAmbient">
-        <R>0.27450982</R>
-        <G>0.27450982</G>
-        <B>0.27450982</B>
+        <R>0.5019608</R>
+        <G>0.5019608</G>
+        <B>0.5019608</B>
       </Color3>
       <bool name="Outlines">false</bool>
       <bool name="PrioritizeLightingQuality">true</bool>
@@ -2081,140 +2057,40 @@
       <int64 name="SourceAssetId">-1</int64>
       <BinaryString name="Tags"></BinaryString>
       <token name="Technology">3</token>
-      <string name="TimeOfDay">14:30:00</string>
+      <string name="TimeOfDay">14:00:00</string>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bd</UniqueId>
     </Properties>
-    <Item class="Sky" referent="63">
+    <Item class="Atmosphere" referent="64">
       <Properties>
-        <string name="Name">Sky</string>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="CelestialBodiesShown">true</bool>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="MoonAngularSize">11</float>
-        <Content name="MoonTextureContent">
-          <uri>rbxassetid://6444320592</uri>
-        </Content>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <Content name="SkyboxBackContent">
-          <uri>rbxassetid://6444884337</uri>
-        </Content>
-        <Content name="SkyboxDownContent">
-          <uri>rbxassetid://6444884785</uri>
-        </Content>
-        <Content name="SkyboxFrontContent">
-          <uri>rbxassetid://6444884337</uri>
-        </Content>
-        <Content name="SkyboxLeftContent">
-          <uri>rbxassetid://6444884337</uri>
-        </Content>
-        <Vector3 name="SkyboxOrientation">
-          <X>0</X>
-          <Y>0</Y>
-          <Z>0</Z>
-        </Vector3>
-        <Content name="SkyboxRightContent">
-          <uri>rbxassetid://6444884337</uri>
-        </Content>
-        <Content name="SkyboxUpContent">
-          <uri>rbxassetid://6412503613</uri>
-        </Content>
-        <int64 name="SourceAssetId">332039975</int64>
-        <int name="StarCount">3000</int>
-        <float name="SunAngularSize">11</float>
-        <Content name="SunTextureContent">
-          <uri>rbxassetid://6196665106</uri>
-        </Content>
-        <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003cf</UniqueId>
-      </Properties>
-    </Item>
-    <Item class="SunRaysEffect" referent="64">
-      <Properties>
-        <string name="Name">SunRays</string>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="Enabled">true</bool>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="Intensity">0.01</float>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <int64 name="SourceAssetId">-1</int64>
-        <float name="Spread">0.1</float>
-        <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d0</UniqueId>
-      </Properties>
-    </Item>
-    <Item class="Atmosphere" referent="65">
-      <Properties>
-        <string name="Name">Atmosphere</string>
+        <string name="Name">SceneGenerationAtmosphere</string>
         <BinaryString name="AttributesSerialize"></BinaryString>
         <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
         <Color3 name="Color">
-          <R>0.78039217</R>
-          <G>0.78039217</G>
-          <B>0.78039217</B>
+          <R>0.7843</R>
+          <G>0.6667</G>
+          <B>0.4235</B>
         </Color3>
         <Color3 name="Decay">
-          <R>0.41568628</R>
-          <G>0.4392157</G>
-          <B>0.49019608</B>
+          <R>0.3608</R>
+          <G>0.2353</G>
+          <B>0.0549</B>
         </Color3>
-        <float name="Density">0.3</float>
+        <float name="Density">0</float>
         <float name="Glare">0</float>
         <float name="Haze">0</float>
         <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="Offset">0.25</float>
+        <float name="Offset">0</float>
         <bool name="DefinesCapabilities">false</bool>
         <BinaryString name="SerializedOverrides">
         </BinaryString>
         <int64 name="SourceAssetId">-1</int64>
+        <float name="StartDistance">0</float>
         <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d1</UniqueId>
-      </Properties>
-    </Item>
-    <Item class="BloomEffect" referent="66">
-      <Properties>
-        <string name="Name">Bloom</string>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="Enabled">true</bool>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="Intensity">1</float>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <float name="Size">24</float>
-        <int64 name="SourceAssetId">-1</int64>
-        <BinaryString name="Tags"></BinaryString>
-        <float name="Threshold">2</float>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d2</UniqueId>
-      </Properties>
-    </Item>
-    <Item class="DepthOfFieldEffect" referent="67">
-      <Properties>
-        <string name="Name">DepthOfField</string>
-        <BinaryString name="AttributesSerialize"></BinaryString>
-        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-        <bool name="Enabled">false</bool>
-        <float name="FarIntensity">0.1</float>
-        <float name="FocusDistance">0.05</float>
-        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-        <float name="InFocusRadius">30</float>
-        <float name="NearIntensity">0.75</float>
-        <bool name="DefinesCapabilities">false</bool>
-        <BinaryString name="SerializedOverrides">
-        </BinaryString>
-        <int64 name="SourceAssetId">-1</int64>
-        <BinaryString name="Tags"></BinaryString>
-        <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003d3</UniqueId>
+        <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef8</UniqueId>
       </Properties>
     </Item>
   </Item>
-  <Item class="ProximityPromptService" referent="68">
+  <Item class="ProximityPromptService" referent="65">
     <Properties>
       <string name="Name">ProximityPromptService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2231,7 +2107,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003bf</UniqueId>
     </Properties>
   </Item>
-  <Item class="ReplicatedStorage" referent="69">
+  <Item class="ReplicatedStorage" referent="66">
     <Properties>
       <string name="Name">ReplicatedStorage</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2244,8 +2120,756 @@
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039a</UniqueId>
     </Properties>
+    <Item class="ModuleScript" referent="67">
+      <Properties>
+        <string name="Name">GameAudio</string>
+        <BinaryString name="AttributesSerialize">AgAAABAAAABHYW1lQXVkaW9WZXJzaW9uBgAAAAAAABhADAAAAFNraWxsTGlicmFyeQIUAAAAZ2FtZS1hdWRpby9HYW1lQXVkaW8=</BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <ContentId name="LinkedSource">
+          <null>
+          </null>
+        </ContentId>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="ScriptGuid">{b415f63d-28c9-4fd2-b0b0-e4f15ccb9411}</string>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <string name="Source"><![CDATA[-- GameAudio v2: plays a game's sound templates through a mixer on the new Audio API.
+-- Installed as ReplicatedStorage.GameAudio; game code uses
+-- `local GameAudio = require(ReplicatedStorage:WaitForChild("GameAudio", 10))`.
+-- Reinstalling replaces this source, so call the API rather than editing it.
+--
+-- It keeps every promise GameAudio v1 made:
+-- the same five calls, no setup call, no call yields, safe to require on a server
+-- with no client, and `Sound` templates under GameAudio.Sounds keep playing.
+-- What changes is the engine. Each client builds one mixer the first time the module
+-- is required there:
+--
+--   SFX ───────┬─ highpass ─────────────┐
+--   UI ────────┼─ highpass ─────────────┤
+--   Character ─┼─ highpass ─────────────┤
+--              └─> Sidechain (key only) ├─> Master ─> limiter ─> device output
+--   Music ─ highpass ─ compressor <─────┤   (Music 5 dB under the rest)
+--   Environmental ─ highpass ─ compressor   (Environmental 3 dB under the rest)
+--
+-- The settings are Sean Varah's, chosen by ear (2026-10-14, 2026-11-08, 2026-11-09 and 2026-11-21) and
+-- asserted by scripts/test_game_audio_runtime.py, so a change is deliberate.
+--
+-- GameAudio and Sounds are filled in by whatever installs this file. VERSION is
+-- an integer the installers compare: they write this source only over a lower one.
+-- The test fails when this file changes and VERSION does not.
+--
+-- Source: services/creator-agents-service/lib/audio/game_audio.luau. lib/ holds the Luau
+-- libraries Build installs into games, one folder per area; none is a skill or seen by
+-- the model. Each installer embeds a byte-identical copy (scripts/test_game_audio_install.py
+-- checks it), so change it here and copy it into each installer. Owner: Sean Varah.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local SoundService = game:GetService("SoundService")
+local TweenService = game:GetService("TweenService")
+
+local VERSION = 6
+
+-- Buses and the duck (D-4, revision 5). SFX, UI and Character key the duck; Music and
+-- Environmental dip. Character carries Roblox's own character sounds (jump, land, run...).
+local BUSES = { "SFX", "UI", "Character", "Music", "Environmental" }
+local KEYS = { SFX = true, UI = true, Character = true }
+local DUCKED = { Music = true, Environmental = true }
+local HIGHPASS_HZ = { SFX = 30, UI = 120, Character = 30, Music = 30, Environmental = 80 }
+local DUCK = { Threshold = -20, Ratio = 3, Attack = 0.010, Release = 0.150, MakeupGain = 0 }
+local LIMITER = { MaxLevel = -1, Release = 0.100 }
+-- Music sits 5 dB under the other buses (0.5623 is -5 dB) and Environmental 3 dB (0.7079 is
+-- -3 dB), so ambience stays about 2 dB over the music rather than 5; every other bus is 0 dB.
+local BUS_GAIN = { Music = 0.5623, Environmental = 0.7079 }
+-- A game's own level for a bus, in dB on top of BUS_GAIN: the GameAudio module's
+-- Level_<bus> attribute (Level_Music = -3). It saves with the place and replicates.
+local LEVEL_PREFIX = "Level_"
+
+local DEFAULT_COOLDOWN = 0.05
+-- 1 s for state changes and sudden breaks; game code passes {fade = 4} to mix a playlist.
+local DEFAULT_FADE = 1
+local LATE_TEMPLATE_WAIT = 5
+local MAX_ONE_SHOT_SECONDS = 30
+
+local RIG_NAME = "GameAudioMixer"
+-- Sounds the server starts live here so every client can find and route them.
+local LIVE_NAME = "GameAudioLive"
+local GROUP_PREFIX = "GameAudio:"
+-- Attributes on the live folder that carry the server's setEnabled state to clients.
+local ENABLED_PREFIX = "Enabled_"
+-- Roblox's character sounds (SoundService.CharacterSoundsUseNewApi, which the install
+-- turns on) play through this emitter in each character. No listener hears LOCAL_GROUP.
+local CHARACTER_EMITTER = "RbxCharacterSoundsEmitter"
+local LOCAL_GROUP = GROUP_PREFIX .. "Local"
+
+local GameAudio = { VERSION = VERSION }
+
+local isClient = RunService:IsClient()
+local enabled = { SFX = true, UI = true, Character = true, Music = true, Environmental = true }
+local lastPlayed = {}
+local active = {}
+local warned = {}
+local bed = nil
+-- Bumped by every music() and stop() call, so a bed whose template arrives late starts
+-- only for the newest request, with that request's options.
+local musicRequest = 0
+local rig = nil
+
+local function warnOnce(key, message)
+	if warned[key] then
+		return
+	end
+	warned[key] = true
+	warn("[GameAudio] " .. message)
+end
+
+-- Every node this module creates is runtime-only. A mixer saved with the place
+-- would come back on every client, next to the one it builds.
+local function make(className, name, parent, props)
+	local instance = Instance.new(className)
+	instance.Name = name
+	instance.Archivable = false
+	for key, value in props or {} do
+		instance[key] = value
+	end
+	instance.Parent = parent
+	return instance
+end
+
+local function child(parent, className, name, props)
+	local existing = parent:FindFirstChild(name)
+	if existing and existing:IsA(className) then
+		for key, value in props or {} do
+			existing[key] = value
+		end
+		return existing
+	end
+	return make(className, name, parent, props)
+end
+
+local function wire(source, target, targetName, parent)
+	local name = "To" .. target.Name .. (targetName or "")
+	local host = parent or source
+	local existing = host:FindFirstChild(name)
+	if existing and existing:IsA("Wire") and existing.SourceInstance == source and existing.TargetInstance == target then
+		return existing
+	end
+	local props = { SourceInstance = source, TargetInstance = target }
+	if targetName then
+		props.TargetName = targetName
+	end
+	return make("Wire", name, host, props)
+end
+
+-- A bus fader's volume: its setting plus the game's Level_<bus>, or 0 when it is off.
+local function busVolume(bus)
+	if not enabled[bus] then
+		return 0
+	end
+	local module = ReplicatedStorage:FindFirstChild("GameAudio")
+	local db = module and module:GetAttribute(LEVEL_PREFIX .. bus)
+	return (BUS_GAIN[bus] or 1) * 10 ^ ((if type(db) == "number" then db else 0) / 20)
+end
+
+-- Finds or builds this client's mixer and resets every setting, so a re-require
+-- after an update can't leave a stale value, such as a bypassed compressor.
+local function buildRig()
+	local folder = child(SoundService, "Folder", RIG_NAME)
+	local master = child(folder, "AudioFader", "Master", { Volume = 1, Bypass = false })
+	local limiter = child(folder, "AudioLimiter", "MasterLimiter", {
+		MaxLevel = LIMITER.MaxLevel,
+		Release = LIMITER.Release,
+		Bypass = false,
+	})
+	local output = child(folder, "AudioDeviceOutput", "Output")
+	wire(master, limiter)
+	wire(limiter, output)
+	local key = child(folder, "AudioFader", "Sidechain", { Volume = 1, Bypass = false })
+
+	local faders = {}
+	local compressors = {}
+	for _, bus in BUSES do
+		local fader = child(folder, "AudioFader", bus, { Volume = busVolume(bus), Bypass = false })
+		local highpass = child(folder, "AudioFilter", bus .. "Highpass", {
+			FilterType = Enum.AudioFilterType.Highpass12dB,
+			Frequency = HIGHPASS_HZ[bus],
+			Q = 0.707,
+			Bypass = false,
+		})
+		wire(fader, highpass)
+		local tail = highpass
+		if DUCKED[bus] then
+			local props = table.clone(DUCK)
+			props.Bypass = false
+			local compressor = child(folder, "AudioCompressor", bus .. "Duck", props)
+			wire(highpass, compressor)
+			wire(key, compressor, "Sidechain")
+			compressors[bus] = compressor
+			tail = compressor
+		end
+		if KEYS[bus] then
+			wire(highpass, key)
+		end
+		wire(tail, master)
+		faders[bus] = fader
+	end
+	return { folder = folder, faders = faders, compressors = compressors, listeners = {} }
+end
+
+-- Spatial sounds reach a bus through a listener on the camera that hears only
+-- this module's emitters for that bus. Other audio (FourD vehicles, the default
+-- listener) uses other interaction groups, so it is never routed twice.
+local function listenerFor(bus)
+	local listener = rig.listeners[bus]
+	local camera = workspace.CurrentCamera
+	if listener and listener.Parent then
+		if camera and listener.Parent ~= camera then
+			listener.Parent = camera
+		end
+		return listener
+	end
+	listener = make("AudioListener", RIG_NAME .. bus, camera or rig.folder, {
+		AudioInteractionGroup = GROUP_PREFIX .. bus,
+	})
+	wire(listener, rig.faders[bus], nil, rig.folder)
+	rig.listeners[bus] = listener
+	return listener
+end
+
+local function templateFolder()
+	-- Found by path, not through `script`: Rebar's playtest harness runs modules
+	-- with a stand-in `script` that answers every index with another stand-in.
+	local module = ReplicatedStorage:FindFirstChild("GameAudio")
+	return module and module:FindFirstChild("Sounds")
+end
+
+local function isTemplate(instance)
+	return typeof(instance) == "Instance" and (instance:IsA("Sound") or instance:IsA("AudioPlayer"))
+end
+
+local function template(name)
+	if isTemplate(name) then
+		return name
+	end
+	if type(name) ~= "string" then
+		return nil
+	end
+	local folder = templateFolder()
+	local found = folder and folder:FindFirstChild(name)
+	return if isTemplate(found) then found else nil
+end
+
+local function kindOf(source)
+	return if source:GetAttribute("Kind") == "music" then "music" else "sfx"
+end
+
+local function busFor(source, kind, opts)
+	local named = opts.bus or source:GetAttribute("Bus")
+	if type(named) == "string" and enabled[named] ~= nil then
+		return named
+	end
+	return if kind == "music" then "Music" else "SFX"
+end
+
+-- A legacy Sound has no audio pins, so it can't be wired into the mixer. A
+-- Sound template plays as an AudioPlayer of the same clip, at the same level.
+local function newPlayer(source, parent)
+	local player
+	if source:IsA("AudioPlayer") then
+		player = source:Clone()
+		player.Archivable = false
+	else
+		player = make("AudioPlayer", source.Name, nil, {
+			Asset = source.SoundId,
+			Volume = source.Volume,
+			PlaybackSpeed = source.PlaybackSpeed,
+			Looping = source.Looped,
+		})
+	end
+	-- StartMs skips the clip's leading silence, measured with its level (curated cards).
+	local startMs = source:GetAttribute("StartMs")
+	if type(startMs) == "number" and startMs > 0 then
+		player.TimePosition = startMs / 1000
+		-- A looping clip wraps to its loop start, so start the loop past the silence too.
+		-- LoopRegion is a range, so it needs an end too. The clip's length isn't known yet (it loads after this), so use 3600 s, longer than any Roblox audio clip; the loop then ends where the clip does.
+		player.LoopRegion = NumberRange.new(startMs / 1000, 3600)
+	end
+	player.Parent = parent
+	return player
+end
+
+local function anchorFor(at)
+	local kind = typeof(at)
+	if kind == "Instance" then
+		if at:IsA("BasePart") or at:IsA("Attachment") then
+			return at, nil
+		end
+		if at:IsA("Model") then
+			local part = at.PrimaryPart or at:FindFirstChildWhichIsA("BasePart", true)
+			if part then
+				return part, nil
+			end
+		end
+		return nil, nil
+	end
+	local position = if kind == "Vector3" then at elseif kind == "CFrame" then at.Position else nil
+	local terrain = workspace:FindFirstChildOfClass("Terrain")
+	if not position or not terrain then
+		return nil, nil
+	end
+	local anchor = make("Attachment", "GameAudioAt", terrain)
+	anchor.WorldPosition = position
+	return anchor, anchor
+end
+
+local function liveFolder()
+	return child(workspace, "Folder", LIVE_NAME)
+end
+
+-- Connects a player to its bus. On a client, straight into the bus or through an
+-- emitter this client's listener hears. On the server there is no mixer and no
+-- output: every client routes the sound into its own buses, so it is mixed and
+-- ducked like a client sound and heard once. Every client has a mixer
+-- because the install seeds a LocalScript that requires this module.
+local function route(player, bus, anchor)
+	local emitter = nil
+	if anchor then
+		-- The old Sound API's fall-off (Inverse, full volume to 10 studs). Left unset, the
+		-- engine's default curve fades from about 4 studs: 7.5 to 10 dB quieter past 10.
+		emitter = make("AudioEmitter", "GameAudioEmitter", anchor, {
+			AudioInteractionGroup = GROUP_PREFIX .. bus,
+			DistanceAttenuationMode = Enum.DistanceAttenuationMode.Inverse,
+			DistanceAttenuationBounds = NumberRange.new(10, 10000),
+		})
+		wire(player, emitter)
+		if isClient then
+			listenerFor(bus)
+		end
+	elseif isClient then
+		wire(player, rig.faders[bus])
+	end
+	return emitter
+end
+
+-- A client routes a sound the server started. Its children can replicate after
+-- it, in any order, so each one is handled as it arrives. Deciding once, when the
+-- player appears, misses a late Wire and plays a spatial sound twice.
+local function adopt(player)
+	if not player:IsA("AudioPlayer") then
+		return
+	end
+	local function take(node)
+		if not node:IsA("Wire") then
+			return
+		end
+		-- The emitter sits under a part elsewhere in Workspace and can replicate after
+		-- the Wire (StreamingEnabled), so the Wire's target can arrive later.
+		local function check()
+			local bus = player:GetAttribute("Bus")
+			if bus and rig.faders[bus] and node.TargetInstance and node.TargetInstance:IsA("AudioEmitter") then
+				listenerFor(bus)
+			end
+		end
+		check()
+		if not node.TargetInstance then
+			node:GetPropertyChangedSignal("TargetInstance"):Connect(check)
+		end
+	end
+	local function claim()
+		local bus = player:GetAttribute("Bus")
+		if not bus or not rig.faders[bus] then
+			return
+		end
+		for _, node in player:GetChildren() do
+			take(node)
+		end
+		if player:GetAttribute("Spatial") ~= true then
+			-- A client-made Wire under a replicated player stays on this client.
+			wire(player, rig.faders[bus])
+		end
+	end
+	player.ChildAdded:Connect(take)
+	player:GetAttributeChangedSignal("Bus"):Connect(claim)
+	claim()
+end
+
+-- Sets a bus on or off, at its level, on this client: Music fades over 0.2 s, the rest switch at once.
+local function applyEnabled(bus, on)
+	enabled[bus] = on
+	if rig then
+		TweenService:Create(rig.faders[bus], TweenInfo.new(if bus == "Music" then 0.2 else 0), {
+			Volume = busVolume(bus),
+		}):Play()
+	end
+end
+
+local function watchLive()
+	local function watch(folder)
+		for _, player in folder:GetChildren() do
+			adopt(player)
+		end
+		folder.ChildAdded:Connect(adopt)
+		-- setEnabled on the server reaches every client through these attributes,
+		-- as v1's replicated SoundGroups did.
+		for _, bus in BUSES do
+			local function follow()
+				local on = folder:GetAttribute(ENABLED_PREFIX .. bus)
+				if type(on) == "boolean" then
+					applyEnabled(bus, on)
+				end
+			end
+			follow()
+			folder:GetAttributeChangedSignal(ENABLED_PREFIX .. bus):Connect(follow)
+		end
+	end
+	local folder = workspace:FindFirstChild(LIVE_NAME)
+	if folder then
+		watch(folder)
+		return
+	end
+	local connection
+	connection = workspace.ChildAdded:Connect(function(added)
+		if added.Name == LIVE_NAME and added:IsA("Folder") then
+			connection:Disconnect()
+			watch(added)
+		end
+	end)
+end
+
+-- Another character's sounds reach Character through the camera listener, from where it
+-- stands. The local character's emitter goes to a group nothing hears and each of its
+-- players is wired straight into Character, so it is heard once and at full level (from the
+-- camera it would sit under the duck's threshold). Other clients hear it as another
+-- character. Each Wire lives under its player, so a respawn takes it away.
+local function takeCharacterNode(node, own)
+	if node:IsA("AudioEmitter") and node.Name == CHARACTER_EMITTER then
+		node.AudioInteractionGroup = if own then LOCAL_GROUP else GROUP_PREFIX .. "Character"
+		if not own then
+			listenerFor("Character")
+		end
+	elseif own and node:IsA("Wire") then
+		local function flat()
+			local source, target = node.SourceInstance, node.TargetInstance
+			if source and source:IsA("AudioPlayer") and target and target:IsA("AudioEmitter")
+				and target.Name == CHARACTER_EMITTER then
+				wire(source, rig.faders.Character)
+			end
+		end
+		flat()
+		node:GetPropertyChangedSignal("TargetInstance"):Connect(flat)
+	end
+end
+
+local function watchCharacter(character, own)
+	for _, node in character:GetDescendants() do
+		takeCharacterNode(node, own)
+	end
+	character.DescendantAdded:Connect(function(node)
+		takeCharacterNode(node, own)
+	end)
+end
+
+local function watchPlayer(player)
+	local own = player == Players.LocalPlayer
+	if player.Character then
+		watchCharacter(player.Character, own)
+	end
+	player.CharacterAdded:Connect(function(character)
+		watchCharacter(character, own)
+	end)
+end
+
+local function ensureRig()
+	if rig or not isClient then
+		return
+	end
+	rig = buildRig()
+	watchLive()
+	local module = ReplicatedStorage:FindFirstChild("GameAudio")
+	if module then
+		for _, bus in BUSES do
+			module:GetAttributeChangedSignal(LEVEL_PREFIX .. bus):Connect(function()
+				applyEnabled(bus, enabled[bus])
+			end)
+		end
+	end
+	-- Listeners live on the camera; a game that replaces it moves them along, and a
+	-- listener lost with a destroyed camera is rebuilt on the new one.
+	workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
+		local buses = {}
+		for bus in rig.listeners do
+			table.insert(buses, bus)
+		end
+		for _, bus in buses do
+			local listener = rig.listeners[bus]
+			if listener.Parent then
+				if workspace.CurrentCamera then
+					listener.Parent = workspace.CurrentCamera
+				end
+			else
+				rig.listeners[bus] = nil
+				listenerFor(bus)
+			end
+		end
+	end)
+	for _, player in Players:GetPlayers() do
+		watchPlayer(player)
+	end
+	Players.PlayerAdded:Connect(watchPlayer)
+end
+
+local function parentFor()
+	return if isClient then rig.folder else liveFolder()
+end
+
+-- play(name, {at?, volume?, pitch?, cooldown?, bus?}) -> AudioPlayer?
+function GameAudio.play(name, opts, extra)
+	if name == GameAudio then
+		name, opts = opts, extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	ensureRig()
+	local source = template(name)
+	if not source then
+		warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
+		return nil
+	end
+	local kind = kindOf(source)
+	local bus = busFor(source, kind, opts)
+	if not enabled[bus] then
+		return nil
+	end
+	local key = if type(name) == "string" then name else source
+	local now = os.clock()
+	local cooldown = if type(opts.cooldown) == "number" then opts.cooldown else DEFAULT_COOLDOWN
+	local last = lastPlayed[key]
+	if last and now - last < cooldown then
+		return nil
+	end
+	lastPlayed[key] = now
+
+	local player = newPlayer(source, nil)
+	if type(opts.volume) == "number" then
+		-- AudioPlayer and Sound both take 0-10 and cap anything else without an error.
+		player.Volume = math.clamp(opts.volume, 0, 10)
+	end
+	if type(opts.pitch) == "number" and opts.pitch > 0 then
+		player.PlaybackSpeed = opts.pitch
+	end
+	local anchor, ownedAnchor = nil, nil
+	if opts.at ~= nil then
+		anchor, ownedAnchor = anchorFor(opts.at)
+	end
+	-- Set before parenting, so they replicate with the player.
+	player:SetAttribute("Bus", bus)
+	player:SetAttribute("Spatial", anchor ~= nil)
+	player.Parent = parentFor()
+	local emitter = route(player, bus, anchor)
+
+	local finished = false
+	local function forget()
+		if finished then
+			return
+		end
+		finished = true
+		active[player] = nil
+		if emitter then
+			emitter:Destroy()
+		end
+		if ownedAnchor then
+			ownedAnchor:Destroy()
+		end
+	end
+	local function cleanup()
+		if not finished then
+			forget()
+			player:Destroy()
+		end
+	end
+	player.Destroying:Once(forget)
+	-- A spatial sound goes with the part it plays at, as v1's Sound under its anchor did.
+	if emitter then
+		emitter.Destroying:Once(cleanup)
+	end
+	-- A looped player lives until game code destroys it. Stopping it is a pause,
+	-- and Play resumes it on the same route.
+	if not player.Looping then
+		player.Ended:Once(cleanup)
+		local length = player.TimeLength
+		local lifetime = if length > 0 then length / player.PlaybackSpeed + 1 else MAX_ONE_SHOT_SECONDS
+		task.delay(lifetime, cleanup)
+	end
+
+	active[player] = true
+	-- Starts by itself once the clip loads, without yielding.
+	player:Play()
+	return player
+end
+
+local function fadeOutBed(fade)
+	local old = bed
+	bed = nil
+	if not old then
+		return
+	end
+	local player = old.player
+	if fade <= 0 or not player.Parent then
+		player:Destroy()
+		return
+	end
+	local tween = TweenService:Create(player, TweenInfo.new(fade), { Volume = 0 })
+	tween.Completed:Once(function()
+		player:Destroy()
+	end)
+	tween:Play()
+end
+
+local function startBed(name, source, fade, loop)
+	local player = newPlayer(source, nil)
+	-- A bed loops even when its template doesn't, so a clip inserted unlooped still loops.
+	-- A playlist plays each track with {loop = false} and starts the next on Ended.
+	player.Looping = loop
+	local bus = busFor(source, "music", {})
+	player:SetAttribute("Bus", bus)
+	player:SetAttribute("Spatial", false)
+	local target = player.Volume
+	player.Volume = if fade > 0 then 0 else target
+	player.Parent = parentFor()
+	route(player, bus, nil)
+	player:Play()
+	if fade > 0 then
+		TweenService:Create(player, TweenInfo.new(fade), { Volume = target }):Play()
+	end
+	bed = { name = name, player = player }
+	return player
+end
+
+-- music(name?, {fade?, loop?}) -> AudioPlayer?; one bed at a time, crossfaded, looping
+-- unless loop is false. music(nil) fades it out.
+function GameAudio.music(name, opts, extra)
+	if name == GameAudio then
+		name, opts = opts, extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	ensureRig()
+	local fade = if type(opts.fade) == "number" and opts.fade >= 0 then opts.fade else DEFAULT_FADE
+	local loop = opts.loop ~= false
+	if bed and bed.name == name and bed.player.Parent and (bed.player.Looping or bed.player.IsPlaying) then
+		-- Same bed: keep it playing, but take this call's loop setting.
+		bed.player.Looping = loop
+		return bed.player
+	end
+	musicRequest += 1
+	local request = musicRequest
+	fadeOutBed(fade)
+	if name == nil then
+		return nil
+	end
+	local source = template(name)
+	if source then
+		return startBed(name, source, fade, loop)
+	end
+	-- A client can start before the templates replicate; pick the bed up when
+	-- it arrives, in the background and for a bounded time.
+	task.spawn(function()
+		local deadline = os.clock() + LATE_TEMPLATE_WAIT
+		while os.clock() < deadline and musicRequest == request and bed == nil do
+			task.wait(0.25)
+			local late = template(name)
+			if late and musicRequest == request and bed == nil then
+				startBed(name, late, fade, loop)
+				return
+			end
+		end
+		if musicRequest == request and bed == nil then
+			warnOnce("missing:" .. tostring(name), `no sound named "{tostring(name)}"; add it with the game-audio install script`)
+		end
+	end)
+	return nil
+end
+
+-- stop({fade?}): the bed and every playing sound from play().
+function GameAudio.stop(opts, extra)
+	if opts == GameAudio then
+		opts = extra
+	end
+	opts = if type(opts) == "table" then opts else {}
+	musicRequest += 1
+	fadeOutBed(if type(opts.fade) == "number" then opts.fade else 0)
+	local playing = {}
+	for player in active do
+		table.insert(playing, player)
+	end
+	for _, player in playing do
+		player:Destroy()
+	end
+end
+
+-- setEnabled("music" | "sfx" | bus name, on). "sfx" covers every bus but Music, as
+-- v1's SFX group covered every sound that wasn't music; that now includes Roblox's
+-- character sounds.
+function GameAudio.setEnabled(kind, on, extra)
+	if kind == GameAudio then
+		kind, on = on, extra
+	end
+	local buses = if kind == "music"
+		then { "Music" }
+		elseif kind == "sfx" then { "SFX", "UI", "Character", "Environmental" }
+		elseif type(kind) == "string" and enabled[kind] ~= nil then { kind }
+		else nil
+	if not buses then
+		warnOnce("kind:" .. tostring(kind), `setEnabled expects "music", "sfx" or a bus name, got {tostring(kind)}`)
+		return
+	end
+	ensureRig()
+	for _, bus in buses do
+		applyEnabled(bus, on ~= false)
+		if not isClient then
+			liveFolder():SetAttribute(ENABLED_PREFIX .. bus, on ~= false)
+		end
+	end
+end
+
+-- The client's mixer is built here, on first require, so game code that only plays
+-- from the server still has a client to route its sounds.
+if isClient and RunService:IsRunning() and Players.LocalPlayer then
+	ensureRig()
+end
+
+return GameAudio
+]]></string>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef4</UniqueId>
+      </Properties>
+      <Item class="Folder" referent="68">
+        <Properties>
+          <string name="Name">Sounds</string>
+          <BinaryString name="AttributesSerialize">AQAAAAwAAABTa2lsbExpYnJhcnkCFAAAAGdhbWUtYXVkaW8vR2FtZUF1ZGlv</BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <Content name="ExplorerIconContent">
+            <null>
+            </null>
+          </Content>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <Color3 name="IconTint">
+            <R>0</R>
+            <G>0</G>
+            <B>0</B>
+          </Color3>
+          <bool name="DefinesCapabilities">false</bool>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef5</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
   </Item>
-  <Item class="ServerScriptService" referent="70">
+  <Item class="ServerScriptService" referent="69">
     <Properties>
       <string name="Name">ServerScriptService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2259,6 +2883,1847 @@
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039b</UniqueId>
     </Properties>
+    <Item class="Script" referent="70">
+      <Properties>
+        <string name="Name">Framework</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <bool name="Disabled">false</bool>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <ContentId name="LinkedSource">
+          <null>
+          </null>
+        </ContentId>
+        <token name="RunContext">0</token>
+        <bool name="DefinesCapabilities">false</bool>
+        <string name="ScriptGuid"></string>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <string name="Source"><![CDATA[local AssetService = game:GetService("AssetService")
+
+local STUDS = 1 / 0.28
+local BUILD_CROPS = true
+local CROP_THIN = 1
+local CROP_TILE = 96
+local HALF = 330
+local PI = math.pi
+
+local function hash(x, y, seed)
+	local s = math.sin(x * 127.1 + y * 311.7 + (seed or 0) * 74.7) * 43758.5453
+	return s - math.floor(s)
+end
+
+local function pick(list, i)
+	return list[math.abs(math.floor(i)) % #list + 1]
+end
+
+local FIELDS = {
+	{ r = { -318, -318, -205, -70 }, crop = "corn" },
+	{ r = { -108, -318, -14, -196 }, crop = "wheat" },
+	{ r = { -108, -150, -14, -14 }, crop = "pasture" },
+	{ r = { 14, -318, 318, -214 }, crop = "wheat" },
+	{ r = { -318, 14, -232, 120 }, crop = "soy" },
+	{ r = { -186, 14, -20, 78 }, crop = "wheat" },
+	{ r = { -318, 226, -150, 318 }, crop = "corn" },
+	{ r = { -140, 250, -24, 318 }, crop = "plowed" },
+	{ r = { 24, 14, 170, 78 }, crop = "soy" },
+	{ r = { 40, 276, 318, 318 }, crop = "plowed" },
+	{ r = { -318, -62, -205, -14 }, crop = "plowed" },
+	{ r = { 24, -84, 318, -14 }, crop = "pasture" },
+}
+
+local ROADS = {
+	{ a = { -1400, 0 }, b = { 1400, 0 }, width = 10, kind = "highway" },
+	{ a = { 0, -1400 }, b = { 0, 1400 }, width = 10, kind = "highway" },
+	{ a = { -128, 112 }, b = { 128, 112 }, width = 7, kind = "street" },
+	{ a = { -128, 196 }, b = { 312, 196 }, width = 7, kind = "street" },
+	{ a = { -128, 112 }, b = { -128, 196 }, width = 7, kind = "street" },
+	{ a = { 5, -110 }, b = { 262, -110 }, width = 6, kind = "street" },
+	{ a = { 5, -190 }, b = { 262, -190 }, width = 6, kind = "street" },
+	{ a = { 262, -113 }, b = { 262, -187 }, width = 6, kind = "street" },
+	{ a = { 214, 5 }, b = { 214, 268 }, width = 8, kind = "street" },
+	{ a = { -156, -5 }, b = { -156, -176 }, width = 4.5, kind = "dirt" },
+	{ a = { -156, -160 }, b = { -118, -160 }, width = 4.5, kind = "dirt" },
+	{ a = { -210, 5 }, b = { -210, 180 }, width = 4.5, kind = "dirt" },
+}
+
+local YARDS = {
+	{ r = { -196, -186, -116, -104 }, tone = "lawn" },
+	{ r = { -172, -172, -126, -124 }, tone = "dirt" },
+	{ r = { -232, 128, -156, 206 }, tone = "lawn" },
+	{ r = { -222, 140, -176, 186 }, tone = "dirt" },
+	{ r = { 14, -206, 254, -94 }, tone = "lawn" },
+	{ r = { 140, 92, 312, 270 }, tone = "gravel" },
+	{ r = { -136, 84, 136, 240 }, tone = "lawn" },
+	{ r = { 8, 8, 44, 40 }, tone = "gravel" },
+}
+
+local function sub(a, b)
+	return { a[1] - b[1], a[2] - b[2], a[3] - b[3] }
+end
+
+local function cross(a, b)
+	return { a[2] * b[3] - a[3] * b[2], a[3] * b[1] - a[1] * b[3], a[1] * b[2] - a[2] * b[1] }
+end
+
+local function dot(a, b)
+	return a[1] * b[1] + a[2] * b[2] + a[3] * b[3]
+end
+
+local WHITE = { 1, 1, 1 }
+local GLASS = { 0.018, 0.024, 0.028 }
+local TYRE = { 0.012, 0.012, 0.012 }
+local DARK = { 0.03, 0.03, 0.03 }
+
+local function quad(s, a, b, c, d, color, inside)
+	inside = inside or { 0, 0, 0 }
+	local n1 = cross(sub(b, a), sub(d, a))
+	local n2 = cross(sub(c, b), sub(d, b))
+	local n = { n1[1] + n2[1], n1[2] + n2[2], n1[3] + n2[3] }
+	local mid = {}
+	for i = 1, 3 do
+		mid[i] = (a[i] + b[i] + c[i] + d[i]) / 4 - inside[i]
+	end
+	if dot(n, mid) < 0 then
+		n = { -n[1], -n[2], -n[3] }
+	end
+	local entry = { a, b, c, d, color = color, normal = n }
+	table.insert(s, entry)
+	return entry
+end
+
+local function box(s, c, size, color, tx, tz)
+	tx = tx or 1
+	tz = tz or 1
+	local w, h, d = size[1] / 2, size[2] / 2, size[3] / 2
+	local function p(sx, sy, sz)
+		return { c[1] + sx * w * (sy > 0 and tx or 1), c[2] + sy * h, c[3] + sz * d * (sy > 0 and tz or 1) }
+	end
+	quad(s, p(-1, 1, -1), p(1, 1, -1), p(1, 1, 1), p(-1, 1, 1), color, c)
+	quad(s, p(-1, -1, -1), p(1, -1, -1), p(1, -1, 1), p(-1, -1, 1), color, c)
+	quad(s, p(-1, -1, -1), p(1, -1, -1), p(1, 1, -1), p(-1, 1, -1), color, c)
+	quad(s, p(-1, -1, 1), p(1, -1, 1), p(1, 1, 1), p(-1, 1, 1), color, c)
+	quad(s, p(-1, -1, -1), p(-1, -1, 1), p(-1, 1, 1), p(-1, 1, -1), color, c)
+	quad(s, p(1, -1, -1), p(1, -1, 1), p(1, 1, 1), p(1, 1, -1), color, c)
+end
+
+local function drum(s, c, radius, width, color, cap, sides)
+	cap = cap or color
+	sides = sides or 12
+	local function ring(i, x)
+		local a = i / sides * PI * 2
+		return { c[1] + x, c[2] + math.cos(a) * radius, c[3] + math.sin(a) * radius }
+	end
+	for i = 0, sides - 1 do
+		quad(s, ring(i, -width / 2), ring(i + 1, -width / 2), ring(i + 1, width / 2), ring(i, width / 2), color, c)
+		for _, side in { -1, 1 } do
+			local x = side * width / 2
+			local hub = { c[1] + x, c[2], c[3] }
+			quad(s, hub, ring(i, x), ring(i + 1, x), hub, cap, c)
+		end
+	end
+end
+
+local function gableShape()
+	local s = {}
+	local function a(z)
+		return { -0.5, -0.5, z }
+	end
+	local function b(z)
+		return { 0.5, -0.5, z }
+	end
+	local function c(z)
+		return { 0, 0.5, z }
+	end
+	local inside = { 0, -0.2, 0 }
+	for _, z in { -0.5, 0.5 } do
+		quad(s, a(z), b(z), c(z), c(z), WHITE, inside)
+	end
+	quad(s, a(-0.5), b(-0.5), b(0.5), a(0.5), WHITE, inside)
+	quad(s, a(-0.5), c(-0.5), c(0.5), a(0.5), WHITE, inside)
+	quad(s, b(-0.5), c(-0.5), c(0.5), b(0.5), WHITE, inside)
+	return s
+end
+
+local function coneShape()
+	local s = {}
+	local function ring(i, r, y)
+		local a = i / 20 * PI * 2
+		return { math.cos(a) * r, y, math.sin(a) * r }
+	end
+	for i = 0, 19 do
+		quad(s, ring(i, 0.5, -0.5), ring(i + 1, 0.5, -0.5), ring(i + 1, 0.02, 0.5), ring(i, 0.02, 0.5), WHITE)
+		for _, cap in { { 0.5, -0.5 }, { 0.02, 0.5 } } do
+			local hub = { 0, cap[2], 0 }
+			quad(s, hub, ring(i, cap[1], cap[2]), ring(i + 1, cap[1], cap[2]), hub, WHITE)
+		end
+	end
+	return s
+end
+
+local function carBody(s, stations)
+	local function ring(k)
+		return {
+			{ -k.w * 0.9, k.low, k.z }, { -k.w, k.low + 0.22, k.z }, { -k.w * 0.97, k.belt, k.z }, { -k.roofW, k.roof, k.z },
+			{ k.roofW, k.roof, k.z }, { k.w * 0.97, k.belt, k.z }, { k.w, k.low + 0.22, k.z }, { k.w * 0.9, k.low, k.z },
+		}
+	end
+	for i = 1, #stations - 1 do
+		local a, b = stations[i], stations[i + 1]
+		local ra, rb = ring(a), ring(b)
+		local inside = { 0, (a.low + a.belt) / 2, (a.z + b.z) / 2 }
+		for j = 0, 7 do
+			local k = (j + 1) % 8
+			local side = j == 2 or j == 4
+			local glass = (side and a.cabin and b.cabin) or (j == 3 and math.abs(b.roof - a.roof) > 0.25)
+			quad(s, ra[j + 1], ra[k + 1], rb[k + 1], rb[j + 1], glass and GLASS or (j == 7 and DARK or WHITE), inside)
+		end
+	end
+	for _, k in { stations[1], stations[#stations] } do
+		local r = ring(k)
+		local inside = { 0, (k.low + k.belt) / 2, 0 }
+		quad(s, r[1], r[2], r[7], r[8], WHITE, inside)
+		quad(s, r[2], r[3], r[6], r[7], WHITE, inside)
+		quad(s, r[3], r[4], r[5], r[6], WHITE, inside)
+	end
+end
+
+local function wheels(s, x, front, rear, r, y)
+	for _, sx in { -1, 1 } do
+		for _, z in { front, rear } do
+			drum(s, { sx * x, y, z }, r, 0.24, TYRE, { 0.22, 0.22, 0.23 })
+		end
+	end
+end
+
+local function stationMaker(y)
+	return function(z, w, low, belt, roof, roofW, cabin)
+		return { z = z, w = w, low = low + y, belt = belt + y, roof = roof + y, roofW = roofW, cabin = cabin }
+	end
+end
+
+local function sedanShape()
+	local s = {}
+	local y = -0.72
+	local st = stationMaker(y)
+	carBody(s, {
+		st(-2.25, 0.78, 0.36, 0.86, 0.92, 0.66), st(-2.1, 0.86, 0.28, 0.92, 0.98, 0.72), st(-1.45, 0.9, 0.24, 0.94, 1.02, 0.74, true), st(-0.75, 0.9, 0.22, 0.93, 1.42, 0.6, true),
+		st(0.05, 0.9, 0.22, 0.91, 1.44, 0.61, true), st(0.95, 0.9, 0.24, 0.9, 0.98, 0.74, true), st(1.9, 0.87, 0.26, 0.82, 0.86, 0.7), st(2.25, 0.74, 0.34, 0.66, 0.7, 0.6),
+	})
+	wheels(s, 0.82, 1.4, -1.4, 0.33, 0.33 + y)
+	for _, x in { -0.58, 0.58 } do
+		box(s, { x, 0.62 + y, 2.2 }, { 0.34, 0.14, 0.14 }, { 1.6, 1.55, 1.4 })
+		box(s, { x, 0.78 + y, -2.2 }, { 0.36, 0.14, 0.1 }, { 0.5, 0.015, 0.012 })
+	end
+	return s
+end
+
+local function pickupShape()
+	local s = {}
+	local y = -0.92
+	local st = stationMaker(y)
+	carBody(s, {
+		st(-0.85, 0.98, 0.44, 1.14, 1.2, 0.9, true), st(-0.6, 0.98, 0.42, 1.14, 1.82, 0.74, true), st(0.55, 0.98, 0.42, 1.12, 1.84, 0.74, true),
+		st(1.15, 0.98, 0.44, 1.12, 1.2, 0.88, true), st(2.35, 0.95, 0.46, 1.06, 1.12, 0.84), st(2.6, 0.9, 0.5, 0.94, 0.98, 0.78),
+	})
+	box(s, { 0, 0.66 + y, -1.75 }, { 1.9, 0.5, 1.9 }, WHITE)
+	for _, x in { -0.92, 0.92 } do
+		box(s, { x, 1.02 + y, -1.75 }, { 0.1, 0.36, 1.9 }, WHITE)
+	end
+	box(s, { 0, 1.02 + y, -2.66 }, { 1.9, 0.36, 0.1 }, WHITE)
+	box(s, { 0, 0.92 + y, -1.75 }, { 1.72, 0.03, 1.8 }, DARK)
+	wheels(s, 0.9, 1.6, -1.75, 0.42, 0.42 + y)
+	for _, x in { -0.66, 0.66 } do
+		box(s, { x, 0.84 + y, 2.58 }, { 0.36, 0.2, 0.12 }, { 1.6, 1.55, 1.4 })
+		box(s, { x * 1.3, 0.9 + y, -2.7 }, { 0.14, 0.3, 0.06 }, { 0.5, 0.015, 0.012 })
+	end
+	return s
+end
+
+local function tractorShape()
+	local s = {}
+	local y = -1.3
+	box(s, { 0, 1.15 + y, 0.9 }, { 0.8, 0.7, 2 }, WHITE, 0.92, 1)
+	box(s, { 0, 0.85 + y, -0.6 }, { 1, 0.8, 1.2 }, WHITE)
+	box(s, { 0, 1.75 + y, -0.55 }, { 1.15, 1.0, 1.15 }, GLASS, 0.9, 0.9)
+	box(s, { 0, 2.34 + y, -0.55 }, { 1.3, 0.14, 1.35 }, WHITE)
+	box(s, { 0.28, 1.8 + y, 1.2 }, { 0.09, 0.7, 0.09 }, DARK)
+	for _, x in { -0.86, 0.86 } do
+		drum(s, { x, 0.85 + y, -0.75 }, 0.85, 0.42, TYRE, { 0.75, 0.55, 0.06 }, 14)
+		drum(s, { x * 0.86, 0.5 + y, 1.45 }, 0.5, 0.28, TYRE, { 0.75, 0.55, 0.06 })
+	end
+	return s
+end
+
+local function baleShape()
+	local s = {}
+	for _, ring in { { 0.72, 1.16, { 1, 1, 1 } }, { 0.75, 0.3, { 0.85, 0.85, 0.85 } }, { 0.6, 1.2, { 0.8, 0.78, 0.74 } }, { 0.4, 1.23, { 0.66, 0.63, 0.58 } }, { 0.2, 1.25, { 0.9, 0.88, 0.82 } } } do
+		drum(s, { 0, 0, 0 }, ring[1], ring[2], ring[3], ring[3], 16)
+	end
+	return s
+end
+
+local function treeShape(kind)
+	local s = {}
+	local trunkH = kind == "tree" and 0.42 or (kind == "pine" and 0.22 or 0.05)
+	local bark = { 0.16, 0.12, 0.09 }
+	local function ring(i, r, y)
+		local a = i / 6 * PI * 2
+		return { math.cos(a) * r, y, math.sin(a) * r }
+	end
+	if kind ~= "bush" then
+		for i = 0, 5 do
+			local trunk = quad(s, ring(i, 0.035, 0), ring(i + 1, 0.035, 0), ring(i + 1, 0.018, trunkH + 0.3), ring(i, 0.018, trunkH + 0.3), bark, { 0, 0.3, 0 })
+			trunk.uv = { { 0.96, 0.5 }, { 0.99, 0.5 }, { 0.99, 0.55 }, { 0.96, 0.55 } }
+		end
+	end
+	local cards = kind == "bush" and 12 or (kind == "pine" and 30 or 36)
+	for i = 0, cards - 1 do
+		local f = (i + 0.5) / cards
+		local a = i * 2.399963
+		local y, r, size
+		if kind == "pine" then
+			y = 0.14 + f * 0.8
+			r = 0.21 * (1 - f) + 0.01
+			size = 0.3 * (1 - f * 0.65)
+		else
+			local up = 1 - 2 * f
+			local spread = math.sqrt(1 - up * up)
+			local jitter = 0.75 + hash(i, 3) * 0.4
+			y = (kind == "bush" and 0.28 or 0.66) + up * (kind == "bush" and 0.2 or 0.25) * jitter
+			r = spread * (kind == "bush" and 0.42 or 0.3) * jitter
+			size = kind == "bush" and 0.5 or 0.34
+		end
+		local c = { math.cos(a) * r, y, math.sin(a) * r }
+		local tilt = hash(i, 7) * 6.28
+		local right = { math.cos(a + tilt), hash(i, 5) - 0.5, math.sin(a + tilt) }
+		local up = kind == "pine" and { math.cos(a) * 0.5, 0.75, math.sin(a) * 0.5 } or { -math.sin(tilt) * 0.6, 0.85, math.cos(tilt) * 0.6 }
+		local function corner(x, v)
+			local out = {}
+			for k = 1, 3 do
+				out[k] = c[k] + (right[k] * x + up[k] * v) * size * 0.55
+			end
+			return out
+		end
+		local tone = 0.62 + 0.38 * math.min(1, math.max(0, (c[2] - 0.2) / 0.7)) * (0.8 + hash(i, 11) * 0.3)
+		local mid = { 0, kind == "pine" and y - 0.15 or (kind == "bush" and 0.1 or 0.58), 0 }
+		local n = { c[1] - mid[1], c[2] - mid[2] + 0.1, c[3] - mid[3] }
+		local length = math.sqrt(dot(n, n))
+		local card = quad(s, corner(-1, -1), corner(1, -1), corner(1, 1), corner(-1, 1), { tone, tone, tone }, { 0, 0.5, 0 })
+		card.soft = { n[1] / length, n[2] / length, n[3] / length }
+		if kind == "pine" then
+			card.uv = { { 0.5, 0 }, { 0.94, 0 }, { 0.94, 1 }, { 0.5, 1 } }
+		else
+			card.uv = { { 0, 0 }, { 0.48, 0 }, { 0.48, 1 }, { 0, 1 } }
+		end
+	end
+	return s
+end
+
+local shapeData = {
+	gable = gableShape(),
+	cone = coneShape(),
+	sedan = sedanShape(),
+	pickup = pickupShape(),
+	tractor = tractorShape(),
+	bale = baleShape(),
+	tree = treeShape("tree"),
+	pine = treeShape("pine"),
+	bush = treeShape("bush"),
+}
+
+local bounds = {}
+for name, quads in shapeData do
+	local lo, hi = { math.huge, math.huge, math.huge }, { -math.huge, -math.huge, -math.huge }
+	for _, q in quads do
+		for i = 1, 4 do
+			for k = 1, 3 do
+				lo[k] = math.min(lo[k], q[i][k])
+				hi[k] = math.max(hi[k], q[i][k])
+			end
+		end
+	end
+	bounds[name] = {
+		size = { hi[1] - lo[1], hi[2] - lo[2], hi[3] - lo[3] },
+		center = { (hi[1] + lo[1]) / 2, (hi[2] + lo[2]) / 2, (hi[3] + lo[3]) / 2 },
+	}
+end
+
+local function halfOf(shape)
+	local mesh = shape
+	if shape == "gableWood" or shape == "gableMetal" then
+		mesh = "gable"
+	end
+	local b = bounds[mesh]
+	if b then
+		return b.size[1] / 2, b.size[2] / 2, b.size[3] / 2
+	end
+	return 0.5, 0.5, 0.5
+end
+
+local DENSITY = { concrete = 1.6, brick = 1.4, metal = 0.5, cyl = 0.7, shingle = 0.8, wood = 0.8, siding = 0.8, window = 0.8, windowLit = 0.8, paint = 0.8, dome = 0.5 }
+
+local function yawPitchRoll(yaw, pitch, roll)
+	local sy, cy = math.sin(yaw / 2), math.cos(yaw / 2)
+	local sp, cp = math.sin(pitch / 2), math.cos(pitch / 2)
+	local sr, cr = math.sin(roll / 2), math.cos(roll / 2)
+	return cy * sp * cr + sy * cp * sr, sy * cp * cr - cy * sp * sr, cy * cp * sr - sy * sp * cr, cy * cp * cr + sy * sp * sr
+end
+
+local structures = {}
+local current, currentYaw, currentHold
+
+local function begin(name, kind, x, z, yaw, hold, value, heft)
+	current = { name = name, kind = kind, x = x, z = z, radius = 0, pieces = {}, value = value, heft = heft }
+	currentYaw = yaw
+	currentHold = hold
+	table.insert(structures, current)
+end
+
+local function part(shape, x, y, z, w, h, d, o)
+	o = o or {}
+	local s = current
+	local cos, sin = math.cos(currentYaw), math.sin(currentYaw)
+	local wx = s.x + x * cos + z * sin
+	local wz = s.z - x * sin + z * cos
+	local qx, qy, qz, qw = yawPitchRoll(o.ry or 0, o.rx or 0, o.rz or 0)
+	local ay, aw = math.sin(currentYaw / 2), math.cos(currentYaw / 2)
+	qx, qy, qz, qw = aw * qx + ay * qz, aw * qy + ay * qw, aw * qz - ay * qx, aw * qw - ay * qy
+	local halfX, halfY, halfZ = halfOf(shape)
+	local hold = (o.hold or 0) >= 90 and 99 or currentHold + (o.hold or 0)
+	local volume = w * h * d * halfX * halfY * halfZ * 8
+	local weight = o.weight or math.min(9, math.max(0.15, volume ^ (1 / 3) * (DENSITY[shape] or 0.8)))
+	table.insert(s.pieces, {
+		shape = shape, color = o.c, x = wx, y = y, z = wz, qx = qx, qy = qy, qz = qz, qw = qw,
+		sx = w, sy = h, sz = d, hold = hold, tier = o.tier or 0, weight = weight, value = 0,
+	})
+	s.radius = math.max(s.radius, math.sqrt((wx - s.x) ^ 2 + (wz - s.z) ^ 2) + math.max(halfX * w, halfZ * d))
+end
+
+local function finish()
+	local sum = 0
+	for _, p in current.pieces do
+		if p.hold < 90 then
+			sum += p.weight
+		end
+	end
+	if sum == 0 then
+		sum = 1
+	end
+	for _, p in current.pieces do
+		if p.hold < 90 then
+			p.value = current.value * p.weight / sum
+		end
+	end
+end
+
+local WALLS = { "#e9e6dc", "#c9d3cf", "#d9c9a3", "#9fb0b5", "#e3d7c3", "#b7a98f", "#8fa08e", "#c7b3a0" }
+local ROOFS = { "#4c4a4a", "#5a4438", "#3b4248", "#6a4b40", "#54524c" }
+
+local function wall(shape, x, z, len, h, along, o)
+	local n = math.max(1, math.floor(len / (o.step or 2.7) + 0.5))
+	local w = len / n
+	local thick = o.thick or 0.22
+	local y0 = o.y or 0.2
+	local hold = o.hold or 0
+	local tier = o.tier or 0
+	for i = 0, n - 1 do
+		local at = -len / 2 + w * (i + 0.5)
+		local px = along == "x" and x + at or x
+		local pz = along == "x" and z or z + at
+		local sx, sz = w, thick
+		if along ~= "x" then
+			sx, sz = thick, w
+		end
+		part(shape, px, y0 + h / 2, pz, sx, h, sz, { c = o.c, hold = hold, tier = tier })
+		local mark = o.openings and string.sub(o.openings, i + 1, i + 1) or ""
+		local function face(shapeName, fy, ww, hh, dd, opts)
+			if along == "x" then
+				part(shapeName, px, fy, pz, ww, hh, dd, opts)
+			else
+				part(shapeName, px, fy, pz, dd, hh, ww, opts)
+			end
+		end
+		if mark == "w" then
+			local lit = math.fmod(i + math.floor(x * 3 + z + 0.5), 3) == (o.lit or 0)
+			face(lit and "windowLit" or "window", y0 + h * 0.56, math.min(1.25, w * 0.55), 1.25, thick + 0.12, { hold = hold - 0.25, tier = tier })
+		end
+		if mark == "d" then
+			face("paint", y0 + 1.05, 1, 2.1, thick + 0.1, { c = "#6d2f26", hold = hold - 0.2, tier = tier })
+		end
+		if mark == "g" then
+			face("paint", y0 + 1.2, w * 0.86, 2.3, thick + 0.1, { c = "#d5d3cb", hold = hold - 0.2, tier = tier })
+		end
+	end
+end
+
+local function with(base, extra)
+	local out = table.clone(base)
+	for k, v in extra do
+		out[k] = v
+	end
+	return out
+end
+
+local function gableRoof(shape, len, depth, y, rise, strips, c, tier, hold, over)
+	over = over or 0.45
+	local slope = math.atan2(rise, depth / 2)
+	local width = math.sqrt(rise ^ 2 + (depth / 2) ^ 2) + over
+	local step = (len + over * 2) / strips
+	for _, side in { -1, 1 } do
+		for i = 0, strips - 1 do
+			local x = -len / 2 - over + step * (i + 0.5)
+			local out = width / 2 * math.cos(slope)
+			part(shape, x, y + rise - width / 2 * math.sin(slope) + 0.08, side * out, step, 0.16, width, { c = c, rx = side * slope, tier = tier, hold = hold + (i % 2) * 0.08 })
+		end
+	end
+end
+
+local function house(x, z, yaw, seed)
+	local two = seed % 3 == 1
+	local w = 10 + seed % 3
+	local d = 7.5 + seed % 2
+	local h = two and 5.4 or 3
+	local c = pick(WALLS, seed * 3 + 1)
+	local roof = pick(ROOFS, seed * 7 + 2)
+	local rise = 2 + (seed % 2) * 0.5
+	begin(two and "Two-storey house" or "House", "building", x, z, yaw, 2.1, two and 310000 or 210000, two and 60 or 50)
+	part("concrete", 0, 0.1, 0, w + 0.5, 0.24, d + 0.5, { c = "#8d8b85", hold = 99 })
+	part("wood", 0, 0.24, 0, w - 0.3, 0.05, d - 0.3, { c = "#9a7a55", hold = 99 })
+	for s = 0, (two and 1 or 0) do
+		local o = { c = c, y = 0.2 + s * 2.7, hold = 0.45 - s * 0.35, tier = s, lit = seed % 3 }
+		local wh = two and 2.7 or 3
+		wall("siding", 0, -d / 2, w, wh, "x", with(o, { openings = s > 0 and "wwww" or "wdww" }))
+		wall("siding", 0, d / 2, w, wh, "x", with(o, { openings = "wwww" }))
+		wall("siding", -w / 2, 0, d, wh, "z", with(o, { openings = "w w" }))
+		wall("siding", w / 2, 0, d, wh, "z", with(o, { openings = " w " }))
+	end
+	if two then
+		part("wood", 0, 2.9, 0, w - 0.4, 0.16, d - 0.4, { c = "#8d7654", hold = 0.3, tier = 1 })
+	end
+	local top = 0.2 + h
+	for _, s in { -1, 1 } do
+		part("gable", s * (w / 2 - 0.1), top + rise / 2, 0, d, rise, 0.2, { c = c, ry = PI / 2, tier = 2, hold = -0.1 })
+	end
+	gableRoof("shingle", w, d, top, rise, 4, roof, 3, -0.4)
+	part("brick", w * 0.28, top + rise * 0.85, d * 0.2, 0.8, rise + 1, 0.8, { c = "#b9b0a8", tier = 3, hold = -0.2 })
+	part("wood", 0, 0.35, -d / 2 - 1, w * 0.6, 0.3, 2, { c = "#a39684", hold = 0.2 })
+	for _, s in { -1, 0, 1 } do
+		part("pipe", s * w * 0.27, 1.5, -d / 2 - 1.8, 0.16, 2.3, 0.16, { c = "#e8e6de", hold = -0.4 })
+	end
+	part("shingle", 0, 2.75, -d / 2 - 1, w * 0.62, 0.12, 2.3, { c = roof, rx = -0.16, tier = 1, hold = -0.7 })
+	part("paint", -w * 0.28, 0.6, d * 0.15, 2, 0.7, 0.9, { c = "#7a4a3a", hold = -0.9 })
+	part("paint", w * 0.25, 0.55, -d * 0.18, 1.5, 0.5, 2, { c = "#c8cbd0", hold = -0.9 })
+	part("paint", w * 0.36, 1.1, d * 0.3, 0.8, 1.7, 0.7, { c = "#dfe1e2", hold = -0.8 })
+	finish()
+end
+
+local function barn(x, z, yaw, red)
+	local w, d, h = 16, 11, 4.6
+	local c = red and "#b8402c" or "#c9c4b6"
+	begin("Barn", "building", x, z, yaw, 1.55, 160000, 70)
+	part("concrete", 0, 0.08, 0, w + 0.4, 0.2, d + 0.4, { c = "#7c766b", hold = 99 })
+	local o = { c = c, hold = 0.45, step = 2.0 }
+	wall("wood", 0, -d / 2, w, h, "x", with(o, { openings = "  w  w " }))
+	wall("wood", 0, d / 2, w, h, "x", with(o, { openings = "  w  w " }))
+	wall("wood", -w / 2, 0, d, h, "z", o)
+	wall("wood", w / 2, 0, d, h, "z", o)
+	for _, s in { -1, 1 } do
+		for _, k in { -1, 1 } do
+			part("wood", s * (w / 2 + 0.16), 1.95, k * 1.5, 0.12, 3.5, 2.8, { c = red and "#a23522" or "#a9a394", hold = 0.1 })
+			part("paint", s * (w / 2 + 0.25), 1.95, k * 1.5, 0.08, 0.2, 4.3, { c = "#ece9df", rx = 0.88 * k, hold = 0 })
+			part("paint", s * (w / 2 + 0.25), 1.95, k * 1.5, 0.08, 0.2, 4.3, { c = "#ece9df", rx = -0.88 * k, hold = 0 })
+			part("paint", s * (w / 2 + 0.25), 3.7, k * 1.5, 0.08, 0.22, 2.9, { c = "#ece9df", hold = 0 })
+		end
+	end
+	for _, s in { -1, 1 } do
+		part("gableWood", s * (w / 2 - 0.1), h + 0.2 + 1.9, 0, d, 3.8, 0.2, { c = c, ry = PI / 2, tier = 1, hold = 0 })
+		part("window", s * (w / 2 + 0.06), h + 1.6, 0, 0.2, 1.3, 1.3, { tier = 1, hold = -0.2 })
+	end
+	for i = 0, 3 do
+		part("wood", -w / 2 + 2.6 + i * 3.6, h, 0, 0.26, 0.26, d, { c = "#6b5138", tier = 1, hold = 0.1 })
+	end
+	gableRoof("metal", w, d, h + 0.2, 3.8, 6, red and "#8f9698" or "#6f4034", 2, -0.35, 0.6)
+	for i = 0, 6 do
+		part("bale", -5 + (i % 4) * 3, 0.9 + (i // 4) * 1.3, -2.6, 1.1, 1.1, 1.1, { c = "#c9a253", hold = -1.2 })
+	end
+	finish()
+end
+
+local function shed(x, z, yaw, c)
+	begin("Shed", "building", x, z, yaw, 0.75, 14000, 18)
+	local o = { c = c or "#8a7f6d", hold = 0.2, step = 1.6, y = 0.1 }
+	wall("wood", 0, -1.7, 4.4, 2.3, "x", with(o, { openings = " d " }))
+	wall("wood", 0, 1.7, 4.4, 2.3, "x", o)
+	wall("wood", -2.2, 0, 3.4, 2.3, "z", o)
+	wall("wood", 2.2, 0, 3.4, 2.3, "z", o)
+	for i = 0, 2 do
+		part("metal", -1.7 + i * 1.7, 2.58, 0, 1.75, 0.08, 4.4, { c = "#a3a7a6", rx = 0.12, tier = 1, hold = -0.2 })
+	end
+	finish()
+end
+
+local function trailer(x, z, yaw, seed)
+	local w, d, h = 14, 4.2, 2.6
+	local c = pick({ "#dcd8cb", "#b9c5c4", "#cfc3a5", "#a9b6a2", "#d3b9a5" }, seed)
+	local trim = pick({ "#5d7a86", "#8a4a3a", "#6a7a4a", "#7d6a52" }, seed * 3)
+	begin("Mobile home", "building", x, z, yaw, 1.15, 72000, 42)
+	for _, s in { -1, 0, 1 } do
+		part("concrete", s * 5, 0.25, 0, 0.8, 0.5, d - 0.6, { c = "#8b877e", hold = 99 })
+	end
+	part("metal", 0, 0.65, 0, w, 0.3, d, { c = "#5b5d5c", hold = 0.75 })
+	local o = { c = c, hold = 0.3, step = 2.4, y = 0.8, lit = seed % 3 }
+	wall("siding", 0, -d / 2, w, h, "x", with(o, { openings = "w wdww" }))
+	wall("siding", 0, d / 2, w, h, "x", with(o, { openings = "ww w w" }))
+	wall("siding", -w / 2, 0, d, h, "z", with(o, { openings = "w" }))
+	wall("siding", w / 2, 0, d, h, "z", with(o, { openings = " w" }))
+	for _, s in { -1, 1 } do
+		part("paint", 0, 0.45, s * (d / 2 - 0.02), w, 0.7, 0.08, { c = trim, hold = -0.2 })
+	end
+	for i = 0, 5 do
+		part("metal", -w / 2 + (i + 0.5) * (w / 6), 3.5, 0, w / 6, 0.14, d + 0.4, { c = "#c4c8c6", tier = 1, hold = -0.15 })
+	end
+	part("wood", 0.8, 0.5, -d / 2 - 1.1, 2.6, 0.2, 2, { c = "#8e7c63", hold = -0.1 })
+	part("metal", 0.8, 2.9, -d / 2 - 1.1, 3, 0.07, 2.2, { c = trim, hold = -0.35 })
+	for _, s in { -1, 1 } do
+		part("pipe", 0.8 + s * 1.3, 1.7, -d / 2 - 2, 0.08, 2.4, 0.08, { c = "#dddddd", hold = -0.4 })
+	end
+	part("paint", w / 2 + 0.9, 0.75, 0, 1.3, 1, 0.8, { c = "#e0dfd9", hold = -0.5 })
+	finish()
+end
+
+local function church(x, z, yaw)
+	local w, d, h = 18, 10, 5.2
+	local c = "#eceae2"
+	begin("Church", "building", x, z, yaw, 2.5, 780000, 95)
+	part("concrete", 0, 0.1, 0, w + 0.6, 0.3, d + 0.6, { c = "#8d8b85", hold = 99 })
+	local o = { c = c, hold = 0.5, step = 2.6, lit = 1 }
+	wall("siding", 0, -d / 2, w, h, "x", with(o, { openings = " w w w " }))
+	wall("siding", 0, d / 2, w, h, "x", with(o, { openings = " w w w " }))
+	wall("siding", -w / 2, 0, d, h, "z", o)
+	wall("siding", w / 2, 0, d, h, "z", with(o, { openings = " d " }))
+	for _, s in { -1, 1 } do
+		part("gable", s * (w / 2 - 0.1), h + 0.2 + 2, 0, d, 4, 0.2, { c = c, ry = PI / 2, tier = 1, hold = 0 })
+	end
+	gableRoof("shingle", w, d, h + 0.2, 4, 6, "#494b4e", 2, -0.4)
+	local tx = w / 2 + 1.2
+	for _, s in { -1, 1 } do
+		part("siding", tx, 4.6, s * 1.5, 3.2, 9, 0.22, { c = c, hold = 0.4 })
+		part("siding", tx + s * 1.5, 4.6, 0, 0.22, 9, 3, { c = c, hold = 0.4 })
+		part("windowLit", tx, 7.4, s * 1.5, 1, 1.4, 0.36, { hold = 0 })
+	end
+	part("paint", tx, 9.3, 0, 3.7, 0.4, 3.7, { c = "#d5d3ca", tier = 1, hold = 0.1 })
+	part("cone", tx, 12, 0, 3.4, 5, 3.4, { c = "#4a4d50", tier = 2, hold = -0.2 })
+	part("paint", tx, 15.2, 0, 0.16, 1.6, 0.16, { c = "#f4efe0", tier = 3, hold = -0.6 })
+	part("paint", tx, 15.4, 0, 0.16, 0.16, 0.9, { c = "#f4efe0", tier = 3, hold = -0.6 })
+	finish()
+end
+
+local SIGNS = { "#2f5d73", "#8c2f2a", "#3f6145", "#b07a2a", "#4b4264", "#7b5233" }
+local BRICKS = { "#b98270", "#a6938a", "#c2a58c", "#8f7468", "#ad9d90" }
+
+local function shop(x, z, yaw, seed)
+	local w, d, two = 10 + (seed % 3) * 1.5, 12, seed % 2 == 0
+	local h = two and 6.6 or 4.2
+	local c = pick(BRICKS, seed * 2 + 1)
+	local sign = pick(SIGNS, seed)
+	begin(pick({ "Diner", "Hardware store", "Pharmacy", "Grocery", "Bank", "Cinema", "Laundromat" }, seed), "building", x, z, yaw, 2.75, two and 460000 or 320000, two and 85 or 75)
+	part("concrete", 0, 0.1, 0, w + 0.2, 0.24, d + 0.2, { c = "#8d8b85", hold = 99 })
+	local o = { c = c, hold = 0.55, step = 2.6 }
+	wall("brick", 0, d / 2, w, h, "x", with(o, { openings = " w  w " }))
+	wall("brick", -w / 2, 0, d, h, "z", o)
+	wall("brick", w / 2, 0, d, h, "z", o)
+	if two then
+		wall("brick", 0, -d / 2, w, 3, "x", with(o, { y = 3.8, openings = "wwwww", tier = 1, hold = 0.1, lit = seed % 3 }))
+	else
+		wall("brick", 0, -d / 2, w, 0.9, "x", with(o, { y = 3.5, tier = 1, hold = 0.1 }))
+	end
+	for _, s in { -1, 1 } do
+		part("brick", s * (w / 2 - 0.4), 1.9, -d / 2, 0.8, 3.4, 0.5, { c = c, hold = 0.5 })
+	end
+	for _, s in { -1, 1 } do
+		part("windowLit", s * w * 0.27, 1.9, -d / 2, w * 0.36, 2.6, 0.16, { hold = -0.8 })
+	end
+	part("paint", 0, 1.4, -d / 2, 1.3, 2.5, 0.14, { c = sign, hold = -0.4 })
+	part("paint", 0, 3.4, -d / 2 - 0.3, w * 0.92, 0.75, 0.24, { c = sign, hold = -0.9, tier = 1 })
+	for i = 0, 2 do
+		part("paint", -w * 0.3 + i * w * 0.3, 2.95, -d / 2 - 1, w * 0.3, 0.07, 1.8, { c = i % 2 == 1 and "#e6e1d3" or sign, rx = -0.28, hold = -1.3 })
+	end
+	for i = 0, 3 do
+		part("concrete", -w / 2 + (i + 0.5) * (w / 4), h + 0.15, 0, w / 4, 0.2, d, { c = "#6f706d", tier = 2, hold = -0.35 })
+	end
+	for _, s in { -1, 1 } do
+		part("brick", 0, h + 0.6, s * d / 2, w, 0.8, 0.3, { c = c, tier = 3, hold = -0.2 })
+	end
+	part("metal", w * 0.2, h + 0.85, 2, 2, 1.2, 1.6, { c = "#b7bbbb", tier = 3, hold = -0.5 })
+	finish()
+end
+
+local function gasStation(x, z, yaw)
+	begin("Gas station", "building", x, z, yaw, 2.2, 560000, 78)
+	part("concrete", 0, 0.05, 0, 30, 0.1, 22, { c = "#7a7b79", hold = 99 })
+	local o = { c = "#d9dad4", hold = 0.4, step = 2.5 }
+	wall("concrete", 0, 9, 12, 3.6, "x", o)
+	wall("concrete", -6, 6, 6, 3.6, "z", o)
+	wall("concrete", 6, 6, 6, 3.6, "z", o)
+	for _, s in { -1, 0, 1 } do
+		part("windowLit", s * 3.6, 1.9, 3, 3.2, 3, 0.16, { hold = -0.6 })
+	end
+	for i = 0, 3 do
+		part("concrete", -4.5 + i * 3, 3.9, 6, 3, 0.3, 6.8, { c = "#a8392f", tier = 1, hold = -0.3 })
+	end
+	for _, sx in { -1, 1 } do
+		for _, sz in { -1, 1 } do
+			part("pipe", sx * 5, 2.5, -4 + sz * 2.2, 0.36, 5, 0.36, { c = "#e6e6e2", hold = 0.3 })
+		end
+	end
+	for i = 0, 3 do
+		part("paint", -5.4 + i * 3.6, 5.3, -4, 3.6, 0.5, 8, { c = "#f0efea", tier = 1, hold = -0.45 })
+		part("paint", -5.4 + i * 3.6, 5.3, -8.04, 3.6, 0.5, 0.1, { c = "#b03a2e", tier = 1, hold = -0.6 })
+	end
+	for _, s in { -1, 1 } do
+		for _, k in { -1, 1 } do
+			part("paint", s * 3.2, 0.95, -4 + k * 1.8, 0.7, 1.7, 0.5, { c = "#b03a2e", hold = -0.5 })
+		end
+	end
+	part("pipe", 12, 4, -9, 0.4, 8, 0.4, { c = "#8c8f90", hold = 0.2 })
+	part("paint", 12, 8.6, -9, 3.6, 2.2, 0.5, { c = "#b03a2e", hold = -0.5, tier = 1 })
+	part("windowLit", 12, 8.6, -9, 2.6, 1.2, 0.56, { hold = -0.6, tier = 1 })
+	finish()
+end
+
+local function warehouse(x, z, yaw, seed)
+	local w, d, h = 34, 20, 7.5
+	local c = pick({ "#8fa0a4", "#a99f88", "#7d8f86", "#9c8f8a" }, seed)
+	begin("Warehouse", "building", x, z, yaw, 2.95, 980000, 120)
+	part("concrete", 0, 0.08, 0, w + 1, 0.2, d + 1, { c = "#868681", hold = 99 })
+	local o = { c = c, hold = 0.5, step = 3.6 }
+	wall("metal", 0, -d / 2, w, h, "x", with(o, { openings = "  g  g  " }))
+	wall("metal", 0, d / 2, w, h, "x", o)
+	wall("metal", -w / 2, 0, d, h, "z", with(o, { openings = " g  g" }))
+	wall("metal", w / 2, 0, d, h, "z", o)
+	for _, s in { -1, 1 } do
+		part("gableMetal", s * (w / 2 - 0.1), h + 0.2 + 1.2, 0, d, 2.4, 0.2, { c = c, ry = PI / 2, tier = 1, hold = 0 })
+	end
+	for i = 0, 5 do
+		part("paint", -w / 2 + 3 + i * 5.6, h, 0, 0.35, 0.5, d, { c = "#7b4a3c", tier = 1, hold = 0.35 })
+	end
+	gableRoof("metal", w, d, h + 0.2, 2.4, 8, pick({ "#9aa0a0", "#74808a", "#8a857a" }, seed), 2, -0.4, 0.5)
+	for i = 0, 7 do
+		part("wood", -12 + (i % 4) * 7, 0.9 + (i // 4) * 1.5, 4, 1.6, 1.4, 1.6, { c = "#b08d5c", hold = -2 })
+	end
+	finish()
+end
+
+local function silo(x, z, size)
+	size = size or 1
+	local r, rings = 4.2 * size, math.floor(5 * size + 0.5)
+	begin("Grain silo", "building", x, z, 0, 3.35, 240000 * size, 105 * size)
+	part("concrete", 0, 0.2, 0, r * 2.2, 0.5, r * 2.2, { c = "#8a8780", hold = 99 })
+	for i = 0, rings - 1 do
+		part("cyl", 0, 0.4 + 2.4 * (i + 0.5), 0, r * 2, 2.4, r * 2, { c = "#c3c8c8", hold = 0.5 - i * 0.09, tier = i, weight = 4 })
+	end
+	part("cone", 0, 0.4 + rings * 2.4 + 1.2, 0, r * 2.15, 2.4, r * 2.15, { c = "#b4babb", hold = -0.25, tier = rings, weight = 2.4 })
+	part("pipe", 0, 0.4 + rings * 2.4 + 2.7, 0, 0.9, 0.8, 0.9, { c = "#8d9394", hold = -0.4, tier = rings + 1 })
+	for i = 0, 2 do
+		part("pipe", r + 0.35, 2 + i * 3.2, 0, 0.2, 3.2, 0.2, { c = "#7d8283", hold = -0.6 })
+	end
+	finish()
+end
+
+local function farmBin(x, z)
+	begin("Grain bin", "building", x, z, 0, 1.7, 46000, 46)
+	for i = 0, 2 do
+		part("cyl", 0, 1 + i * 1.9, 0, 5, 1.9, 5, { c = "#c9cecd", hold = 0.3 - i * 0.12, tier = i, weight = 2.6 })
+	end
+	part("cone", 0, 6.7, 0, 5.3, 1.7, 5.3, { c = "#b7bdbd", hold = -0.2, tier = 3, weight = 1.6 })
+	finish()
+end
+
+local function tank(x, z, r, h, c)
+	begin("Storage tank", "building", x, z, 0, 3.7, 420000, 115)
+	local n = math.max(2, math.floor(h / 3 + 0.5))
+	for i = 0, n - 1 do
+		part("cyl", 0, h / n * (i + 0.5), 0, r * 2, h / n, r * 2, { c = c or "#d8d8d2", hold = 0.3 - i * 0.1, tier = i, weight = 5 })
+	end
+	part("cone", 0, h + 0.6, 0, r * 2.02, 1.2, r * 2.02, { c = "#c4c4be", hold = -0.2, tier = n, weight = 3 })
+	finish()
+end
+
+local function waterTower(x, z)
+	begin("Water tower", "building", x, z, 0.4, 4.15, 1600000, 200)
+	for i = 0, 5 do
+		local a = i / 6 * PI * 2
+		part("concrete", math.cos(a) * 5.2, 0.3, math.sin(a) * 5.2, 1.6, 0.6, 1.6, { c = "#8a8780", hold = 99 })
+		for k = 0, 1 do
+			part("pipe", math.cos(a) * (5 - k * 0.7), 6 + k * 11, math.sin(a) * (5 - k * 0.7), 0.6, 11.2, 0.6, { c = "#dfe3e2", hold = 0.35 - k * 0.2, tier = k, rx = math.sin(a) * 0.06, rz = -math.cos(a) * 0.06 })
+		end
+	end
+	part("pipe", 0, 11.5, 0, 1.6, 23, 1.6, { c = "#d3d8d7", hold = 0.3, weight = 4 })
+	for i = 0, 5 do
+		local a = (i + 0.5) / 6 * PI * 2
+		part("pipe", math.cos(a) * 4.1, 11.5, math.sin(a) * 4.1, 0.18, 5, 0.18, { c = "#dfe3e2", ry = -a, rx = PI / 2, hold = 0.1, tier = 1 })
+	end
+	part("cyl", 0, 23.2, 0, 13, 0.5, 13, { c = "#c9cfcf", hold = 0.1, tier = 2, weight = 4 })
+	part("dome", 0, 25.6, 0, 12, 8, 12, { c = "#dfe5e4", hold = 0, tier = 3, weight = 8 })
+	part("cyl", 0, 27.4, 0, 12, 3.6, 12, { c = "#e4e9e8", hold = -0.05, tier = 3, weight = 8 })
+	part("cone", 0, 30.9, 0, 12.4, 3.4, 12.4, { c = "#58717a", hold = -0.3, tier = 4, weight = 4 })
+	finish()
+end
+
+local function container(x, z, yaw, seed, y)
+	y = y or 0
+	begin("Shipping container", "vehicle", x, z, yaw, 2.55 - y * 0.1, 22000, 58)
+	part("metal", 0, y + 1.35, 0, 12, 2.6, 2.5, { c = pick({ "#9c4a35", "#3f6079", "#6d7a4e", "#b58a3c", "#7c7f80" }, seed), weight = 3.4 })
+	finish()
+end
+
+local function substation(x, z)
+	begin("Substation", "building", x, z, 0, 2.3, 900000, 88)
+	part("concrete", 0, 0.06, 0, 22, 0.14, 16, { c = "#82817b", hold = 99 })
+	for _, sx in { -1, 0, 1 } do
+		for _, sz in { -1, 1 } do
+			part("metal", sx * 6.5, 1.5, sz * 3.6, 2.6, 2.6, 2, { c = "#7f8a80", hold = 0.2, weight = 2.4 })
+			for _, k in { -1, 0, 1 } do
+				part("pipe", sx * 6.5 + k * 0.7, 3.5, sz * 3.6, 0.22, 1.4, 0.22, { c = "#5c3b2c", hold = -0.4, tier = 1 })
+			end
+		end
+	end
+	for _, sx in { -1, 1 } do
+		for _, sz in { -1, 1 } do
+			part("pipe", sx * 9.5, 4, sz * 6, 0.3, 8, 0.3, { c = "#9aa0a0", hold = 0.1 })
+		end
+		part("metal", sx * 9.5, 8, 0, 0.5, 0.5, 13, { c = "#9aa0a0", hold = -0.1, tier = 1 })
+	end
+	finish()
+end
+
+local CARS = { "#8f2b24", "#d8d9d6", "#2d4a63", "#3a3d40", "#9aa1a4", "#5f6f4b", "#b7923f", "#16191c", "#e7e4da" }
+
+local function tree(x, z, size, kind)
+	kind = kind or "tree"
+	local r = hash(x, z, 3)
+	local c = kind == "pine" and pick({ "#3d5a3c", "#34513a", "#476143" }, r * 9) or pick({ "#566f3c", "#637a42", "#4d693c", "#76804a", "#5d7548" }, r * 11)
+	local bush = kind == "bush"
+	begin(bush and "Bush" or (size > 9 and "Big tree" or "Tree"), "tree", x, z, r * 6.28, bush and 0.35 or 0.75 + size * 0.07, bush and 200 or 900 + size * 120, bush and 4 or 12 + size * 1.6)
+	local w = kind == "pine" and size * 0.85 or size * (0.9 + r * 0.2)
+	part(kind, 0, 0, 0, w, size, w, { c = c, weight = bush and 0.5 or 0.9 + size * 0.09 })
+	finish()
+end
+
+local function car(x, z, yaw, seed, kind)
+	kind = kind or (seed % 3 == 0 and "pickup" or "sedan")
+	local sedan = kind == "sedan"
+	begin(sedan and "Car" or "Pickup truck", "vehicle", x, z, yaw, sedan and 1.3 or 1.5, sedan and 24000 or 36000, sedan and 32 or 35)
+	part(kind, 0, sedan and 0.72 or 0.92, 0, 1, 1, 1, { c = pick(CARS, seed * 5 + 3), weight = sedan and 1.5 or 1.8 })
+	finish()
+end
+
+local function tractor(x, z, yaw)
+	begin("Tractor", "vehicle", x, z, yaw, 1.75, 90000, 40)
+	part("tractor", 0, 1.3, 0, 1.1, 1.1, 1.1, { c = "#2f6b34", weight = 2.1 })
+	finish()
+end
+
+local function truck(x, z, yaw, seed)
+	begin("Semi truck", "vehicle", x, z, yaw, 2.25, 140000, 64)
+	local cab = { "#8f2b24", "#2d4a63", "#3f6145" }
+	part("metal", 0, 2.3, -2.4, 2.5, 2.8, 11, { c = pick({ "#e6e6e2", "#b8bcbd", "#6f8794" }, seed), weight = 3, hold = 0 })
+	part("paint", 0, 0.75, -2.4, 1.2, 0.5, 11, { c = "#2c2e30", hold = 0.2 })
+	part("paint", 0, 1.9, 5.2, 2.4, 2.7, 2.3, { c = pick(cab, seed), weight = 2.2, hold = 0.1 })
+	part("window", 0, 2.5, 6.36, 2.1, 1, 0.12, { hold = -0.2 })
+	part("paint", 0, 1.1, 6.9, 2.2, 1.2, 1.4, { c = pick(cab, seed), weight = 1.6, hold = 0.1 })
+	for _, s in { -1, 1 } do
+		for _, z2 in { -7, -5.8, 3.4, 6.6 } do
+			part("pipe", s * 1.1, 0.5, z2, 1, 0.35, 1, { c = "#141414", rz = PI / 2, hold = 0.2 })
+		end
+	end
+	finish()
+end
+
+local function bale(x, z)
+	begin("Hay bale", "loose", x, z, hash(x, z) * 6.28, 0.2, 90, 6)
+	part("bale", 0, 0.78, 0, 1.05, 1.05, 1.05, { c = "#cda652", weight = 0.5 })
+	finish()
+end
+
+local function mailbox(x, z, yaw)
+	begin("Mailbox", "loose", x, z, yaw, 0.3, 120, 3)
+	part("wood", 0, 0.55, 0, 0.12, 1.1, 0.12, { c = "#8a7557", hold = 0.1 })
+	part("paint", 0, 1.2, 0, 0.28, 0.3, 0.55, { c = pick({ "#39424a", "#8f2b24", "#d9d7cf" }, x * 3 + z), weight = 0.2 })
+	finish()
+end
+
+local function trash(x, z, c)
+	begin("Trash bin", "loose", x, z, hash(x, z) * 6, 0.25, 90, 4)
+	part("paint", 0, 0.5, 0, 0.6, 1, 0.65, { c = c or "#39503f", weight = 0.25 })
+	finish()
+end
+
+local function fence(x0, z0, x1, z1, style)
+	style = style or "rail"
+	local len = math.sqrt((x1 - x0) ^ 2 + (z1 - z0) ^ 2)
+	local n = math.max(1, math.floor(len / 3.2 + 0.5))
+	local yaw = math.atan2(-(z1 - z0), x1 - x0)
+	local c = style == "board" and "#e4e1d7" or "#8c7a5f"
+	for i = 0, n - 1 do
+		local f = (i + 0.5) / n
+		local step = len / n
+		begin("Fence", "fence", x0 + (x1 - x0) * f, z0 + (z1 - z0) * f, yaw, 0.1 + hash(x0 + i, z0) * 0.25, 260, 5)
+		part("wood", -step / 2, 0.6, 0, 0.14, 1.2, 0.14, { c = c, hold = 0.15, weight = 0.3 })
+		if style == "rail" then
+			for _, y in { 0.42, 0.95 } do
+				part("wood", 0, y, 0, step, 0.13, 0.07, { c = c, weight = 0.28 })
+			end
+		else
+			for k = 0, 3 do
+				part("wood", -step / 2 + (k + 0.5) * (step / 4), 0.6, 0.06, step / 4 - 0.12, 1.1, 0.04, { c = c, weight = 0.2, hold = (k % 2) * 0.1 })
+			end
+		end
+		finish()
+	end
+end
+
+local function pole(x, z, yaw)
+	begin("Power pole", "pole", x, z, yaw, 1.2, 5200, 26)
+	part("pipe", 0, 4.5, 0, 0.3, 9, 0.3, { c = "#5d4936", weight = 1.3, hold = 0.1 })
+	part("wood", 0, 8.3, 0, 2.6, 0.18, 0.16, { c = "#7b6146", hold = 0, tier = 1, weight = 0.4 })
+	for _, s in { -1, 1 } do
+		part("pipe", s * 1.1, 8.5, 0, 0.1, 0.3, 0.1, { c = "#a9c2b8", hold = 0.05, tier = 1 })
+	end
+	if hash(x, z, 8) > 0.6 then
+		part("pipe", 0.35, 7.2, 0, 0.5, 0.9, 0.5, { c = "#8d9494", hold = 0, tier = 1, weight = 0.8 })
+	end
+	finish()
+end
+
+local function lamp(x, z, yaw)
+	begin("Street lamp", "pole", x, z, yaw, 1.35, 3800, 20)
+	part("pipe", 0, 2.8, 0, 0.16, 5.6, 0.16, { c = "#3d4245", weight = 0.9 })
+	part("paint", 0, 5.6, -0.7, 0.12, 0.1, 1.5, { c = "#3d4245", weight = 0.4, tier = 1 })
+	part("windowLit", 0, 5.5, -1.4, 0.34, 0.12, 0.6, { tier = 1, hold = -0.1 })
+	finish()
+end
+
+local function billboard(x, z, yaw, seed)
+	begin("Billboard", "pole", x, z, yaw, 1.25, 18000, 34)
+	for _, s in { -1, 1 } do
+		part("pipe", s * 2.6, 2.6, 0, 0.35, 5.2, 0.35, { c = "#4d5052", hold = 0.3 })
+	end
+	for i = 0, 2 do
+		part("paint", -2.8 + i * 2.8, 6.6, 0, 2.78, 3.4, 0.2, { c = pick({ "#d9c27a", "#4f7f94", "#b5563d" }, seed), tier = 1, hold = i * 0.07 })
+	end
+	part("paint", -1, 6.9, -0.14, 4.6, 0.5, 0.06, { c = "#f2efe4", tier = 1, hold = -0.2 })
+	part("paint", -1.6, 6.1, -0.14, 3.2, 0.3, 0.06, { c = "#f2efe4", tier = 1, hold = -0.2 })
+	finish()
+end
+
+local function windpump(x, z)
+	begin("Wind pump", "pole", x, z, 0.4, 0.95, 9000, 28)
+	for _, sx in { -1, 1 } do
+		for _, sz in { -1, 1 } do
+			part("pipe", sx * 0.8, 4, sz * 0.8, 0.12, 8.2, 0.12, { c = "#9ba09e", hold = 0.2, rx = -sz * 0.09, rz = sx * 0.09 })
+		end
+	end
+	for _, y in { 2, 4, 6 } do
+		part("pipe", 0, y, 0, 0.07, 1.9, 0.07, { c = "#9ba09e", rx = PI / 2, hold = 0.1 })
+	end
+	for i = 0, 9 do
+		local a = i / 10 * PI * 2
+		part("paint", math.cos(a) * 0.9, 8.4 + math.sin(a) * 0.9, -0.6, 0.9, 0.34, 0.04, { c = "#c9cdc9", rz = a, rx = 0.2, hold = -0.2, tier = 1 })
+	end
+	part("paint", 0, 8.4, 0.9, 0.05, 0.8, 1.4, { c = "#a33c2c", hold = -0.1, tier = 1 })
+	finish()
+end
+
+local function sign(x, z, yaw, c)
+	begin("Road sign", "pole", x, z, yaw, 0.55, 650, 8)
+	part("pipe", 0, 1.2, 0, 0.08, 2.4, 0.08, { c = "#9aa0a0", hold = 0.2 })
+	part("paint", 0, 2.4, -0.06, 1.2, 0.8, 0.05, { c = c or "#2f6b45", tier = 1 })
+	finish()
+end
+
+local function playset(x, z, yaw)
+	begin("Swing set", "loose", x, z, yaw, 0.5, 900, 10)
+	for _, s in { -1, 1 } do
+		for _, k in { -1, 1 } do
+			part("pipe", s * 1.6, 1.1, k * 0.5, 0.09, 2.4, 0.09, { c = "#a8443a", rx = -k * 0.42, hold = 0.1 })
+		end
+	end
+	part("pipe", 0, 2.2, 0, 0.09, 3.4, 0.09, { c = "#a8443a", rz = PI / 2, tier = 1 })
+	for _, s in { -1, 1 } do
+		part("paint", s * 0.7, 0.7, 0, 0.5, 0.06, 0.25, { c = "#3d6aa0", hold = -0.2 })
+	end
+	finish()
+end
+
+local function picnic(x, z, yaw)
+	begin("Picnic table", "loose", x, z, yaw, 0.4, 350, 7)
+	part("wood", 0, 0.75, 0, 1.8, 0.08, 0.8, { c = "#a5875c" })
+	for _, s in { -1, 1 } do
+		part("wood", 0, 0.45, s * 0.75, 1.8, 0.07, 0.3, { c = "#a5875c" })
+	end
+	for _, s in { -1, 1 } do
+		part("wood", s * 0.6, 0.38, 0, 0.1, 0.75, 1.3, { c = "#8d7250" })
+	end
+	finish()
+end
+
+local function farmA()
+	barn(-142, -138, PI / 2, true)
+	house(-126, -172, PI / 2 + 0.05, 4)
+	farmBin(-164, -126)
+	farmBin(-171, -126)
+	shed(-168, -150, 0.2, "#93816a")
+	shed(-116, -146, PI / 2, "#7d8577")
+	windpump(-178, -138)
+	tractor(-152, -158, 0.8)
+	car(-137, -165, 0.4, 3, "pickup")
+	car(-133, -158, 1.9, 4, "sedan")
+	for i = 0, 15 do
+		bale(-196 + (i % 8) * 4.6 + hash(i, 1) * 1.4, -196 - (i // 8) * 6 - hash(i, 2) * 2)
+	end
+	for i = 0, 6 do
+		bale(-186 + hash(i, 4) * 16, -174 + hash(i, 5) * 12)
+	end
+	fence(-200, -188, -118, -188)
+	fence(-200, -188, -200, -108)
+	fence(-200, -108, -162, -108)
+	fence(-182, -166, -182, -144)
+	fence(-112, -186, -112, -156, "board")
+	fence(-112, -186, -138, -186, "board")
+	mailbox(-150, -10, 0)
+	picnic(-134, -180, 0.5)
+	playset(-120, -182, 1.1)
+	trash(-121, -160)
+	trash(-122, -161.5, "#3c4a5a")
+	for _, t in { { -112, -176, 11 }, { -136, -190, 9 }, { -180, -112, 10 }, { -116, -128, 8 }, { -190, -160, 9 } } do
+		tree(t[1], t[2], t[3])
+	end
+end
+
+local function farmB()
+	barn(-186, 160, 0, false)
+	house(-218, 150, PI / 2, 7)
+	silo(-196, 178, 0.8)
+	farmBin(-176, 182)
+	shed(-222, 170, 0.1)
+	tractor(-200, 146, 2.2)
+	car(-212, 162, 1, 9, "pickup")
+	for i = 0, 9 do
+		bale(-176 + (i % 5) * 4, 198 + (i // 5) * 4)
+	end
+	fence(-234, 126, -160, 126, "board")
+	fence(-160, 126, -160, 208)
+	fence(-234, 126, -234, 208)
+	windpump(-168, 140)
+	mailbox(-205, 8, 0)
+	for _, t in { { -228, 140, 10 }, { -230, 190, 12 }, { -164, 200, 9 } } do
+		tree(t[1], t[2], t[3])
+	end
+end
+
+local function trailerPark()
+	local n = 0
+	for _, row in { { -110, 1 }, { -110, -1 }, { -190, 1 }, { -190, -1 } } do
+		local z, side = row[1], row[2]
+		for x = 34, 245, 24 do
+			local depth = side * 12.5
+			if z == -190 and side < 0 and n % 5 == 2 then
+				n += 1
+				continue
+			end
+			trailer(x + hash(x, z) * 3, z + depth, PI / 2 + (side > 0 and 0 or PI) + (hash(x, z, 2) - 0.5) * 0.14 + PI / 2, n)
+			mailbox(x - 8, z + side * 4, 0)
+			if n % 2 == 0 then
+				car(x + 10.5, z + side * 9, hash(n, 3) > 0.5 and 0 or PI, n + 2)
+			end
+			if n % 3 == 0 then
+				trash(x - 9, z + side * 5)
+			end
+			if n % 4 == 1 then
+				picnic(x + 10, z + side * 16, n)
+			end
+			if n % 5 == 0 then
+				shed(x + 11, z + side * 19, 0, "#a3a69c")
+			end
+			if n % 3 == 1 then
+				tree(x - 11, z + side * 18, 7 + hash(n, 1) * 3)
+			end
+			n += 1
+		end
+	end
+	playset(150, -150, 0.3)
+	playset(158, -147, 1.3)
+	for i = 0, 3 do
+		picnic(120 + i * 7, -150 + (i % 2) * 5, i)
+	end
+	fence(18, -208, 256, -208)
+	fence(272, -206, 272, -94)
+	sign(12, -104, 0, "#3a5f7d")
+end
+
+local function town()
+	local n = 0
+	for _, side in { -1, 1 } do
+		for z = 100, 245, 16 do
+			if math.abs(z - 112) < 10 or math.abs(z - 196) < 10 then
+				continue
+			end
+			shop(side * 18.5, z, side > 0 and PI / 2 or -PI / 2, n)
+			n += 1
+		end
+	end
+	for z = 94, 247, 22 do
+		for _, side in { -1, 1 } do
+			lamp(side * 7.4, z + side * 4, side * -PI / 2)
+		end
+	end
+	local i = 0
+	local z = 96
+	while z < 244 do
+		if not (math.abs(z - 112) < 9 or math.abs(z - 196) < 9) then
+			if hash(z, 1) > 0.3 then
+				car(-5.2, z, PI, i)
+			end
+			if hash(z, 2) > 0.4 then
+				car(5.2, z + 3, 0, i + 4)
+			end
+			if hash(z, 3) > 0.6 then
+				trash(8.6, z + 2, "#4a4d4f")
+			end
+		end
+		z += 9.5
+		i += 1
+	end
+	n = 0
+	for _, street in { 112, 196 } do
+		for _, side in { -1, 1 } do
+			for x = -116, 116, 22 do
+				if math.abs(x) < 36 then
+					continue
+				end
+				if x > 60 and street == 196 and side > 0 then
+					continue
+				end
+				if x > 92 and street == 112 and side > 0 then
+					continue
+				end
+				local hx = x + hash(x, street) * 3
+				house(hx, street + side * 17, side > 0 and 0 or PI, n)
+				if n % 2 == 0 then
+					car(hx + 8, street + side * 9, side > 0 and 0 or PI, n + 1)
+				end
+				mailbox(hx - 4, street + side * 4.4, 0)
+				if n % 3 == 0 then
+					fence(hx - 9, street + side * 27, hx + 9, street + side * 27, "board")
+				end
+				tree(hx - 8.5, street + side * 8.5, 6.5 + hash(n, 5) * 3.5)
+				if n % 2 == 1 then
+					tree(hx + 7, street + side * 25, 8 + hash(n, 6) * 4)
+				end
+				if n % 4 == 1 then
+					playset(hx - 4, street + side * 26, n)
+				end
+				if n % 4 == 2 then
+					trash(hx + 5, street + side * 6)
+				end
+				for k = 0, 2 do
+					tree(hx - 4 + k * 4.2, street + side * 11.4, 1.1 + hash(k, n) * 0.4, "bush")
+				end
+				n += 1
+			end
+		end
+	end
+	church(96, 214, PI)
+	waterTower(60, 228)
+	gasStation(26, 24, 0)
+	car(18, 18, PI / 2, 5)
+	car(32, 22, PI / 2, 8, "pickup")
+	truck(46, 18, PI / 2 + 0.2, 1)
+end
+
+local function industry()
+	warehouse(184, 130, 0, 0)
+	warehouse(184, 164, PI, 1)
+	warehouse(256, 120, PI / 2, 2)
+	warehouse(186, 232, 0, 3)
+	silo(246, 176, 1.15)
+	silo(258, 176, 1.15)
+	silo(270, 176, 1.15)
+	silo(252, 166, 0.9)
+	tank(290, 120, 6, 9)
+	tank(290, 138, 6, 9)
+	tank(290, 102, 4.4, 7, "#b9c4c6")
+	substation(262, 226)
+	for i = 0, 11 do
+		container(234 + (i % 3) * 14, 244 + ((i % 6) // 3) * 5, (hash(i, 2) - 0.5) * 0.1 + PI / 2 - PI / 2, i, i >= 6 and 2.65 or 0)
+	end
+	for i = 0, 3 do
+		container(152, 108 + i * 9, PI / 2, i + 3)
+	end
+	truck(207, 148, 0, 0)
+	truck(226, 138, PI, 2)
+	truck(200, 214, 0.2, 1)
+	for i = 0, 7 do
+		car(222 + i * 3.4, 206, i % 2 == 1 and 0 or PI, i + 11)
+	end
+	fence(140, 94, 208, 94)
+	fence(220, 94, 310, 94)
+	fence(310, 94, 310, 190)
+	for i = 0, 5 do
+		trash(170 + i * 5, 147, "#2f5d73")
+	end
+end
+
+local function poleRun(points, yaw)
+	for i, point in points do
+		local x, z = point[1], point[2]
+		local nextPoint = points[i + 1]
+		pole(x, z, yaw)
+		if nextPoint then
+			local dx, dz = nextPoint[1] - x, nextPoint[2] - z
+			local span = math.sqrt(dx * dx + dz * dz)
+			local along = math.atan2(dx, dz) - yaw
+			for _, side in { -1, 1 } do
+				for k = 0, 2 do
+					local f = (k + 0.5) / 3
+					local drop = ({ 0.45, 0.85, 0.45 })[k + 1]
+					local tilt = ({ 0.09, 0, -0.09 })[k + 1]
+					local lx = side * 1.1 + math.sin(along) * span * f
+					local lz = math.cos(along) * span * f
+					part("pipe", lx, 8.55 - drop, lz, 0.05, span / 3 + 0.1, 0.05, { c = "#151718", ry = along, rx = PI / 2 + tilt, weight = 0, hold = -0.15 })
+				end
+			end
+			finish()
+		end
+	end
+end
+
+local function line(from, to, step, make)
+	local out = {}
+	for i = 0, math.floor((to - from) / step) do
+		local point = make(from + i * step)
+		if point then
+			table.insert(out, point)
+		end
+	end
+	return out
+end
+
+local function roadside()
+	poleRun(line(-312, 312, 39, function(x)
+		return { x, 9.5 }
+	end), PI / 2)
+	poleRun(line(-312, -24, 36, function(z)
+		return { 9.5, z }
+	end), 0)
+	poleRun(line(-144, 120, 33, function(x)
+		return math.abs(x) > 20 and { x, 118 } or nil
+	end), PI / 2)
+	poleRun(line(30, 248, 36, function(x)
+		return { x, -150 }
+	end), PI / 2)
+	poleRun(line(24, 270, 41, function(z)
+		return { 220.5, z }
+	end), 0)
+	for _, v in { { -90, 13, 0.2, 0 }, { 120, 13, -0.15, 1 }, { -260, 14, 0.1, 2 }, { 13, -240, PI / 2, 1 }, { 250, -12, PI, 0 } } do
+		billboard(v[1], v[2], v[3], v[4])
+	end
+	for _, x in { -290, -230, -120, -60, 70, 160, 290 } do
+		sign(x, -7.5, PI, x % 4 ~= 0 and "#2f6b45" or "#b7923f")
+	end
+	for _, z in { -280, -220, -60, 60, 290 } do
+		sign(7.5, z, PI / 2, "#b7923f")
+	end
+	for i, v in { { -250, 2.4 }, { -180, -2.4 }, { -70, 2.4 }, { 90, -2.4 }, { 150, 2.4 }, { 280, -2.4 } } do
+		car(v[1], v[2], v[2] > 0 and -PI / 2 or PI / 2, i - 1)
+	end
+	for i, v in { { -2.4, -90 }, { 2.4, -160 }, { -2.4, -260 }, { 2.4, 60 } } do
+		car(v[1], v[2], v[1] > 0 and 0 or PI, i - 1 + 6)
+	end
+	truck(-36, 2.4, -PI / 2, 2)
+	truck(200, -2.4, PI / 2, 0)
+	fence(-108, -14, -14, -14)
+	fence(-108, -14, -108, -150)
+	fence(24, -14, 318, -14)
+	fence(-318, -14, -166, -14)
+end
+
+local function distanceToRoad(x, z, r)
+	local dx, dz = r.b[1] - r.a[1], r.b[2] - r.a[2]
+	local f = math.min(1, math.max(0, ((x - r.a[1]) * dx + (z - r.a[2]) * dz) / (dx * dx + dz * dz)))
+	return math.sqrt((x - r.a[1] - dx * f) ^ 2 + (z - r.a[2] - dz * f) ^ 2)
+end
+
+local function woods()
+	local function clear(x, z)
+		for _, r in ROADS do
+			if distanceToRoad(x, z, r) <= r.width / 2 + 3 then
+				return false
+			end
+		end
+		for _, s in structures do
+			if math.sqrt((s.x - x) ^ 2 + (s.z - z) ^ 2) <= s.radius + 3 then
+				return false
+			end
+		end
+		return true
+	end
+	local function row(x0, z0, x1, z1, step, kind)
+		local len = math.sqrt((x1 - x0) ^ 2 + (z1 - z0) ^ 2)
+		local d = 0
+		while d < len do
+			local f = d / len
+			local x = x0 + (x1 - x0) * f + (hash(d, x0) - 0.5) * 5
+			local z = z0 + (z1 - z0) * f + (hash(d, z0, 4) - 0.5) * 5
+			if clear(x, z) then
+				tree(x, z, 7 + hash(x, z) * 5, kind)
+			end
+			d += step
+		end
+	end
+	row(-203, -318, -203, -70, 11, "tree")
+	row(-111, -318, -111, -196, 12, "tree")
+	row(-318, 124, -240, 124, 10, "pine")
+	row(-318, 222, -150, 222, 11, "tree")
+	row(-140, 246, -24, 246, 12, "tree")
+	row(24, 82, 136, 82, 12, "tree")
+	row(24, -210, 318, -210, 14, "tree")
+	row(140, 274, 318, 274, 11, "pine")
+	row(-190, 82, -20, 82, 13, "tree")
+	row(278, -206, 278, -20, 12, "pine")
+	for i = 0, 69 do
+		local x = (hash(i, 21) - 0.5) * HALF * 1.9
+		local z = (hash(i, 22) - 0.5) * HALF * 1.9
+		local inField = false
+		for _, field in FIELDS do
+			local r = field.r
+			if field.crop ~= "pasture" and x > r[1] and x < r[3] and z > r[2] and z < r[4] then
+				inField = true
+				break
+			end
+		end
+		if not inField and clear(x, z) then
+			tree(x, z, 6 + hash(i, 23) * 5, hash(i, 24) > 0.75 and "pine" or "tree")
+		end
+	end
+end
+
+farmA()
+farmB()
+trailerPark()
+town()
+industry()
+roadside()
+woods()
+
+local function srgb(c, tint)
+	local function channel(v)
+		return math.clamp(v, 0, 1) ^ (1 / 2.2)
+	end
+	local out = Color3.new(channel(c[1]), channel(c[2]), channel(c[3]))
+	if tint then
+		out = Color3.new(out.R * tint, out.G * tint, out.B * tint)
+	end
+	return out
+end
+
+local function newMeshBuilder()
+	local mesh = AssetService:CreateEditableMesh()
+	local colors = {}
+	local builder = { mesh = mesh }
+	function builder.color(c)
+		local key = `{c.R},{c.G},{c.B}`
+		if not colors[key] then
+			colors[key] = mesh:AddColor(c, 1)
+		end
+		return colors[key]
+	end
+	function builder.quad(points, normal, colorId, uv, soft)
+		local ids, uvIds = {}, {}
+		local softId = soft and mesh:AddNormal(Vector3.new(soft[1], soft[2], -soft[3]))
+		for i = 1, 4 do
+			ids[i] = mesh:AddVertex(Vector3.new(points[i][1], points[i][2], -points[i][3]))
+			if uv then
+				uvIds[i] = mesh:AddUV(Vector2.new(uv[i][1], 1 - uv[i][2]))
+			end
+		end
+		local facing = soft or normal
+		local n = Vector3.new(facing[1], facing[2], -facing[3])
+		for _, tri in { { 1, 2, 3 }, { 1, 3, 4 } } do
+			local a, b, c = tri[1], tri[2], tri[3]
+			local pa, pb, pc = mesh:GetPosition(ids[a]), mesh:GetPosition(ids[b]), mesh:GetPosition(ids[c])
+			local face = (pb - pa):Cross(pc - pa)
+			if face.Magnitude > 1e-7 then
+				if face:Dot(n) < 0 then
+					b, c = c, b
+				end
+				local faceId = mesh:AddTriangle(ids[a], ids[b], ids[c])
+				mesh:SetFaceColors(faceId, { colorId, colorId, colorId })
+				if uv then
+					mesh:SetFaceUVs(faceId, { uvIds[a], uvIds[b], uvIds[c] })
+				end
+				if softId then
+					mesh:SetFaceNormals(faceId, { softId, softId, softId })
+				end
+			end
+		end
+	end
+	return builder
+end
+
+local function bake(mesh, fidelity)
+	local result, content = AssetService:CreateDataModelContentAsync(Content.fromObject(mesh))
+	mesh:Destroy()
+	if result ~= Enum.CreateContentResult.Success then
+		error(`CreateDataModelContentAsync returned {result}`)
+	end
+	return AssetService:CreateMeshPartAsync(content, { CollisionFidelity = fidelity })
+end
+
+local templates = {}
+local meshNames = { "gable", "cone", "sedan", "pickup", "tractor", "bale", "tree", "pine", "bush" }
+local foliage = { tree = true, pine = true, bush = true }
+
+for _, name in meshNames do
+	local ok, result = pcall(function()
+		local builder = newMeshBuilder()
+		for _, q in shapeData[name] do
+			builder.quad(q, q.normal, builder.color(srgb(q.color)), q.uv, q.soft)
+		end
+		local fidelity = (name == "gable" or name == "cone") and Enum.CollisionFidelity.Hull or Enum.CollisionFidelity.Box
+		return bake(builder.mesh, fidelity)
+	end)
+	if ok then
+		templates[name] = result
+	else
+		warn(`Framework: mesh "{name}" failed, using blocks. Turn on Allow Mesh & Image APIs in Game Settings > Security. {result}`)
+	end
+end
+
+local LEAF_W, LEAF_H = 512, 256
+local SAMPLES = 4
+
+local function paintFoliage()
+	local red = table.create(LEAF_W * LEAF_H, 0)
+	local green = table.create(LEAF_W * LEAF_H, 0)
+	local blue = table.create(LEAF_W * LEAF_H, 0)
+	local alpha = table.create(LEAF_W * LEAF_H, 0)
+	local seed = 3
+	local function rnd()
+		seed = (seed * 16807) % 2147483647
+		return seed / 2147483647
+	end
+	local function blend(x0, y0, x1, y1, r, g, b, inside)
+		for y = math.max(0, math.floor(y0)), math.min(LEAF_H - 1, math.ceil(y1)) do
+			for x = math.max(0, math.floor(x0)), math.min(LEAF_W - 1, math.ceil(x1)) do
+				local hits = 0
+				for sy = 0, SAMPLES - 1 do
+					for sx = 0, SAMPLES - 1 do
+						if inside(x + (sx + 0.5) / SAMPLES, y + (sy + 0.5) / SAMPLES) then
+							hits += 1
+						end
+					end
+				end
+				if hits > 0 then
+					local i = y * LEAF_W + x + 1
+					local a = hits / (SAMPLES * SAMPLES)
+					local under = alpha[i] * (1 - a)
+					local total = a + under
+					red[i] = (r * a + red[i] * under) / total
+					green[i] = (g * a + green[i] * under) / total
+					blue[i] = (b * a + blue[i] * under) / total
+					alpha[i] = total
+				end
+			end
+		end
+	end
+	for n = 1, 950 do
+		local a = rnd() * 6.283
+		local r = math.sqrt(rnd()) * 108
+		local v = 165 + rnd() * 90
+		local cx, cy = 122 + math.cos(a) * r, 128 + math.sin(a) * r
+		local turn = rnd() * 6.283
+		local cos, sin = math.cos(turn), math.sin(turn)
+		blend(cx - 8, cy - 8, cx + 8, cy + 8, v * 0.96, v, v * 0.88, function(px, py)
+			local dx, dy = px - cx, py - cy
+			local u = (dx * cos + dy * sin) / 7.5
+			local w = (dy * cos - dx * sin) / 3.6
+			return u * u + w * w <= 1
+		end)
+		if n % 100 == 0 then
+			task.wait()
+		end
+	end
+	for n = 1, 260 do
+		local y = rnd()
+		local v = 120 + rnd() * 110
+		local x = 368 + (rnd() - 0.5) * 24
+		local py = 12 + y * 220
+		local reach = (0.35 + y * 0.65) * 100
+		local ex = x + (rnd() - 0.5) * 2 * reach
+		local ey = py + 14 + rnd() * 18
+		local dx, dy = ex - x, ey - py
+		local len = math.sqrt(dx * dx + dy * dy)
+		blend(math.min(x, ex) - 2, math.min(py, ey) - 2, math.max(x, ex) + 2, math.max(py, ey) + 2, v * 0.92, v, v * 0.92, function(sx, sy)
+			local along = ((sx - x) * dx + (sy - py) * dy) / len
+			local across = ((sy - py) * dx - (sx - x) * dy) / len
+			return along >= 0 and along <= len and math.abs(across) <= 1.5
+		end)
+		if n % 50 == 0 then
+			task.wait()
+		end
+	end
+	blend(486, 0, 511, LEAF_H - 1, 255, 255, 255, function(px)
+		return px >= 486
+	end)
+	return { red = red, green = green, blue = blue, alpha = alpha }
+end
+
+local foliageSheet
+local leafTextures = {}
+
+local function leafTexture(color)
+	local key = color:ToHex()
+	if leafTextures[key] ~= nil then
+		return leafTextures[key]
+	end
+	local ok, result = pcall(function()
+		foliageSheet = foliageSheet or paintFoliage()
+		local sheet = foliageSheet
+		local tintR = color.R * 1.45 ^ (1 / 2.2)
+		local tintG = color.G * 1.35 ^ (1 / 2.2)
+		local tintB = color.B * 1.35 ^ (1 / 2.2)
+		local pixels = buffer.create(LEAF_W * LEAF_H * 4)
+		for i = 1, LEAF_W * LEAF_H do
+			local at = (i - 1) * 4
+			local empty = sheet.alpha[i] == 0
+			buffer.writeu8(pixels, at, math.clamp(math.floor((empty and 200 or sheet.red[i]) * tintR + 0.5), 0, 255))
+			buffer.writeu8(pixels, at + 1, math.clamp(math.floor((empty and 208 or sheet.green[i]) * tintG + 0.5), 0, 255))
+			buffer.writeu8(pixels, at + 2, math.clamp(math.floor((empty and 184 or sheet.blue[i]) * tintB + 0.5), 0, 255))
+			buffer.writeu8(pixels, at + 3, sheet.alpha[i] >= 0.45 and 255 or 0)
+		end
+		local size = Vector2.new(LEAF_W, LEAF_H)
+		local image = AssetService:CreateEditableImage({ Size = size })
+		image:WritePixelsBuffer(Vector2.zero, size, pixels)
+		local status, content = AssetService:CreateDataModelContentAsync(Content.fromObject(image))
+		image:Destroy()
+		if status ~= Enum.CreateContentResult.Success then
+			error(`CreateDataModelContentAsync returned {status}`)
+		end
+		return content
+	end)
+	if not ok then
+		warn(`Framework: leaf texture failed: {result}`)
+	end
+	leafTextures[key] = ok and result or false
+	return leafTextures[key]
+end
+
+local old = workspace:FindFirstChild("County")
+if old then
+	old:Destroy()
+end
+
+local county = Instance.new("Folder")
+county.Name = "County"
+
+local function folder(name)
+	local f = Instance.new("Folder")
+	f.Name = name
+	f.Parent = county
+	return f
+end
+
+local ground = folder("Ground")
+local roadFolder = folder("Roads")
+local structureFolder = folder("Structures")
+local cropFolder = folder("Crops")
+county.Parent = workspace
+
+local made = 0
+local function breathe()
+	made += 1
+	if made % 300 == 0 then
+		task.wait()
+	end
+end
+
+local function basePart(color, size, cf, parent, shape)
+	local p = Instance.new("Part")
+	p.Anchored = true
+	p.Material = Enum.Material.SmoothPlastic
+	p.TopSurface = Enum.SurfaceType.Smooth
+	p.BottomSurface = Enum.SurfaceType.Smooth
+	if shape then
+		p.Shape = shape
+	end
+	p.Color = color
+	p.Size = size
+	p.CFrame = cf
+	p.Parent = parent
+	breathe()
+	return p
+end
+
+local function slab(x0, z0, x1, z1, top, thickness, color, parent, collide)
+	local nx = math.max(1, math.ceil((x1 - x0) * STUDS / 2000))
+	local nz = math.max(1, math.ceil((z1 - z0) * STUDS / 2000))
+	local w, d = (x1 - x0) / nx, (z1 - z0) / nz
+	for i = 0, nx - 1 do
+		for j = 0, nz - 1 do
+			local cf = CFrame.new((x0 + w * (i + 0.5)) * STUDS, (top - thickness / 2) * STUDS, -(z0 + d * (j + 0.5)) * STUDS)
+			local p = basePart(color, Vector3.new(w * STUDS, thickness * STUDS, d * STUDS), cf, parent)
+			p.CanCollide = collide ~= false
+		end
+	end
+end
+
+local function hex(value)
+	return Color3.fromHex(value)
+end
+
+local CROP_GROUND = { corn = "#4f6330", wheat = "#a3884a", soy = "#51662f", plowed = "#5b4a38", pasture = "#6d7042" }
+local TONES = { gravel = "#77736a", dirt = "#6f5d45", lawn = "#606c3c" }
+
+slab(-1600, -1600, 1600, 1600, -0.35, 2, hex("#6a6d42"), ground)
+slab(-350, -350, 350, 350, 0, 0.6, hex("#6a6d42"), ground)
+
+local farCrops = { "corn", "wheat", "soy", "plowed", "pasture", "wheat" }
+for i = -10, 9 do
+	for j = -10, 9 do
+		local r = { i * 160 + 8, j * 160 + 8, (i + 1) * 160 - 8, (j + 1) * 160 - 8 }
+		if r[3] > -350 and r[1] < 350 and r[4] > -350 and r[2] < 350 then
+			continue
+		end
+		local crop = farCrops[math.floor(hash(i, j, 9) * 6) + 1]
+		slab(r[1], r[2], r[3], r[4], -0.32, 0.1, hex(CROP_GROUND[crop]), ground, false)
+	end
+end
+
+for _, field in FIELDS do
+	local r = field.r
+	slab(r[1], r[2], r[3], r[4], 0.004, 0.05, hex(CROP_GROUND[field.crop]), ground, false)
+end
+
+for i, yard in YARDS do
+	local r = yard.r
+	slab(r[1], r[2], r[3], r[4], 0.006 + i * 0.0025, 0.05, hex(TONES[yard.tone]), ground, false)
+end
+
+local roadStyle = { highway = { y = 0.07, color = "#3a3b3c" }, street = { y = 0.05, color = "#3a3b3c" }, dirt = { y = 0.03, color = "#6b5842" } }
+local kindCount = {}
+for _, r in ROADS do
+	local style = roadStyle[r.kind]
+	local index = kindCount[r.kind] or 0
+	kindCount[r.kind] = index + 1
+	local top = style.y + index * 0.004
+	local half = r.width / 2
+	if r.a[2] == r.b[2] then
+		slab(math.min(r.a[1], r.b[1]), r.a[2] - half, math.max(r.a[1], r.b[1]), r.a[2] + half, top, 0.5, hex(style.color), roadFolder)
+	else
+		slab(r.a[1] - half, math.min(r.a[2], r.b[2]), r.a[1] + half, math.max(r.a[2], r.b[2]), top, 0.5, hex(style.color), roadFolder)
+	end
+end
+
+for _, side in { -1, 1 } do
+	for _, span in { { 86, 107 }, { 117, 191 }, { 201, 250 } } do
+		slab(side * 9.3 - 1.7, span[1], side * 9.3 + 1.7, span[2], 0.14, 0.16, srgb({ 0.36, 0.36, 0.34 }), roadFolder)
+	end
+end
+
+local baseplate = workspace:FindFirstChild("Baseplate")
+if baseplate then
+	baseplate:Destroy()
+end
+
+local spawnPoint = workspace:FindFirstChildOfClass("SpawnLocation")
+if spawnPoint then
+	spawnPoint.Anchored = true
+	spawnPoint.CFrame = CFrame.new(0, 0.09 * STUDS + spawnPoint.Size.Y / 2, 30 * STUDS)
+end
+
+local DEFAULT_COLORS = { window = "#33414a", windowLit = "#f0cd84" }
+
+local function pieceFrame(p)
+	return CFrame.new(p.x * STUDS, p.y * STUDS, -p.z * STUDS) * CFrame.new(0, 0, 0, -p.qx, -p.qy, p.qz, p.qw)
+end
+
+local function buildPiece(p, parent)
+	local cf = pieceFrame(p)
+	local color = hex(p.color or DEFAULT_COLORS[p.shape] or "#ffffff")
+	local size = Vector3.new(p.sx, p.sy, p.sz) * STUDS
+	local meshName = (p.shape == "gableWood" or p.shape == "gableMetal") and "gable" or p.shape
+	local instance
+	if p.shape == "cyl" or p.shape == "pipe" then
+		instance = basePart(color, Vector3.new(size.Y, size.X, size.Z), cf * CFrame.Angles(0, 0, PI / 2), parent, Enum.PartType.Cylinder)
+	elseif bounds[meshName] then
+		local b = bounds[meshName]
+		local offset = Vector3.new(b.center[1] * p.sx, b.center[2] * p.sy, -b.center[3] * p.sz) * STUDS
+		local meshSize = Vector3.new(b.size[1] * p.sx, b.size[2] * p.sy, b.size[3] * p.sz) * STUDS
+		if templates[meshName] then
+			instance = templates[meshName]:Clone()
+			instance.Anchored = true
+			instance.Material = Enum.Material.SmoothPlastic
+			instance.Color = color
+			instance.Size = meshSize
+			instance.CFrame = cf * CFrame.new(offset)
+			instance.DoubleSided = foliage[meshName] == true
+			if foliage[meshName] then
+				local texture = leafTexture(color)
+				if texture then
+					instance.Color = Color3.new(1, 1, 1)
+					instance.TextureContent = texture
+					instance.Transparency = 0.02
+				end
+			end
+			instance.CanCollide = not foliage[meshName]
+			instance.Parent = parent
+			breathe()
+		else
+			instance = basePart(color, meshSize, cf * CFrame.new(offset), parent)
+			instance.CanCollide = not foliage[meshName]
+		end
+	else
+		instance = basePart(color, size, cf, parent)
+		if p.shape == "dome" then
+			local mesh = Instance.new("SpecialMesh")
+			mesh.MeshType = Enum.MeshType.Sphere
+			mesh.Parent = instance
+		end
+	end
+	instance.Name = p.shape
+	instance:SetAttribute("Hold", p.hold)
+	instance:SetAttribute("Tier", p.tier)
+	instance:SetAttribute("Weight", p.weight)
+	instance:SetAttribute("Value", p.value)
+end
+
+for _, s in structures do
+	local model = Instance.new("Model")
+	model.Name = s.name
+	model:SetAttribute("Kind", s.kind)
+	model:SetAttribute("Value", s.value)
+	model:SetAttribute("Heft", s.heft)
+	for _, p in s.pieces do
+		buildPiece(p, model)
+	end
+	model.Parent = structureFolder
+end
+
+local CROPS = {
+	corn = { h = 2.3, step = 2.5, color = "#708642", w = 2.6 },
+	wheat = { h = 1, step = 3, color = "#f2d694", w = 3.2 },
+	soy = { h = 0.8, step = 3.2, color = "#667d3a", w = 3 },
+}
+
+local function cropQuads(px, pz, w, h, a)
+	local function place(x, y, z)
+		return {
+			(x * math.cos(a) * w + z * math.sin(a) * w + px) * STUDS,
+			y * h * STUDS,
+			(-x * math.sin(a) * w + z * math.cos(a) * w + pz) * STUDS,
+		}
+	end
+	local quads = {}
+	for _, turn in { 0, PI / 2 } do
+		local c, d = math.cos(turn) / 2, math.sin(turn) / 2
+		table.insert(quads, { place(-c, 0, -d), place(c, 0, d), place(c, 1, d), place(-c, 1, -d), normal = { -d, 0, c }, tone = 1 })
+	end
+	table.insert(quads, { place(-0.62, 0.7, -0.62), place(0.62, 0.62, -0.62), place(0.62, 0.74, 0.62), place(-0.62, 0.66, 0.62), normal = { 0, 1, 0 }, tone = 0.9 })
+	return quads
+end
+
+local function buildCropChunk(clumps)
+	local lo, hi = Vector3.one * math.huge, -Vector3.one * math.huge
+	local shapes = {}
+	for _, clump in clumps do
+		for _, q in cropQuads(clump.x, clump.z, clump.w, clump.h, clump.a) do
+			q.color = clump.color
+			table.insert(shapes, q)
+			for i = 1, 4 do
+				local v = Vector3.new(q[i][1], q[i][2], -q[i][3])
+				lo, hi = lo:Min(v), hi:Max(v)
+			end
+		end
+	end
+	local builder = newMeshBuilder()
+	for _, q in shapes do
+		local tinted = Color3.new(q.color.R * q.tone, q.color.G * q.tone, q.color.B * q.tone)
+		builder.quad(q, q.normal, builder.color(tinted))
+	end
+	local p = bake(builder.mesh, Enum.CollisionFidelity.Box)
+	p.Name = "CropChunk"
+	p.Anchored = true
+	p.CanCollide = false
+	p.CanQuery = false
+	p.CanTouch = false
+	p.CastShadow = false
+	p.DoubleSided = true
+	p.Material = Enum.Material.SmoothPlastic
+	p.Color = Color3.new(1, 1, 1)
+	p.Size = hi - lo
+	p.CFrame = CFrame.new((lo + hi) / 2)
+	p.Parent = cropFolder
+	task.wait()
+end
+
+local function buildCrops()
+	for _, field in FIELDS do
+		local kind = CROPS[field.crop]
+		if not kind then
+			continue
+		end
+		local r = field.r
+		local step = kind.step * CROP_THIN
+		local base = hex(kind.color)
+		local chunks, order = {}, {}
+		local x = r[1] + 2
+		while x < r[3] - 2 do
+			local z = r[2] + 2
+			while z < r[4] - 2 do
+				local px = x + (hash(x, z) - 0.5) * step * 0.5
+				local pz = z + (hash(z, x) - 0.5) * step * 0.5
+				local tone = 0.78 + hash(px, pz, 6) * 0.4
+				local level = math.floor(tone * 10 + 0.5) / 10
+				local key = `{(x - r[1]) // CROP_TILE},{(z - r[2]) // CROP_TILE}`
+				if not chunks[key] then
+					chunks[key] = {}
+					table.insert(order, key)
+				end
+				table.insert(chunks[key], {
+					x = px,
+					z = pz,
+					a = hash(px, pz, 3) * 6.28,
+					w = kind.w * (0.85 + hash(px, pz, 4) * 0.3) * math.sqrt(CROP_THIN),
+					h = kind.h * (0.8 + hash(px, pz, 5) * 0.35),
+					color = Color3.new(math.min(1, base.R * level), math.min(1, base.G * level), math.min(1, base.B * level)),
+				})
+				z += step
+			end
+			x += step
+		end
+		for _, key in order do
+			buildCropChunk(chunks[key])
+		end
+	end
+end
+
+if BUILD_CROPS then
+	local ok, err = pcall(buildCrops)
+	if not ok then
+		warn(`Framework: crops failed: {err}`)
+	end
+end
+
+county:SetAttribute("Ready", true)
+]]></string>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">00000000000000000000000000000000</UniqueId>
+      </Properties>
+    </Item>
   </Item>
   <Item class="ServerStorage" referent="71">
     <Properties>
@@ -2273,8 +4738,79 @@
       <BinaryString name="Tags"></BinaryString>
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e250000039c</UniqueId>
     </Properties>
+    <Item class="Folder" referent="72">
+      <Properties>
+        <string name="Name">.build</string>
+        <BinaryString name="AttributesSerialize"></BinaryString>
+        <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+        <Content name="ExplorerIconContent">
+          <null>
+          </null>
+        </Content>
+        <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+        <Color3 name="IconTint">
+          <R>0</R>
+          <G>0</G>
+          <B>0</B>
+        </Color3>
+        <bool name="DefinesCapabilities">false</bool>
+        <BinaryString name="SerializedOverrides">
+        </BinaryString>
+        <int64 name="SourceAssetId">-1</int64>
+        <BinaryString name="Tags"></BinaryString>
+        <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef1</UniqueId>
+      </Properties>
+      <Item class="Script" referent="73">
+        <Properties>
+          <string name="Name">notes</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{6a1d6732-2416-4b38-8edb-f678fc638abc}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source">A plain, empty Roblox baseplate for building on.
+
+## Backlog</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef2</UniqueId>
+        </Properties>
+      </Item>
+      <Item class="Script" referent="74">
+        <Properties>
+          <string name="Name">task</string>
+          <BinaryString name="AttributesSerialize"></BinaryString>
+          <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+          <bool name="Disabled">false</bool>
+          <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+          <ContentId name="LinkedSource">
+            <null>
+            </null>
+          </ContentId>
+          <token name="RunContext">0</token>
+          <bool name="DefinesCapabilities">false</bool>
+          <string name="ScriptGuid">{cc93de88-f646-4d7f-b3d7-e87988a9d6c0}</string>
+          <BinaryString name="SerializedOverrides">
+          </BinaryString>
+          <string name="Source">Dimension: 3D. Turn the place into a plain, empty baseplate for building on.
+
+**Scene:** Replace the current world contents with one plain baseplate and a spawn point. Remove all other world objects. Keep the default environment lighting simple and neutral.</string>
+          <int64 name="SourceAssetId">-1</int64>
+          <BinaryString name="Tags"></BinaryString>
+          <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000ef3</UniqueId>
+        </Properties>
+      </Item>
+    </Item>
   </Item>
-  <Item class="ServiceVisibilityService" referent="72">
+  <Item class="ServiceVisibilityService" referent="75">
     <Properties>
       <string name="Name">ServiceVisibilityService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2290,7 +4826,7 @@
       <BinaryString name="VisibleServices"><![CDATA[AQAAAAIQAAAAVm9pY2VDaGF0U2VydmljZQ==]]></BinaryString>
     </Properties>
   </Item>
-  <Item class="Teams" referent="73">
+  <Item class="Teams" referent="76">
     <Properties>
       <string name="Name">Teams</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2304,7 +4840,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c0</UniqueId>
     </Properties>
   </Item>
-  <Item class="TestService" referent="74">
+  <Item class="TestService" referent="77">
     <Properties>
       <string name="Name">TestService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2327,7 +4863,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c1</UniqueId>
     </Properties>
   </Item>
-  <Item class="UGCAvatarService" referent="75">
+  <Item class="UGCAvatarService" referent="78">
     <Properties>
       <string name="Name">UGCAvatarService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2341,7 +4877,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003c2</UniqueId>
     </Properties>
   </Item>
-  <Item class="VideoService" referent="76">
+  <Item class="VideoService" referent="79">
     <Properties>
       <string name="Name">VideoService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2355,7 +4891,7 @@
       <UniqueId name="UniqueId">4aa65d52c7ca50ef0a797e25000003e7</UniqueId>
     </Properties>
   </Item>
-  <Item class="VoiceChatService" referent="77">
+  <Item class="VoiceChatService" referent="80">
     <Properties>
       <string name="Name">VoiceChatService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2373,7 +4909,23 @@
       <token name="UseAudioApi">2</token>
     </Properties>
   </Item>
-  <Item class="PermissionsService" referent="78">
+  <Item class="BranchService" referent="81">
+    <Properties>
+      <string name="Name">Instance</string>
+      <BinaryString name="AttributesSerialize"></BinaryString>
+      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+      <BinaryString name="MergeSessionBlob">
+      </BinaryString>
+      <bool name="DefinesCapabilities">false</bool>
+      <BinaryString name="SerializedOverrides">
+      </BinaryString>
+      <int64 name="SourceAssetId">-1</int64>
+      <BinaryString name="Tags"></BinaryString>
+      <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000edd</UniqueId>
+    </Properties>
+  </Item>
+  <Item class="PermissionsService" referent="82">
     <Properties>
       <string name="Name">PermissionsService</string>
       <BinaryString name="AttributesSerialize"></BinaryString>
@@ -2384,21 +4936,7 @@
       </BinaryString>
       <int64 name="SourceAssetId">-1</int64>
       <BinaryString name="Tags"></BinaryString>
-      <UniqueId name="UniqueId">0c837593221eecc20b0510b800000eb0</UniqueId>
-    </Properties>
-  </Item>
-  <Item class="LuaWebService" referent="79">
-    <Properties>
-      <string name="Name">LuaWebService</string>
-      <BinaryString name="AttributesSerialize"></BinaryString>
-      <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-      <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-      <bool name="DefinesCapabilities">false</bool>
-      <BinaryString name="SerializedOverrides">
-      </BinaryString>
-      <int64 name="SourceAssetId">-1</int64>
-      <BinaryString name="Tags"></BinaryString>
-      <UniqueId name="UniqueId">0c837593221eecc20b0510b800000fab</UniqueId>
+      <UniqueId name="UniqueId">15c3f5c69664ca0b0b3c911d00000eea</UniqueId>
     </Properties>
   </Item>
   <SharedStrings>
