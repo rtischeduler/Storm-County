@@ -1332,7 +1332,7 @@ end
 local function newMeshBuilder()
 	local mesh = AssetService:CreateEditableMesh()
 	local colors = {}
-	local builder = { mesh = mesh }
+	local builder = { mesh = mesh, origin = Vector3.zero }
 	function builder.color(c)
 		local key = `{c.R},{c.G},{c.B}`
 		if not colors[key] then
@@ -1344,7 +1344,7 @@ local function newMeshBuilder()
 		local ids, uvIds = {}, {}
 		local softId = soft and mesh:AddNormal(Vector3.new(soft[1], soft[2], -soft[3]))
 		for i = 1, 4 do
-			ids[i] = mesh:AddVertex(Vector3.new(points[i][1], points[i][2], -points[i][3]))
+			ids[i] = mesh:AddVertex(Vector3.new(points[i][1], points[i][2], -points[i][3]) - builder.origin)
 			if uv then
 				uvIds[i] = mesh:AddUV(Vector2.new(uv[i][1], 1 - uv[i][2]))
 			end
@@ -1389,6 +1389,8 @@ local foliage = { tree = true, pine = true, bush = true }
 for _, name in meshNames do
 	local ok, result = pcall(function()
 		local builder = newMeshBuilder()
+		local middle = bounds[name].center
+		builder.origin = Vector3.new(middle[1], middle[2], -middle[3])
 		for _, q in shapeData[name] do
 			builder.quad(q, q.normal, builder.color(srgb(q.color)), q.uv, q.soft)
 		end
@@ -2075,6 +2077,7 @@ local function buildCropChunk(clumps, base)
 		end
 	end
 	local builder = newMeshBuilder()
+	builder.origin = (lo + hi) / 2
 	for _, q in shapes do
 		local tinted = Color3.new(q.color.R * q.tone, q.color.G * q.tone, q.color.B * q.tone)
 		builder.quad(q, q.normal, builder.color(tinted), q.uv)
