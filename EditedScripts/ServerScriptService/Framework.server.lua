@@ -1379,7 +1379,7 @@ local function bake(mesh, fidelity)
 	if result ~= Enum.CreateContentResult.Success then
 		error(`CreateDataModelContentAsync returned {result}`)
 	end
-	return AssetService:CreateMeshPartAsync(content, { CollisionFidelity = fidelity, RenderFidelity = Enum.RenderFidelity.Precise })
+	return AssetService:CreateMeshPartAsync(content, { CollisionFidelity = fidelity })
 end
 
 local templates = {}
@@ -1880,17 +1880,6 @@ local function buildPiece(p, parent)
 			instance = basePart(color, meshSize, cf * CFrame.new(offset), parent)
 		end
 		instance.CanCollide = not foliage[p.shape]
-		if p.shape == "tree" or p.shape == "pine" then
-			local height = (p.shape == "tree" and 0.72 or 0.52) * p.sy + 0.2
-			local width = 0.07 * p.sx * STUDS
-			local at = cf * CFrame.new(0, (height / 2 - 0.2) * STUDS, 0) * CFrame.Angles(0, 0, PI / 2)
-			local trunk = basePart(srgb({ 0.16, 0.12, 0.09 }), Vector3.new(height * STUDS, width, width), at, parent, Enum.PartType.Cylinder)
-			trunk.Name = "trunk"
-			trunk:SetAttribute("Hold", p.hold)
-			trunk:SetAttribute("Tier", p.tier)
-			trunk:SetAttribute("Weight", 0)
-			trunk:SetAttribute("Value", 0)
-		end
 	else
 		local template = shapeTemplate(p.shape, p.sx, p.sy, p.sz)
 		if template then
