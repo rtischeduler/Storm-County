@@ -39,6 +39,7 @@ jobs:
           sparse-checkout: |
             EditedScripts
             tools
+            assets
 
       - name: Resolve universe ID -> root place ID
         id: place
@@ -108,6 +109,26 @@ jobs:
           unzip -q lune.zip -d "$RUNNER_TEMP/lune"
           chmod +x "$RUNNER_TEMP/lune/lune"
           echo "$RUNNER_TEMP/lune" >> "$GITHUB_PATH"
+
+      - name: Upload audio
+        env:
+          ROBLOX_API_KEY: ${{ secrets.ROBLOX_API_KEY }}
+          UNIVERSE_ID: ${{ steps.place.outputs.universe_id }}
+          CREATOR_USER_ID: ${{ vars.ROBLOX_CREATOR_USER_ID }}
+          CREATOR_GROUP_ID: ${{ vars.ROBLOX_CREATOR_GROUP_ID }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python3 tools/upload_audio.py
+
+      # Saved even if a later step fails, so nothing is uploaded twice.
+      - name: Save audio ids
+        if: ${{ always() && !inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          git add assets/audio/ids.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Record uploaded audio ids"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
 
       - name: Build file list
         run: |
