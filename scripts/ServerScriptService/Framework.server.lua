@@ -1,4 +1,5 @@
 local AssetService = game:GetService("AssetService")
+local CollectionService = game:GetService("CollectionService")
 
 local STUDS = 1 / 0.28
 local BUILD_CROPS = true
@@ -1176,10 +1177,12 @@ local function industry()
 end
 
 local function poleRun(points, yaw)
+	local last
 	for i, point in points do
 		local x, z = point[1], point[2]
 		local nextPoint = points[i + 1]
 		pole(x, z, yaw)
+		current.wired, current.wire, last = true, last, current
 		if nextPoint then
 			local dx, dz = nextPoint[1] - x, nextPoint[2] - z
 			local span = math.sqrt(dx * dx + dz * dz)
@@ -1331,7 +1334,7 @@ end
 local function newMeshBuilder()
 	local mesh = AssetService:CreateEditableMesh()
 	local colors = {}
-	local builder = { mesh = mesh }
+	local builder = { mesh = mesh, origin = Vector3.zero }
 	function builder.color(c)
 		local key = `{c.R},{c.G},{c.B}`
 		if not colors[key] then
@@ -1343,7 +1346,7 @@ local function newMeshBuilder()
 		local ids, uvIds = {}, {}
 		local softId = soft and mesh:AddNormal(Vector3.new(soft[1], soft[2], -soft[3]))
 		for i = 1, 4 do
-			ids[i] = mesh:AddVertex(Vector3.new(points[i][1], points[i][2], -points[i][3]))
+			ids[i] = mesh:AddVertex(Vector3.new(points[i][1], points[i][2], -points[i][3]) - builder.origin)
 			if uv then
 				uvIds[i] = mesh:AddUV(Vector2.new(uv[i][1], 1 - uv[i][2]))
 			end
@@ -1382,16 +1385,18 @@ local function bake(mesh, fidelity)
 end
 
 local templates = {}
-local meshNames = { "gable", "cone", "sedan", "pickup", "tractor", "bale", "tree", "pine", "bush" }
+local meshNames = { "sedan", "pickup", "tractor", "bale", "tree", "pine", "bush" }
 local foliage = { tree = true, pine = true, bush = true }
 
 for _, name in meshNames do
 	local ok, result = pcall(function()
 		local builder = newMeshBuilder()
+		local middle = bounds[name].center
+		builder.origin = Vector3.new(middle[1], middle[2], -middle[3])
 		for _, q in shapeData[name] do
 			builder.quad(q, q.normal, builder.color(srgb(q.color)), q.uv, q.soft)
 		end
-		local fidelity = (name == "gable" or name == "cone") and Enum.CollisionFidelity.Hull or Enum.CollisionFidelity.Box
+		local fidelity = Enum.CollisionFidelity.Box
 		return bake(builder.mesh, fidelity)
 	end)
 	if ok then
@@ -1529,7 +1534,9 @@ local county = Instance.new("Folder")
 county.Name = "County"
 
 local function folder(name)
-	local f = Instance.new("Folder")
+	-- Persistent, so StreamingEnabled never drops pieces the client simulates.
+	local f = Instance.new("Model")
+	f.ModelStreamingMode = Enum.ModelStreamingMode.Persistent
 	f.Name = name
 	f.Parent = county
 	return f
@@ -1583,6 +1590,12 @@ local function hex(value)
 	return Color3.fromHex(value)
 end
 
+local function mark(part, material, tint)
+	part:SetAttribute("Mat", material)
+	part:SetAttribute("Tint", tint)
+	CollectionService:AddTag(part, "CountyMaterial")
+end
+
 local CROP_GROUND = { corn = "#4f6330", wheat = "#a3884a", soy = "#51662f", plowed = "#5b4a38", pasture = "#6d7042" }
 local TONES = { gravel = "#77736a", dirt = "#6f5d45", lawn = "#606c3c" }
 
@@ -1626,12 +1639,6 @@ for _, r in ROADS do
 	end
 end
 
-for _, side in { -1, 1 } do
-	for _, span in { { 86, 107 }, { 117, 191 }, { 201, 250 } } do
-		slab(side * 9.3 - 1.7, span[1], side * 9.3 + 1.7, span[2], 0.14, 0.16, srgb({ 0.36, 0.36, 0.34 }), roadFolder)
-	end
-end
-
 local baseplate = workspace:FindFirstChild("Baseplate")
 if baseplate then
 	baseplate:Destroy()
@@ -1644,32 +1651,228 @@ if spawnPoint then
 end
 
 local DEFAULT_COLORS = { window = "#33414a", windowLit = "#f0cd84" }
+local SHADE = { siding = 0.74, shingle = 0.95, metal = 0.74, brick = 0.74, concrete = 0.8, wood = 0.74, paint = 0.85, window = 1, windowLit = 1, cyl = 0.8, pipe = 0.85 }
+local PER_METRE = { siding = 0.6, shingle = 0.45, metal = 0.5, brick = 0.5, concrete = 0.22, wood = 0.6, gable = 0.6, gableWood = 0.6, gableMetal = 0.5 }
+local GABLE_MATERIAL = { gable = "siding", gableWood = "wood", gableMetal = "metal" }
+
+local function newShapeMesh()
+	local mesh = AssetService:CreateEditableMesh()
+	local colorIds = {}
+	local kit = { mesh = mesh }
+	local function shade(v)
+		local key = math.floor(v * 1000)
+		if not colorIds[key] then
+			local c = math.clamp(v, 0, 1) ^ (1 / 2.2)
+			colorIds[key] = mesh:AddColor(Color3.new(c, c, c), 1)
+		end
+		return colorIds[key]
+	end
+	function kit.face(points, uvs, normals, low)
+		local ids, uvIds, normalIds, flip = {}, {}, {}, {}
+		for i, p in points do
+			ids[i] = mesh:AddVertex(Vector3.new(p[1], p[2], -p[3]))
+			uvIds[i] = mesh:AddUV(Vector2.new(uvs[i][1], uvs[i][2]))
+			local n = normals[i]
+			flip[i] = Vector3.new(n[1], n[2], -n[3])
+			normalIds[i] = mesh:AddNormal(flip[i].Unit)
+		end
+		for i = 2, #points - 1 do
+			local a, b, c = 1, i, i + 1
+			local pa, pb, pc = mesh:GetPosition(ids[a]), mesh:GetPosition(ids[b]), mesh:GetPosition(ids[c])
+			local cross3 = (pb - pa):Cross(pc - pa)
+			if cross3.Magnitude > 1e-7 then
+				if cross3:Dot(flip[a] + flip[b] + flip[c]) < 0 then
+					b, c = c, b
+				end
+				local id = mesh:AddTriangle(ids[a], ids[b], ids[c])
+				mesh:SetFaceUVs(id, { uvIds[a], uvIds[b], uvIds[c] })
+				mesh:SetFaceNormals(id, { normalIds[a], normalIds[b], normalIds[c] })
+				mesh:SetFaceColors(id, {
+					shade(points[a][2] < 0 and low or 1),
+					shade(points[b][2] < 0 and low or 1),
+					shade(points[c][2] < 0 and low or 1),
+				})
+			end
+		end
+	end
+	return kit
+end
+
+local function metreUv(shape, point, normal, sx, sy, sz)
+	local per = PER_METRE[shape]
+	local x, y, z = point[1] * sx * per, point[2] * sy * per, point[3] * sz * per
+	local nx, ny, nz = math.abs(normal[1]), math.abs(normal[2]), math.abs(normal[3])
+	local u, v
+	if ny > nx and ny > nz then
+		u, v = x, z
+	elseif nx > nz then
+		u, v = z, y
+	else
+		u, v = x, y
+	end
+	if shape == "brick" or shape == "wood" or shape == "gableWood" then
+		v = 1 - v
+	end
+	return { u, v }
+end
+
+local function boxGeometry(kit, shape, sx, sy, sz)
+	local faces = {
+		{ { 0, 0, -1 }, { -1, -1, -1 }, { 1, -1, -1 }, { 1, 1, -1 }, { -1, 1, -1 } },
+		{ { 0, 0, 1 }, { 1, -1, 1 }, { -1, -1, 1 }, { -1, 1, 1 }, { 1, 1, 1 } },
+		{ { -1, 0, 0 }, { -1, -1, 1 }, { -1, -1, -1 }, { -1, 1, -1 }, { -1, 1, 1 } },
+		{ { 1, 0, 0 }, { 1, -1, -1 }, { 1, -1, 1 }, { 1, 1, 1 }, { 1, 1, -1 } },
+		{ { 0, 1, 0 }, { -1, 1, -1 }, { 1, 1, -1 }, { 1, 1, 1 }, { -1, 1, 1 } },
+		{ { 0, -1, 0 }, { -1, -1, 1 }, { 1, -1, 1 }, { 1, -1, -1 }, { -1, -1, -1 } },
+	}
+	local unit = { { 0, 1 }, { 1, 1 }, { 1, 0 }, { 0, 0 } }
+	for _, face in faces do
+		local points, uvs, normals = {}, {}, {}
+		for i = 1, 4 do
+			local c = face[i + 1]
+			points[i] = { c[1] / 2, c[2] / 2, c[3] / 2 }
+			normals[i] = face[1]
+			uvs[i] = PER_METRE[shape] and metreUv(shape, points[i], face[1], sx, sy, sz) or unit[i]
+		end
+		kit.face(points, uvs, normals, SHADE[shape] or 1)
+	end
+end
+
+local function gableGeometry(kit, shape, sx, sy, sz)
+	local function face(points, normal)
+		local uvs, normals = {}, {}
+		for i, p in points do
+			uvs[i] = metreUv(shape, p, normal, sx, sy, sz)
+			normals[i] = normal
+		end
+		kit.face(points, uvs, normals, 1)
+	end
+	for _, z in { -0.5, 0.5 } do
+		face({ { -0.5, -0.5, z }, { 0.5, -0.5, z }, { 0, 0.5, z } }, { 0, 0, z * 2 })
+	end
+	face({ { -0.5, -0.5, -0.5 }, { 0.5, -0.5, -0.5 }, { 0.5, -0.5, 0.5 }, { -0.5, -0.5, 0.5 } }, { 0, -1, 0 })
+	for _, side in { -1, 1 } do
+		face({ { side * 0.5, -0.5, -0.5 }, { 0, 0.5, -0.5 }, { 0, 0.5, 0.5 }, { side * 0.5, -0.5, 0.5 } }, { side * 0.894, 0.447, 0 })
+	end
+end
+
+local function roundGeometry(kit, shape, sides, top)
+	local low = SHADE[shape] or 1
+	local function uv(u, v)
+		if shape == "cyl" then
+			return { 2 * v, 3 * u }
+		end
+		return { u, v }
+	end
+	for i = 0, sides - 1 do
+		local a0, a1 = i / sides * PI * 2, (i + 1) / sides * PI * 2
+		local function at(a, r, y)
+			return { math.cos(a) * r, y, math.sin(a) * r }
+		end
+		local function out(a)
+			return { math.cos(a), 0.5 - top, math.sin(a) }
+		end
+		kit.face(
+			{ at(a0, 0.5, -0.5), at(a1, 0.5, -0.5), at(a1, top, 0.5), at(a0, top, 0.5) },
+			{ uv(i / sides, 0), uv((i + 1) / sides, 0), uv((i + 1) / sides, 1), uv(i / sides, 1) },
+			{ out(a0), out(a1), out(a1), out(a0) },
+			low
+		)
+		for _, cap in { { 0.5, -0.5, -1 }, { top, 0.5, 1 } } do
+			local r, y, up = cap[1], cap[2], cap[3]
+			local points = { { 0, y, 0 }, at(a0, r, y), at(a1, r, y) }
+			local uvs, normals = {}, {}
+			for k, p in points do
+				uvs[k] = uv(p[1] + 0.5, p[3] + 0.5)
+				normals[k] = { 0, up, 0 }
+			end
+			kit.face(points, uvs, normals, low)
+		end
+	end
+end
+
+local function domeGeometry(kit)
+	local rings, around = 12, 24
+	local function at(i, j)
+		local lat, lon = i / rings * PI, j / around * PI * 2
+		return { math.sin(lat) * math.cos(lon) / 2, math.cos(lat) / 2, math.sin(lat) * math.sin(lon) / 2 }
+	end
+	for i = 0, rings - 1 do
+		for j = 0, around - 1 do
+			local points = { at(i, j), at(i, j + 1), at(i + 1, j + 1), at(i + 1, j) }
+			local uvs = { { 0, 0 }, { 1, 0 }, { 1, 1 }, { 0, 1 } }
+			kit.face(points, uvs, points, 1)
+		end
+	end
+end
+
+local shapeCache = {}
+local meshFailed = false
+
+local function shapeTemplate(shape, sx, sy, sz)
+	local key = shape
+	if PER_METRE[shape] then
+		sx, sy, sz = math.floor(sx * 20 + 0.5) / 20, math.floor(sy * 20 + 0.5) / 20, math.floor(sz * 20 + 0.5) / 20
+		key = `{shape}:{sx},{sy},{sz}`
+	end
+	if shapeCache[key] ~= nil then
+		return shapeCache[key]
+	end
+	local ok, result = pcall(function()
+		local kit = newShapeMesh()
+		local fidelity = Enum.CollisionFidelity.Box
+		if GABLE_MATERIAL[shape] then
+			gableGeometry(kit, shape, sx, sy, sz)
+			fidelity = Enum.CollisionFidelity.Hull
+		elseif shape == "cyl" or shape == "pipe" or shape == "cone" then
+			roundGeometry(kit, shape, shape == "pipe" and 8 or 20, shape == "cone" and 0.02 or 0.5)
+			fidelity = Enum.CollisionFidelity.Hull
+		elseif shape == "dome" then
+			domeGeometry(kit)
+			fidelity = Enum.CollisionFidelity.Hull
+		else
+			boxGeometry(kit, shape, sx, sy, sz)
+		end
+		return bake(kit.mesh, fidelity)
+	end)
+	if not ok and not meshFailed then
+		meshFailed = true
+		warn(`Framework: textured meshes failed, using blocks. {result}`)
+	end
+	shapeCache[key] = ok and result or false
+	return shapeCache[key]
+end
 
 local function pieceFrame(p)
 	return CFrame.new(p.x * STUDS, p.y * STUDS, -p.z * STUDS) * CFrame.new(0, 0, 0, -p.qx, -p.qy, p.qz, p.qw)
+end
+
+local function meshFrom(template, color, size, cf, parent)
+	local instance = template:Clone()
+	instance.Anchored = true
+	instance.Material = Enum.Material.SmoothPlastic
+	instance.Color = color
+	instance.Size = size
+	instance.CFrame = cf
+	instance.Parent = parent
+	breathe()
+	return instance
 end
 
 local function buildPiece(p, parent)
 	local cf = pieceFrame(p)
 	local color = hex(p.color or DEFAULT_COLORS[p.shape] or "#ffffff")
 	local size = Vector3.new(p.sx, p.sy, p.sz) * STUDS
-	local meshName = (p.shape == "gableWood" or p.shape == "gableMetal") and "gable" or p.shape
+	local tint = hex(p.color or "#ffffff")
 	local instance
-	if p.shape == "cyl" or p.shape == "pipe" then
-		instance = basePart(color, Vector3.new(size.Y, size.X, size.Z), cf * CFrame.Angles(0, 0, PI / 2), parent, Enum.PartType.Cylinder)
-	elseif bounds[meshName] then
-		local b = bounds[meshName]
+	if templates[p.shape] or foliage[p.shape] or p.shape == "tractor" or p.shape == "sedan" or p.shape == "pickup" or p.shape == "bale" then
+		local b = bounds[p.shape]
 		local offset = Vector3.new(b.center[1] * p.sx, b.center[2] * p.sy, -b.center[3] * p.sz) * STUDS
 		local meshSize = Vector3.new(b.size[1] * p.sx, b.size[2] * p.sy, b.size[3] * p.sz) * STUDS
-		if templates[meshName] then
-			instance = templates[meshName]:Clone()
-			instance.Anchored = true
-			instance.Material = Enum.Material.SmoothPlastic
-			instance.Color = color
-			instance.Size = meshSize
-			instance.CFrame = cf * CFrame.new(offset)
-			instance.DoubleSided = foliage[meshName] == true
-			if foliage[meshName] then
+		if templates[p.shape] then
+			instance = meshFrom(templates[p.shape], color, meshSize, cf * CFrame.new(offset), parent)
+			instance.DoubleSided = foliage[p.shape] == true
+			if foliage[p.shape] then
 				local texture = leafTexture(color)
 				if texture then
 					instance.Color = Color3.new(1, 1, 1)
@@ -1677,19 +1880,19 @@ local function buildPiece(p, parent)
 					instance.Transparency = 0.02
 				end
 			end
-			instance.CanCollide = not foliage[meshName]
-			instance.Parent = parent
-			breathe()
 		else
 			instance = basePart(color, meshSize, cf * CFrame.new(offset), parent)
-			instance.CanCollide = not foliage[meshName]
 		end
+		instance.CanCollide = not foliage[p.shape]
 	else
-		instance = basePart(color, size, cf, parent)
-		if p.shape == "dome" then
-			local mesh = Instance.new("SpecialMesh")
-			mesh.MeshType = Enum.MeshType.Sphere
-			mesh.Parent = instance
+		local template = shapeTemplate(p.shape, p.sx, p.sy, p.sz)
+		if template then
+			instance = meshFrom(template, color, size, cf, parent)
+			mark(instance, GABLE_MATERIAL[p.shape] or p.shape, tint)
+		elseif p.shape == "cyl" or p.shape == "pipe" then
+			instance = basePart(color, Vector3.new(size.Y, size.X, size.Z), cf * CFrame.Angles(0, 0, PI / 2), parent, Enum.PartType.Cylinder)
+		else
+			instance = basePart(color, size, cf, parent)
 		end
 	end
 	instance.Name = p.shape
@@ -1697,7 +1900,135 @@ local function buildPiece(p, parent)
 	instance:SetAttribute("Tier", p.tier)
 	instance:SetAttribute("Weight", p.weight)
 	instance:SetAttribute("Value", p.value)
+	local halfX, halfY, halfZ = halfOf(p.shape)
+	instance:SetAttribute("Frame", cf)
+	instance:SetAttribute("Half", Vector3.new(halfX * p.sx, halfY * p.sy, halfZ * p.sz))
+	return instance
 end
+
+local function sheet(points, uvs, material, parent)
+	local lo, hi = Vector3.one * math.huge, -Vector3.one * math.huge
+	for _, p in points do
+		local v = Vector3.new(p[1], p[2], -p[3]) * STUDS
+		lo, hi = lo:Min(v), hi:Max(v)
+	end
+	local center = (lo + hi) / 2
+	local ok, result = pcall(function()
+		local kit = newShapeMesh()
+		local lx, lz = hi.X - lo.X, hi.Z - lo.Z
+		local local_ = {}
+		for i, p in points do
+			local_[i] = { (p[1] * STUDS - center.X) / lx, 0, (p[3] * STUDS + center.Z) / lz }
+		end
+		local up = { 0, 1, 0 }
+		kit.face(local_, uvs, { up, up, up, up }, 1)
+		return bake(kit.mesh, Enum.CollisionFidelity.Box)
+	end)
+	if not ok then
+		warn(`Framework: {material or "ground"} overlay failed: {result}`)
+		return nil
+	end
+	result.Anchored = true
+	result.CanCollide = false
+	result.CanTouch = false
+	result.CanQuery = false
+	result.CastShadow = false
+	result.Material = Enum.Material.SmoothPlastic
+	result.Size = Vector3.new(hi.X - lo.X, 0.05, hi.Z - lo.Z)
+	result.CFrame = CFrame.new(center)
+	result.Transparency = 1
+	result:SetAttribute("Overlay", true)
+	result.Parent = parent
+	if material then
+		mark(result, material, Color3.new(1, 1, 1))
+	end
+	breathe()
+	return result
+end
+
+local function buildRoadSheets()
+	local order = {}
+	for _, r in ROADS do
+		local index = order[r.kind] or 0
+		order[r.kind] = index + 1
+		local y = roadStyle[r.kind].y + index * 0.004 + 0.012
+		local dx, dz = r.b[1] - r.a[1], r.b[2] - r.a[2]
+		local len = math.sqrt(dx * dx + dz * dz)
+		local ux, uz = dx / len, dz / len
+		local sideX, sideZ = -uz * r.width / 2, ux * r.width / 2
+		local parts = math.ceil(len / 120)
+		for k = 0, parts - 1 do
+			local function at(f, w)
+				return { r.a[1] + ux * len * f + sideX * w, y, r.a[2] + uz * len * f + sideZ * w }
+			end
+			local f0, f1 = k / parts, (k + 1) / parts
+			local v0 = 1 - f0 * len / 12
+			local v1 = v0 - len / parts / 12
+			sheet({ at(f0, -1), at(f0, 1), at(f1, 1), at(f1, -1) }, { { 0, v0 }, { 1, v0 }, { 1, v1 }, { 0, v1 } }, r.kind, roadFolder)
+		end
+	end
+end
+
+local function buildGroundSheets()
+	local holder = Instance.new("Model")
+	holder.Name = "GroundTiles"
+	holder.ModelStreamingMode = Enum.ModelStreamingMode.Persistent
+	holder.Parent = county
+	local function region(name, size, tiles, y)
+		local step = size / tiles
+		for column = 0, tiles - 1 do
+			for row = 0, tiles - 1 do
+				local x0 = -size / 2 + column * step
+				local z1 = size / 2 - row * step
+				local x1, z0 = x0 + step, z1 - step
+				if name == "country" and x0 >= -350 and x1 <= 350 and z0 >= -350 and z1 <= 350 then
+					continue
+				end
+				local part = sheet({ { x0, y, z1 }, { x1, y, z1 }, { x1, y, z0 }, { x0, y, z0 } }, { { 0, 0 }, { 1, 0 }, { 1, 1 }, { 0, 1 } }, nil, holder)
+				if part then
+					part:SetAttribute("Region", name)
+					part:SetAttribute("Column", column)
+					part:SetAttribute("Row", row)
+					part:SetAttribute("GroundTile", true)
+				end
+			end
+		end
+	end
+	region("county", 700, 4, 0.024)
+	region("country", 3200, 8, -0.3)
+end
+
+local function buildSidewalks()
+	local color = srgb({ 0.36, 0.36, 0.34 })
+	for _, side in { -1, 1 } do
+		for _, span in { { 86, 107 }, { 117, 191 }, { 201, 250 } } do
+			local length = span[2] - span[1]
+			local cf = CFrame.new(side * 9.3 * STUDS, 0.06 * STUDS, -(span[1] + length / 2) * STUDS)
+			local size = Vector3.new(3.4, 0.16, length) * STUDS
+			local template = shapeTemplate("sidewalk", 3.4, 0.16, length)
+			if template then
+				mark(meshFrom(template, color, size, cf, roadFolder), "sidewalk", color)
+			else
+				basePart(color, size, cf, roadFolder)
+			end
+		end
+	end
+end
+
+buildSidewalks()
+buildRoadSheets()
+buildGroundSheets()
+
+local footprints = {}
+for _, s in structures do
+	table.insert(footprints, string.format("%s,%.2f,%.2f,%.2f", s.kind, s.x, s.z, s.radius))
+end
+county:SetAttribute("Footprints", table.concat(footprints, ";"))
+
+for id, s in structures do
+	s.id = id
+end
+county:SetAttribute("StructureCount", #structures)
 
 for _, s in structures do
 	local model = Instance.new("Model")
@@ -1705,8 +2036,16 @@ for _, s in structures do
 	model:SetAttribute("Kind", s.kind)
 	model:SetAttribute("Value", s.value)
 	model:SetAttribute("Heft", s.heft)
-	for _, p in s.pieces do
-		buildPiece(p, model)
+	model:SetAttribute("Id", s.id)
+	model:SetAttribute("X", s.x)
+	model:SetAttribute("Z", s.z)
+	model:SetAttribute("Radius", s.radius)
+	model:SetAttribute("Pieces", #s.pieces)
+	if s.wired then
+		model:SetAttribute("Wire", if s.wire then s.wire.id else 0)
+	end
+	for index, p in s.pieces do
+		buildPiece(p, model):SetAttribute("Index", index)
 	end
 	model.Parent = structureFolder
 end
@@ -1728,13 +2067,13 @@ local function cropQuads(px, pz, w, h, a)
 	local quads = {}
 	for _, turn in { 0, PI / 2 } do
 		local c, d = math.cos(turn) / 2, math.sin(turn) / 2
-		table.insert(quads, { place(-c, 0, -d), place(c, 0, d), place(c, 1, d), place(-c, 1, -d), normal = { -d, 0, c }, tone = 1 })
+		table.insert(quads, { place(-c, 0, -d), place(c, 0, d), place(c, 1, d), place(-c, 1, -d), normal = { -d, 0, c }, tone = 1, uv = { { 0, 0 }, { 0.49, 0 }, { 0.49, 1 }, { 0, 1 } } })
 	end
-	table.insert(quads, { place(-0.62, 0.7, -0.62), place(0.62, 0.62, -0.62), place(0.62, 0.74, 0.62), place(-0.62, 0.66, 0.62), normal = { 0, 1, 0 }, tone = 0.9 })
+	table.insert(quads, { place(-0.62, 0.7, -0.62), place(0.62, 0.62, -0.62), place(0.62, 0.74, 0.62), place(-0.62, 0.66, 0.62), normal = { 0, 1, 0 }, tone = 0.9, uv = { { 0.51, 0 }, { 1, 0 }, { 1, 1 }, { 0.51, 1 } } })
 	return quads
 end
 
-local function buildCropChunk(clumps)
+local function buildCropChunk(clumps, base)
 	local lo, hi = Vector3.one * math.huge, -Vector3.one * math.huge
 	local shapes = {}
 	for _, clump in clumps do
@@ -1748,12 +2087,18 @@ local function buildCropChunk(clumps)
 		end
 	end
 	local builder = newMeshBuilder()
+	builder.origin = (lo + hi) / 2
 	for _, q in shapes do
 		local tinted = Color3.new(q.color.R * q.tone, q.color.G * q.tone, q.color.B * q.tone)
-		builder.quad(q, q.normal, builder.color(tinted))
+		builder.quad(q, q.normal, builder.color(tinted), q.uv)
 	end
 	local p = bake(builder.mesh, Enum.CollisionFidelity.Box)
 	p.Name = "CropChunk"
+	local list = table.create(#clumps)
+	for _, c in clumps do
+		table.insert(list, string.format("%.1f,%.1f,%.1f", c.x, c.z, c.w))
+	end
+	p:SetAttribute("Clumps", table.concat(list, ";"))
 	p.Anchored = true
 	p.CanCollide = false
 	p.CanQuery = false
@@ -1764,6 +2109,7 @@ local function buildCropChunk(clumps)
 	p.Color = Color3.new(1, 1, 1)
 	p.Size = hi - lo
 	p.CFrame = CFrame.new((lo + hi) / 2)
+	mark(p, "crops", base)
 	p.Parent = cropFolder
 	task.wait()
 end
@@ -1804,7 +2150,7 @@ local function buildCrops()
 			x += step
 		end
 		for _, key in order do
-			buildCropChunk(chunks[key])
+			buildCropChunk(chunks[key], base)
 		end
 	end
 end
